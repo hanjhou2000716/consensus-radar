@@ -96,6 +96,9 @@ def main() -> None:
     updater = (ROOT / "scripts" / "update_prices.py").read_text(encoding="utf-8")
     if "CloudStorage" not in watchlist or "initDataUnsafe" in watchlist:
         raise SystemExit("Telegram watchlist must use CloudStorage without trusting unsigned identity data")
+    cloud_key = re.search(r'const key = "([^"]+)";', watchlist)
+    if not cloud_key or not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", cloud_key.group(1)):
+        raise SystemExit("Telegram CloudStorage key contains invalid characters")
     if "consensus-radar-" not in worker or "DATA_CACHE" not in worker:
         raise SystemExit("service worker cache names must be isolated to Consensus Radar")
     if 'meta["pricesUpdatedAt"]' not in updater or 'meta["updatedAt"] =' in updater:
