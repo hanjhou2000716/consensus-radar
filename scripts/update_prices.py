@@ -60,34 +60,52 @@ def main():
             q = fetch(yahoo_symbol(card))
         except Exception:
             q = None
-        if q:
+        previous_date = card.get("closeDate")
+        if q and q.get("date") and (not previous_date or q["date"] >= previous_date):
             card["close"] = q["price"]
             card["changePct"] = q["changePct"]
-            if q["date"]:
-                card["closeDate"] = q["date"]
-                if latest_date is None or q["date"] > latest_date:
-                    latest_date = q["date"]
+            card["closeDate"] = q["date"]
+            latest_date = max(latest_date or q["date"], q["date"])
             updated += 1
         else:
             failed.append(card["symbol"])
         time.sleep(0.35)
+
+    previous_quotes = {
+        quote.get("name"): quote for quote in data.get("quotes", [])
+        if quote.get("name")
+    }
     quotes = []
+    quote_updates = 0
     for name, sym in INDICES:
         try:
             q = fetch(sym)
         except Exception:
             q = None
-        quotes.append({"name": name, "price": q["price"] if q else None,
-                       "changePct": q["changePct"] if q else None,
-                       "date": q["date"] if q else None})
+        previous = previous_quotes.get(name, {"name": name, "price": None, "changePct": None, "date": None})
+        previous_date = previous.get("date")
+        if q and q.get("date") and (not previous_date or q["date"] >= previous_date):
+            quotes.append({"name": name, "price": q["price"], "changePct": q["changePct"], "date": q["date"]})
+            latest_date = max(latest_date or q["date"], q["date"])
+            quote_updates += 1
+        else:
+            quotes.append(previous)
         time.sleep(0.35)
+
+    if updated + quote_updates == 0:
+        print(f"no fresh prices; keeping previous data. failed: {', '.join(failed) or 'all indices'}")
+        return 1
+
     data["quotes"] = quotes
     now = datetime.now(timezone(timedelta(hours=8)))
-    data.setdefault("meta", {})["updatedAt"] = now.isoformat(timespec="seconds")
+    meta = data.setdefault("meta", {})
+    meta["pricesUpdatedAt"] = now.isoformat(timespec="seconds")
     if latest_date:
-        data["meta"]["priceDate"] = latest_date
-    DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"updated {updated} cards; failed: {', '.join(failed) or 'none'}")
+        meta["priceDate"] = latest_date
+    temp = DATA.with_suffix(".json.tmp")
+    temp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    temp.replace(DATA)
+    print(f"updated {updated} cards and {quote_updates} indices; failed: {', '.join(failed) or 'none'}")
     return 0
 
 
