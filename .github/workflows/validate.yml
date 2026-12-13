@@ -12,7 +12,9 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
+    env:
+      CR_UI_ARTIFACTS: ${{ runner.temp }}/cr-ui-artifacts
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,5 +27,18 @@ jobs:
         run: python scripts/validate_app.py
       - name: Test price update failure handling
         run: python -m unittest discover -s tests -p "test_update_prices.py" -v
+      - name: Install Playwright browser
+        run: |
+          python -m pip install --disable-pip-version-check playwright==1.55.0
+          python -m playwright install --with-deps chromium
+      - name: Run real browser acceptance suite
+        run: python -m unittest discover -s tests -p "test_ui_acceptance.py" -v
       - name: Compile Python scripts
         run: python -m py_compile scripts/update_prices.py scripts/validate_app.py
+      - name: Upload desktop and mobile screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: consensus-radar-browser-evidence
+          path: ${{ runner.temp }}/cr-ui-artifacts
+          if-no-files-found: warn
