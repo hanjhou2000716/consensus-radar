@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<rect width="128" height="128" rx="20" fill="#0d253b"/>
+<title id="title">Consensus Radar CR</title><desc id="desc">以雷達圓弧與幾何 R 組成的深藍標誌，帶有一個橘色訊號點。</desc>
+<path d="M97 32 A45 45 0 1 0 97 96" fill="none" stroke="#fbfbf9" stroke-width="8" stroke-linecap="round"/>
+<path fill="#fbfbf9" fill-rule="evenodd" d="M52 34h20c16 0 26 9 26 23 0 11-6 18-17 21l20 24H83L65 80h-1v22H52zm12 11v23h8c8 0 13-3 13-11 0-8-5-12-13-12z"/>
+<circle cx="42" cy="64" r="4.5" fill="#c77b43"/>
+</svg>
