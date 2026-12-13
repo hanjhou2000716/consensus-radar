@@ -1,0 +1,2617 @@
+{
+ "meta": {
+  "title": "Consensus Radar",
+  "subtitle": "股癌 × 游庭皓 × 財女珍妮・創作者共識追蹤",
+  "updatedAt": "2026-12-13T11:07:07+08:00",
+  "priceDate": "2026-12-12",
+  "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要），股價為公開市場收盤資料",
+  "disclaimer": "本頁為公開資訊整理，非投資建議。"
+ },
+ "overview": {
+  "asOf": "2026-12-12",
+  "direction": "bullish",
+  "directionBasis": "近 14 天 0 檔共識偏多、0 檔共識偏空、1 檔分歧（另 22 檔單人方向）；最強個股族群「資安」。驗證樣本累積中，創作者權重暫為 1.00。",
+  "directionLabel": "偏多",
+  "directionScore": 33,
+  "directionStrength": 0.33,
+  "headline": "近兩週共識最強的個股族群是「資安」（分數 +2.22）；最大分歧在 輝達（NVDA），看法相反宜特別留意。",
+  "topTargets": [
+   {
+    "creatorCount": 2,
+    "direction": "bullish",
+    "name": "元大台灣50",
+    "sameDirectionCount": 1,
+    "score": 1.5,
+    "score100": 64,
+    "sector": "ETF/指數",
+    "symbol": "0050"
+   },
+   {
+    "creatorCount": 1,
+    "direction": "bullish",
+    "name": "Vanguard 全球股票 ETF",
+    "sameDirectionCount": 1,
+    "score": 1.3,
+    "score100": 57,
+    "sector": "ETF/指數",
+    "symbol": "VT"
+   },
+   {
+    "creatorCount": 2,
+    "direction": "bullish",
+    "name": "博通 Broadcom",
+    "sameDirectionCount": 1,
+    "score": 1.23,
+    "score100": 55,
+    "sector": "AI 晶片",
+    "symbol": "AVGO"
+   },
+   {
+    "creatorCount": 2,
+    "direction": "bullish",
+    "name": "微軟",
+    "sameDirectionCount": 1,
+    "score": 1.13,
+    "score100": 51,
+    "sector": "軟體/AI 應用",
+    "symbol": "MSFT"
+   },
+   {
+    "creatorCount": 1,
+    "direction": "bearish",
+    "name": "維諦 Vertiv",
+    "sameDirectionCount": 1,
+    "score": -1,
+    "score100": -46,
+    "sector": "電力/散熱",
+    "symbol": "VRT"
+   }
+  ]
+ },
+ "creators": [
+  {
+   "creator": "gooaye",
+   "episodeCount": 3,
+   "latestDate": "2026-12-12",
+   "latestTitle": "回檔中談AI信念、供應鏈風險與Q&A",
+   "name": "股癌",
+   "oneLiner": "季線下反彈無力，先以偏空心態面對回檔、做好吃回檔準備，但相信 AI 是奇點起點所以不上大空單",
+   "short": "股",
+   "stanceLabel": "謹慎",
+   "weight": 1,
+   "weightSample": 0
+  },
+  {
+   "creator": "yutinghao",
+   "episodeCount": 3,
+   "latestDate": "2026-12-11",
+   "latestTitle": "2026/12/11(五) 輝達跌回原形 老黃救不了股價？AI 殺估值 下一步殺獲利？【早晨財經速解讀】",
+   "name": "游庭皓",
+   "oneLiner": "輝達復職行情全數回吐，美股全面重挫，市場擔憂AI融資斷鏈與資料中心延後建設",
+   "short": "皓",
+   "stanceLabel": "謹慎",
+   "weight": 1,
+   "weightSample": 0
+  },
+  {
+   "creator": "jenny",
+   "episodeCount": 3,
+   "latestDate": "2026-12-11",
+   "latestTitle": "2026/12/11(五) AI缺錢了，資料中心開始停？",
+   "name": "財女珍妮",
+   "oneLiner": "新興雲端商暫停資料中心建設、輝達揭露客戶募資延遲風險，美股全面重挫",
+   "short": "珍",
+   "stanceLabel": "偏多",
+   "weight": 1,
+   "weightSample": 0
+  }
+ ],
+ "sectors": [
+  {
+   "prevScore7": 1.3,
+   "score100": 76,
+   "score14": 5.02,
+   "score7": 4.82,
+   "sector": "ETF/指數",
+   "tickerCount": 8,
+   "trend": "new"
+  },
+  {
+   "prevScore7": 0,
+   "score100": 42,
+   "score14": 2.22,
+   "score7": 2.22,
+   "sector": "資安",
+   "tickerCount": 10,
+   "trend": "new"
+  },
+  {
+   "prevScore7": 0,
+   "score100": 18,
+   "score14": 0.91,
+   "score7": 0.91,
+   "sector": "半導體製造/設備",
+   "tickerCount": 2,
+   "trend": "new"
+  },
+  {
+   "prevScore7": 0,
+   "score100": 17,
+   "score14": 0.88,
+   "score7": 0.83,
+   "sector": "AI 晶片",
+   "tickerCount": 5,
+   "trend": "new"
+  },
+  {
+   "prevScore7": 0,
+   "score100": 16,
+   "score14": 0.82,
+   "score7": 0.82,
+   "sector": "記憶體/儲存",
+   "tickerCount": 1,
+   "trend": "new"
+  },
+  {
+   "prevScore7": 0,
+   "score100": 3,
+   "score14": 0.14,
+   "score7": 0.14,
+   "sector": "AI 伺服器/組裝",
+   "tickerCount": 9,
+   "trend": "new"
+  },
+  {
+   "prevScore7": 0,
+   "score100": 1,
+   "score14": 0.05,
+   "score7": 0.57,
+   "sector": "軟體/AI 應用",
+   "tickerCount": 7,
+   "trend": "new"
+  },
+  {
+   "prevScore7": 0,
+   "score100": 0,
+   "score14": 0,
+   "score7": 0,
+   "sector": "其他",
+   "tickerCount": 3,
+   "trend": "new"
+  },
+  {
+   "prevScore7": 0,
+   "score100": 0,
+   "score14": 0,
+   "score7": 0,
+   "sector": "光通訊",
+   "tickerCount": 1,
+   "trend": "new"
+  },
+  {
+   "prevScore7": 0,
+   "score100": -16,
+   "score14": -0.82,
+   "score7": -0.82,
+   "sector": "傳產/金融/消費",
+   "tickerCount": 3,
+   "trend": "new"
+  },
+  {
+   "prevScore7": 0,
+   "score100": -38,
+   "score14": -2,
+   "score7": -2,
+   "sector": "電力/散熱",
+   "tickerCount": 2,
+   "trend": "new"
+  }
+ ],
+ "episodes": [
+  {
+   "creator": "gooaye",
+   "date": "2026-12-12",
+   "ep": 722,
+   "label": "EP722",
+   "mentionCount": 14,
+   "sourceUrl": "https://gooaye-notes.com/ep/722?tab=tx",
+   "summary": "季線下反彈無力，先以偏空心態面對回檔、做好吃回檔準備，但相信 AI 是奇點起點所以不上大空單。記憶體佔 AI 採購三成引發報酬率疑慮，Neo Cloud 的 Nscale 融資卡關拖累供應鏈，輝達東南亞改只租不賣、CSP 零組件 forecast 下修但 rack 台數不變；下週看 Fed 放流動性能否帶動反攻。",
+   "title": "回檔中談AI信念、供應鏈風險與Q&A"
+  },
+  {
+   "creator": "yutinghao",
+   "date": "2026-12-11",
+   "ep": 20261211,
+   "label": "12/11",
+   "mentionCount": 13,
+   "sourceUrl": "https://digitalgarden-five-azure.vercel.app/yutinghao-transcripts/2026-12-11",
+   "summary": "輝達復職行情全數回吐，美股全面重挫，市場擔憂AI融資斷鏈與資料中心延後建設。他認為這更像供給與流動性衝擊而非需求消失，台灣出口基本面相對韓國更具韌性，但電力與資金瓶頸將使資本支出成長趨緩。",
+   "title": "2026/12/11(五) 輝達跌回原形 老黃救不了股價？AI 殺估值 下一步殺獲利？【早晨財經速解讀】"
+  },
+  {
+   "creator": "jenny",
+   "date": "2026-12-11",
+   "ep": 20261211,
+   "label": "12/11",
+   "mentionCount": 7,
+   "sourceUrl": "https://tinboker.com/episode/e55a9f33_301de9c08f35bfc9",
+   "summary": "新興雲端商暫停資料中心建設、輝達揭露客戶募資延遲風險，美股全面重挫。她建議分批布局指數ETF並保留現金，挑選現金流充裕、具不可替代優勢的大型股，避開高負債與價值陷阱。",
+   "title": "2026/12/11(五) AI缺錢了，資料中心開始停？"
+  },
+  {
+   "creator": "yutinghao",
+   "date": "2026-12-10",
+   "ep": 20261210,
+   "label": "12/10",
+   "mentionCount": 4,
+   "sourceUrl": "https://digitalgarden-five-azure.vercel.app/yutinghao-transcripts/2026-12-10",
+   "summary": "聯準會升息一碼且點陣圖暗示明年仍有兩到三碼空間，但市場反應相對平靜，升息週期可能在明年上半年見頂。輝達壓線繳交季報讓財報風暴暫告一段落，台灣央行則面臨通膨與中小企業資金緊繃的兩難。",
+   "title": "2026/12/10(四) 華許鷹派升息！美股跌不完？最後一次升息有多遠？【早晨財經速解讀】"
+  },
+  {
+   "creator": "jenny",
+   "date": "2026-12-10",
+   "ep": 20261210,
+   "label": "12/10",
+   "mentionCount": 8,
+   "sourceUrl": "https://tinboker.com/episode/e55a9f33_d9ecc1ecef4ad697",
+   "summary": "聯準會升息且點陣圖偏鷹，但輝達壓線繳交財報、博通業績強勁，半導體強勢反彈。高利率環境下她主張聚焦規模大、營收穩、現金流強的企業，輝達估值已便宜、博通相對穩健。",
+   "title": "2026/12/10(四) 鷹派升息？輝達壓線過關，利空出盡了嗎？"
+  },
+  {
+   "creator": "yutinghao",
+   "date": "2026-12-09",
+   "ep": 20261209,
+   "label": "12/09",
+   "mentionCount": 8,
+   "sourceUrl": "https://digitalgarden-five-azure.vercel.app/yutinghao-transcripts/2026-12-09",
+   "summary": "出口管制與晶片走私調查的壓力正從輝達外溢到台灣伺服器供應鏈，市場同時等待聯準會釋出流動性訊號。他認為非紅供應鏈中長期仍支撐台灣出口，但通膨升溫讓台灣央行升息與否陷入兩難。",
+   "title": "2026/12/9(三) 輝達連五跌 台股還有救？升息在即 美股扛得住？【早晨財經速解讀】"
+  },
+  {
+   "creator": "jenny",
+   "date": "2026-12-09",
+   "ep": 20261209,
+   "label": "12/09",
+   "mentionCount": 14,
+   "sourceUrl": "https://tinboker.com/episode/e55a9f33_d9e9207aed5f42ab",
+   "summary": "後量子加密升級帶動資安支出與股價強勢，但估值已高、營收貢獻尚未反映，知名空頭出手放空龍頭股。她認為資安是剛性需求的結構性趨勢，但進場價格與波動控管同等重要。",
+   "title": "2026/12/09(三) 大賣空狙擊，資安股還能漲？"
+  },
+  {
+   "creator": "gooaye",
+   "date": "2026-12-09",
+   "ep": 721,
+   "label": "EP721",
+   "mentionCount": 13,
+   "sourceUrl": "https://gooaye-notes.com/ep/721?tab=tx",
+   "summary": "主軸是供應鏈被調查的壓力測試：先買貴料再賣整機的模式最吃營運資金，客戶體質決定風險大小，巨頭扛得住、Neo Cloud 最危險。被套的 AI 硬體不攤平，短線資金往衛星、資安與民生消費停泊，並點名一串台股資安硬體與 IPC 名字。",
+   "title": "從半馬近況談AI供應鏈風險與資安題材"
+  },
+  {
+   "creator": "gooaye",
+   "date": "2026-12-05",
+   "ep": 720,
+   "label": "EP720",
+   "mentionCount": 3,
+   "sourceUrl": "https://gooaye-notes.com/ep/720?tab=tx",
+   "summary": "資金從舊 AI 硬體往衛星與軟體資安移動，他留一成五到兩成現金、看多資安預算方向，但提醒軟體股沒有估值支撐時殺起來比硬體更兇。Q&A 重申一般人用 0050 這類核心 ETF 就好，不愛主題型、主動式與槓桿型 ETF。",
+   "title": "遊戲投資、資金轉向軟體資安與Q&A"
+  }
+ ],
+ "cards": [
+  {
+   "symbol": "0050",
+   "name": "元大台灣50",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "ETF/指數",
+   "close": 86.15,
+   "changePct": -5.4336,
+   "closeDate": "2026-12-11",
+   "consensus7": 1.3,
+   "consensus14": 1.5,
+   "score100": 64,
+   "direction": "bullish",
+   "creatorCount": 2,
+   "sameDirectionCount": 1,
+   "mentionCount": 4,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "問答鼓勵長輩定期定額 0050＋VT，說是滿不錯的選擇；想玩的部位另外規劃一小部分，不要整包亂買。",
+     "stance": "bullish",
+     "strength": "strong"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "被建議作為核心部位分批布局的指數工具。震盪中以分批進場取代猜測崩盤時點。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-05",
+     "label": "EP720",
+     "stance": "bullish",
+     "strength": "strong"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "bullish",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "symbol": "VT",
+   "name": "Vanguard 全球股票 ETF",
+   "market": "us",
+   "currency": "USD",
+   "sector": "ETF/指數",
+   "close": 146.11,
+   "changePct": 0.0753,
+   "closeDate": "2026-12-12",
+   "consensus7": 1.3,
+   "consensus14": 1.3,
+   "score100": 57,
+   "direction": "bullish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "定期定額 0050＋VT 是滿不錯的選擇，想玩的部位另外規劃一小部分，不要道聽途說亂買 ETF。",
+     "stance": "bullish",
+     "strength": "strong"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "bullish",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "symbol": "AVGO",
+   "name": "博通 Broadcom",
+   "market": "us",
+   "currency": "USD",
+   "sector": "AI 晶片",
+   "close": 350.8,
+   "changePct": 8.7213,
+   "closeDate": "2026-12-12",
+   "consensus7": 1.23,
+   "consensus14": 1.23,
+   "score100": 55,
+   "direction": "bullish",
+   "creatorCount": 2,
+   "sameDirectionCount": 1,
+   "mentionCount": 3,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "財報很好甚至超預期，股價卻盤整半年、漲了又被壓回；現在這個盤基本面分析不一定帶來報酬。",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "重挫日中少數收紅的個股，財報後一度大漲。現金流與競爭優勢符合她偏好的大型股條件。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "bullish",
+     "strength": "strong"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "MSFT",
+   "name": "微軟",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 439.91,
+   "changePct": -0.3827,
+   "closeDate": "2026-12-12",
+   "consensus7": 1.13,
+   "consensus14": 1.13,
+   "score100": 51,
+   "direction": "bullish",
+   "creatorCount": 2,
+   "sameDirectionCount": 1,
+   "mentionCount": 3,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "微軟自述刻意讓自研模型落後領先者數月，以節省研發與算力成本。節目以此說明產業開始重視性價比，而非一味搶第一。",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "雲端服務商在資本支出放緩下短空長多，現金流回流有助估值提升。摘要頁標示本集看法偏多。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "VRT",
+   "name": "維諦 Vertiv",
+   "market": "us",
+   "currency": "USD",
+   "sector": "電力/散熱",
+   "close": 172.29,
+   "changePct": 1.0736,
+   "closeDate": "2026-12-12",
+   "consensus7": -1,
+   "consensus14": -1,
+   "score100": -46,
+   "direction": "bearish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "Nscale 散熱可能用 Vertiv，一起下跌；獨立採購方變少，供應鏈議價與溢價都會受影響。",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "CAT",
+   "name": "卡特彼勒",
+   "market": "us",
+   "currency": "USD",
+   "sector": "電力/散熱",
+   "close": 530.0,
+   "changePct": -0.0377,
+   "closeDate": "2026-12-12",
+   "consensus7": -1,
+   "consensus14": -1,
+   "score100": -46,
+   "direction": "bearish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "Nscale 可能用 Caterpillar 的設備，也一起被市場反應；同受 Neo Cloud 倒下衝擊供應鏈。",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "CRWV",
+   "name": "CoreWeave",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 40.75,
+   "changePct": -7.2388,
+   "closeDate": "2026-12-12",
+   "consensus7": -0.91,
+   "consensus14": -0.91,
+   "score100": -43,
+   "direction": "bearish",
+   "creatorCount": 2,
+   "sameDirectionCount": 1,
+   "mentionCount": 2,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "輝達原本可能養 CoreWeave 這個「親兒子」，把算力放它那邊再租給別人；東南亞租賃最終掛哪邊是觀察點。",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "避開無擔保債市、改以發股籌資換取貸款，反映新興算力商融資壓力。節目認為這類算力房東將面臨洗牌。",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "bearish",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2330",
+   "name": "台積電",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "半導體製造/設備",
+   "close": 2010.0,
+   "changePct": -4.7393,
+   "closeDate": "2026-12-11",
+   "consensus7": 0.91,
+   "consensus14": 0.91,
+   "score100": 43,
+   "direction": "bullish",
+   "creatorCount": 3,
+   "sameDirectionCount": 1,
+   "mentionCount": 5,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "note": "提到國安基金某天在台積電被大賣時承接、接走超高比例成交量，形容很扛。",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "ADR重挫拖累亞股開盤，海外擴產也被拿來討論台灣電力供應議題。節目認為其營運核心仍在台灣，未給股價方向。",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "先進製程與先進封裝無競爭對手，能鞏固定價能力與毛利率。供應鏈下修時相對其他廠商更具防禦性。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-05",
+     "label": "EP720",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "ADBE",
+   "name": "Adobe",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 207.89,
+   "changePct": 1.8969,
+   "closeDate": "2026-12-12",
+   "consensus7": -0.91,
+   "consensus14": -0.91,
+   "score100": -43,
+   "direction": "bearish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "本益比不到十倍但成長放緩至一成左右，生成式AI工具侵蝕輕度用戶。被歸類為價值陷阱，缺乏成長想像空間。",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "MU",
+   "name": "美光",
+   "market": "us",
+   "currency": "USD",
+   "sector": "記憶體/儲存",
+   "close": 756.75,
+   "changePct": 6.619,
+   "closeDate": "2026-12-12",
+   "consensus7": 0.82,
+   "consensus14": 0.82,
+   "score100": 39,
+   "direction": "bullish",
+   "creatorCount": 2,
+   "sameDirectionCount": 1,
+   "mentionCount": 4,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "記憶體報價開始回歸正常，靠漲價撐起的出口繁榮將降溫。",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "note": "庫藏股限制到期後單日飆漲一成，管理層可動用大額回購支撐股價。被視為資金回流半導體的明確訊號。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2903",
+   "name": "遠東百貨",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "傳產/金融/消費",
+   "close": 19.25,
+   "changePct": -2.7778,
+   "closeDate": "2026-12-11",
+   "consensus7": -0.82,
+   "consensus14": -0.82,
+   "score100": -39,
+   "direction": "bearish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-10",
+   "latestLabel": "12/10",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "note": "去年營收成長僅約百分之一出頭，未能跑贏通膨。節目以百貨業疲弱說明台灣零售消費體感不佳，升息將再添壓力。",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "SPCX",
+   "name": "SpaceX",
+   "market": "us",
+   "currency": "USD",
+   "sector": "其他",
+   "close": 144.76,
+   "changePct": 3.9793,
+   "closeDate": "2026-12-12",
+   "consensus7": 0.82,
+   "consensus14": 0.82,
+   "score100": 39,
+   "direction": "bullish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-10",
+   "latestLabel": "12/10",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "note": "摘要頁標示本集看法偏多。節目主軸在半導體，僅以標的標記呈現其方向。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "TSLA",
+   "name": "特斯拉",
+   "market": "us",
+   "currency": "USD",
+   "sector": "其他",
+   "close": 349.17,
+   "changePct": 0.3737,
+   "closeDate": "2026-12-12",
+   "consensus7": -0.82,
+   "consensus14": -0.82,
+   "score100": -39,
+   "direction": "bearish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-10",
+   "latestLabel": "12/10",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "note": "連續下跌且短線缺乏新催化劑，百倍以上本益比顯示估值偏高。持有者需要更多耐心等待新題材。",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "bearish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2382",
+   "name": "廣達",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 伺服器/組裝",
+   "close": 261.5,
+   "changePct": -2.4254,
+   "closeDate": "2026-12-11",
+   "consensus7": 0.74,
+   "consensus14": 0.74,
+   "score100": 35,
+   "direction": "bullish",
+   "creatorCount": 2,
+   "sameDirectionCount": 1,
+   "mentionCount": 2,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "note": "供應鏈被調查不一定受害，廣達現金流很好，未必出事，甚至可能脫穎而出撿到機會。",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "同列可能受出口管制風暴波及的下游伺服器廠。風險在於管制是否一家接一家擴散。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "BUG",
+   "name": "Global X Cybersecurity ETF",
+   "market": "us",
+   "currency": "USD",
+   "sector": "ETF/指數",
+   "close": 53.72,
+   "changePct": -0.3894,
+   "closeDate": "2026-12-12",
+   "consensus7": 0.74,
+   "consensus14": 0.74,
+   "score100": 35,
+   "direction": "bullish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "資安主題ETF自六月以來大量吸金，反映資金追逐後量子升級題材。但集中度高、波動大，需要明確進出場策略。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "CIBR",
+   "name": "First Trust Nasdaq Cybersecurity ETF",
+   "market": "us",
+   "currency": "USD",
+   "sector": "ETF/指數",
+   "close": 106.08,
+   "changePct": -0.1224,
+   "closeDate": "2026-12-12",
+   "consensus7": 0.74,
+   "consensus14": 0.74,
+   "score100": 35,
+   "direction": "bullish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "同為受惠資安支出成長的主題型ETF。節目看好趨勢，但提醒規模與波動風險。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "CSCO",
+   "name": "思科",
+   "market": "us",
+   "currency": "USD",
+   "sector": "資安",
+   "close": 117.58,
+   "changePct": 1.2922,
+   "closeDate": "2026-12-12",
+   "consensus7": 0.74,
+   "consensus14": 0.74,
+   "score100": 35,
+   "direction": "bullish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "被歸類為企業應對AI風險必須依賴的基礎設施供應商。資安剛性支出有助其經常性收入。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "HACK",
+   "name": "Amplify Cybersecurity ETF",
+   "market": "us",
+   "currency": "USD",
+   "sector": "ETF/指數",
+   "close": 135.53,
+   "changePct": -0.2943,
+   "closeDate": "2026-12-12",
+   "consensus7": 0.74,
+   "consensus14": 0.74,
+   "score100": 35,
+   "direction": "bullish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "資安ETF資金流入強勁，趨勢面受惠。節目同時提醒主題型ETF波動大於大盤ETF。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "IBM",
+   "name": "IBM",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 275.3,
+   "changePct": -1.1064,
+   "closeDate": "2026-12-12",
+   "consensus7": 0.74,
+   "consensus14": 0.74,
+   "score100": 35,
+   "direction": "bullish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "被列入受惠資安與後量子升級的供應商名單。企業與政府的防護支出屬剛性需求。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "NET",
+   "name": "Cloudflare",
+   "market": "us",
+   "currency": "USD",
+   "sector": "資安",
+   "close": 309.43,
+   "changePct": -6.4799,
+   "closeDate": "2026-12-12",
+   "consensus7": 0.74,
+   "consensus14": 0.74,
+   "score100": 35,
+   "direction": "bullish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "把後量子升級期限提前到2027年，顯示需求已成剛性。但免費升級承諾也讓高溢價面臨競爭考驗。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "ZS",
+   "name": "Zscaler",
+   "market": "us",
+   "currency": "USD",
+   "sector": "資安",
+   "close": 257.98,
+   "changePct": -1.6582,
+   "closeDate": "2026-12-12",
+   "consensus7": 0.74,
+   "consensus14": 0.74,
+   "score100": 35,
+   "direction": "bullish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "被列為企業應對AI風險不可或缺的資安基礎設施商。經常性收入模式受惠剛性支出成長。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "DELL",
+   "name": "戴爾",
+   "market": "us",
+   "currency": "USD",
+   "sector": "AI 伺服器/組裝",
+   "close": 300.8,
+   "changePct": -8.8457,
+   "closeDate": "2026-12-12",
+   "consensus7": -0.6,
+   "consensus14": -0.6,
+   "score100": -29,
+   "direction": "bearish",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 1,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "Nscale 伺服器可能拿 Dell，融資消息一出就跟著跌；Neo Cloud 倒下對供應鏈不是好事。",
+     "stance": "bearish",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "bearish",
+     "strength": "weak"
+    }
+   ]
+  },
+  {
+   "symbol": "AMD",
+   "name": "AMD",
+   "market": "us",
+   "currency": "USD",
+   "sector": "AI 晶片",
+   "close": 420.28,
+   "changePct": 3.1488,
+   "closeDate": "2026-12-12",
+   "consensus7": -0.22,
+   "consensus14": -0.22,
+   "score100": -11,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 0,
+   "mentionCount": 3,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "賣給一般企業的東西也很難追蹤最終用途，和輝達、Intel 是同一脈絡。",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "note": "今年股價已漲一倍，預估本益比仍高達五十倍以上。成長率與同業趨同下，估值相對不便宜。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bearish",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "NVDA",
+   "name": "輝達",
+   "market": "us",
+   "currency": "USD",
+   "sector": "AI 晶片",
+   "close": 127.53,
+   "changePct": 1.5609,
+   "closeDate": "2026-12-12",
+   "consensus7": -0.13,
+   "consensus14": -0.13,
+   "score100": -6,
+   "direction": "divergent",
+   "creatorCount": 3,
+   "sameDirectionCount": 1,
+   "mentionCount": 9,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "東南亞生意可能改只租不賣、自己審查終端使用者；他關心租賃掛在本體還是子公司，毛利率與估值看法都要重看。",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "單日重挫且復職行情幾乎吐回，聽證與出口管制罰款風險未解。即使調整海外供應模式，市場仍不買單，短線賣壓沉重。",
+     "stance": "bearish",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "雖揭露客戶募資延遲風險，但營收仍有倍增潛力、毛利率維持六成以上。相較Adobe，低估值下想像空間豐富得多。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-05",
+     "label": "EP720",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bearish",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "bearish",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "bullish",
+     "strength": "strong"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "bearish",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "谷哥",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 268.85,
+   "changePct": -1.1508,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 0,
+   "mentionCount": 3,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "舉例前面一堆人笑 Google，AI 世界換手很快，模型與市場看法不斷輪替，別太早下定論。",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "巨頭仍持續發債與股權融資投入AI，並為合作夥伴提供信用擔保。顯示大型業者未因融資收緊而停下資本支出。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "MRVL",
+   "name": "邁威爾 Marvell",
+   "market": "us",
+   "currency": "USD",
+   "sector": "AI 晶片",
+   "close": 148.86,
+   "changePct": 2.5418,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "拿 Marvell 吃下 Lumentum 當例子：獨立雷射廠少一家，買家變少對供應鏈議價不利。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "LITE",
+   "name": "Lumentum",
+   "market": "us",
+   "currency": "USD",
+   "sector": "光通訊",
+   "close": 574.78,
+   "changePct": 4.0138,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "被 Marvell 收購的例子，帶出供應鏈搶貨者變少的問題。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "META",
+   "name": "Meta",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 687.34,
+   "changePct": 5.8521,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 0,
+   "mentionCount": 3,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "實測 Meta 的 Muse 覺得好用，但對資安與資料保全信任度不高，提醒 AI agent 要最小授權、防機器人釣魚。",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "被引述為連現金流充裕的巨頭協助新興雲端商融資都遇到困難。顯示AI債務融資環境明顯收緊。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2383",
+   "name": "台光電",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "半導體製造/設備",
+   "close": 3590.0,
+   "changePct": -9.5718,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "聽眾自述買台光電一週漲三成又吐回，他提醒別題材與軌行兩頭追，季線壓力要尊重。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2376",
+   "name": "技嘉",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 伺服器/組裝",
+   "close": 226.0,
+   "changePct": -3.4188,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 0,
+   "mentionCount": 3,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "note": "彭博查到流入中國的伺服器出自技嘉，他提醒也可能是輾轉轉手，重點在終端流向會不會被追查，不要直接推定。",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "同列台灣伺服器合作夥伴，管制風暴是主要風險來源。節目未給明確多空方向。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2357",
+   "name": "華碩",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 伺服器/組裝",
+   "close": 750.0,
+   "changePct": -2.3438,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 2,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "再次被列入可能踩線客戶的猜測名單。節目強調身分未定，投資人情緒先行緊張。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "AMZN",
+   "name": "亞馬遜",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 252.39,
+   "changePct": 1.0004,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "重啟大額可轉債發行籌資，繼續投入AI建設。節目解讀為巨頭趁弱者退場時擴大版圖。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2317",
+   "name": "鴻海",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 伺服器/組裝",
+   "close": 206.0,
+   "changePct": -3.2864,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "被列為輝達台灣主要合作夥伴之一，市場猜測踩線客戶身分。節目未確認是哪一家，僅提示供應鏈緊張情緒。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "3231",
+   "name": "緯創",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 伺服器/組裝",
+   "close": 149.0,
+   "changePct": -4.7923,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "被點名為台灣AI伺服器合作夥伴之一。節目僅提示監管不確定性，未下方向判斷。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "6669",
+   "name": "緯穎",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 伺服器/組裝",
+   "close": 1400.0,
+   "changePct": -5.4054,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "同列下游伺服器廠名單，面臨出口審查擴散的市場擔憂。基本面方向未在節目中明確表態。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "006208",
+   "name": "富邦台50",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "ETF/指數",
+   "close": 193.7,
+   "changePct": -5.8108,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-11",
+   "latestLabel": "12/11",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "同列核心指數ETF選項，搭配現金保留彈性。長期年化報酬雖不如飆股，但勝過現金與債券。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2454",
+   "name": "聯發科",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 晶片",
+   "close": 3485.0,
+   "changePct": -8.1686,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-10",
+   "latestLabel": "12/10",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "note": "與台積電並列為資金成本上升影響相對有限的大型企業。重點在台灣央行政策兩難，而非個股基本面。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "SOXX",
+   "name": "iShares Semiconductor ETF",
+   "market": "us",
+   "currency": "USD",
+   "sector": "ETF/指數",
+   "close": 133.75,
+   "changePct": 3.8916,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-10",
+   "latestLabel": "12/10",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "note": "被建議為不想在個股間擇時者的分散布局工具。參與半導體趨勢的同時降低單一個股風險。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "SMH",
+   "name": "VanEck Semiconductor ETF",
+   "market": "us",
+   "currency": "USD",
+   "sector": "ETF/指數",
+   "close": 427.03,
+   "changePct": 3.2746,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-10",
+   "latestLabel": "12/10",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "note": "與SOXX並列為半導體分散布局選項。適合以ETF參與趨勢、避免個股擇時。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "AAPL",
+   "name": "蘋果",
+   "market": "us",
+   "currency": "USD",
+   "sector": "其他",
+   "close": 338.65,
+   "changePct": -0.8142,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "EP721",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "note": "美國資金怕調查、狂買蘋果當避風港 parking；他認同放空被炒高的 non-AI 股邏輯合理。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "COST",
+   "name": "好市多",
+   "market": "us",
+   "currency": "USD",
+   "sector": "傳產/金融/消費",
+   "close": 1048.88,
+   "changePct": -1.6355,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "EP721",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "note": "好市多被當避風港狂買，貴但至少不會因供應鏈調查直接爆掉，是資金暫時停泊的地方。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "7765",
+   "name": "中華資安",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "資安",
+   "close": 416.0,
+   "changePct": -3.5921,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "EP721",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "note": "問答點名的台股資安軟體代表；資本支出可能全面往資安開有機會，但目前偏題材與想像空間。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "8234",
+   "name": "新漢",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "資安",
+   "close": 63.7,
+   "changePct": -3.4848,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "EP721",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "note": "泛資安一員，IPC 是缺料受害者；供應鏈反轉、報價下跌時成績才會出來，也連到後量子密碼題材。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "6416",
+   "name": "瑞祺電通",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "資安",
+   "close": 121.0,
+   "changePct": -6.9231,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "EP721",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "note": "泛資安硬體一員，部分連接到後量子密碼題材，偏想像空間。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "6245",
+   "name": "立端",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "資安",
+   "close": 111.5,
+   "changePct": -5.9072,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "EP721",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "note": "泛資安／IPC，客戶偏資安公司；缺料緩解是營運轉折關鍵。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "3564",
+   "name": "其陽",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "資安",
+   "close": 60.1,
+   "changePct": 9.872,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "EP721",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "note": "泛資安硬體一員，與資安客戶、後量子密碼題材一起被提到，目前偏題材面。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "SMCI",
+   "name": "美超微",
+   "market": "us",
+   "currency": "USD",
+   "sector": "AI 伺服器/組裝",
+   "close": 21.58,
+   "changePct": -3.5315,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "台灣走私案牽連其子公司人員，出口管制風暴可能往下游伺服器廠延伸。節目未給明確方向，僅提示監管壓力。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2324",
+   "name": "仁寶",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 伺服器/組裝",
+   "close": 24.2,
+   "changePct": -3.7773,
+   "closeDate": "2026-12-11",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "同樣被列入可能面臨出口審查壓力的伺服器廠。節目強調短期緊繃，但未對個股下方向判斷。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "market": "us",
+   "currency": "USD",
+   "sector": "資安",
+   "close": 231.4,
+   "changePct": -1.3514,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "平台化擴張與管理層策略受肯定，長期持有者不願放空。但股價營收比已高，現階段不適合再加碼。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "JPM",
+   "name": "摩根大通",
+   "market": "us",
+   "currency": "USD",
+   "sector": "傳產/金融/消費",
+   "close": 302.9,
+   "changePct": -0.0924,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "疑似網攻事件一度拖累股價，尾盤收高顯示市場消化加快。節目視其為資安支出的付費方，而非受惠方。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "market": "us",
+   "currency": "USD",
+   "sector": "資安",
+   "close": 439.82,
+   "changePct": 0.1594,
+   "closeDate": "2026-12-12",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-09",
+   "latestLabel": "12/09",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "note": "平台化轉型成效受肯定，但股價營收比衝到約三十倍被空頭狙擊。好公司也要用合理價格買，現價風險報酬不佳。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "name": "加權",
+   "price": 36814.39,
+   "changePct": -5.3131,
+   "date": "2026-12-11"
+  },
+  {
+   "name": "S&P 500",
+   "price": 7066.17,
+   "changePct": 0.2782,
+   "date": "2026-12-12"
+  },
+  {
+   "name": "Nasdaq",
+   "price": 23587.96,
+   "changePct": 1.0869,
+   "date": "2026-12-12"
+  },
+  {
+   "name": "費半",
+   "price": 9167.838,
+   "changePct": 4.2398,
+   "date": "2026-12-12"
+  },
+  {
+   "name": "道瓊",
+   "price": 48993.88,
+   "changePct": -0.3148,
+   "date": "2026-12-12"
+  }
+ ]
+}

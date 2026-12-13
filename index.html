@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consensus Radar — 創作者共識追蹤</title>
+<meta name="description" content="股癌 × 游庭皓 × 財女珍妮・創作者共識追蹤">
+<style>
+:root{--bg:#141311;--surface:#1d1c19;--surface2:#24231f;--text:#ece7dc;--muted:#a39c8d;--border:#33312b;--accent:#c8b88a;--up:#c46a5a;--down:#7d9b76;--neutral:#a39c8d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.55}
+.wrap{max-width:880px;margin:0 auto;padding:20px 16px 64px}
+h1{font-family:"Noto Serif TC",serif;font-size:30px;margin:8px 0 2px;letter-spacing:.02em}
+.sub{color:var(--muted);font-size:13px}
+.quotes{display:flex;gap:0;overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:16px 0;background:var(--surface);scrollbar-width:none}
+.quotes::-webkit-scrollbar{display:none}
+.q{flex:0 0 auto;padding:10px 14px;border-right:1px solid var(--border);min-width:104px}
+.q:last-child{border-right:0}.q .n{font-size:11px;color:var(--muted)}.q .p{font-size:16px;font-weight:600}.q .c{font-size:12px}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--neutral)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;margin:14px 0}
+.gauge{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,#5d7a57,#8a9a7b 30%,#6b675c 50%,#b08a6a 70%,#c46a5a);margin:26px 4px 6px}
+.gauge .pin{position:absolute;top:-7px;width:3px;height:28px;background:var(--text);border-radius:2px;transform:translateX(-50%)}
+.zones{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.bigscore{font-family:"Noto Serif TC",serif;font-size:40px;line-height:1}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px;cursor:pointer;text-align:left;color:var(--text);font:inherit}
+.tile:hover{border-color:var(--accent)}
+.tile .t{font-size:12px;color:var(--muted)}.tile .v{font-size:20px;font-weight:700;margin:2px 0}
+.bar{height:6px;background:var(--surface2);border-radius:3px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--accent)}
+h2{font-family:"Noto Serif TC",serif;font-size:19px;margin:26px 0 10px}
+.row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:11px 14px;margin:8px 0;color:var(--text);font:inherit;cursor:pointer}
+.row:hover{border-color:var(--accent)}
+.row .sym{font-weight:700;min-width:64px}.row .nm{flex:1;color:var(--muted);font-size:13px}
+.badge{font-size:11px;padding:2px 8px;border-radius:99px;border:1px solid var(--border);white-space:nowrap}
+.badge.bullish{color:var(--up);border-color:var(--up)}.badge.bearish{color:var(--down);border-color:var(--down)}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.controls input,.controls select{background:var(--surface);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:9px 12px;font:inherit;font-size:14px}
+.controls input{flex:1;min-width:160px}
+details{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin:8px 0;padding:4px 14px}
+summary{cursor:pointer;padding:10px 0;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"＋ ";color:var(--accent)}details[open] summary::before{content:"－ "}
+.drawer{position:fixed;inset:0;display:none;z-index:20}
+.drawer.open{display:block}
+.drawer .bg{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.drawer .panel{position:absolute;left:0;right:0;bottom:0;max-height:82vh;overflow:auto;background:var(--surface);border-top:1px solid var(--border);border-radius:18px 18px 0 0;padding:18px}
+@media(min-width:720px){.drawer .panel{left:auto;top:0;bottom:0;width:420px;max-height:none;border-radius:0;border-left:1px solid var(--border)}}
+.x{float:right;background:none;border:1px solid var(--border);color:var(--text);border-radius:99px;width:32px;height:32px;cursor:pointer}
+.view{border-top:1px solid var(--border);padding:10px 0}
+.small{font-size:12px;color:var(--muted)}a{color:var(--accent)}
+footer{margin-top:34px;color:var(--muted);font-size:12px;border-top:1px solid var(--border);padding-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="sub">股癌 × 游庭皓 × 財女珍妮</div>
+  <h1>Consensus Radar</h1>
+  <div class="sub">創作者共識追蹤・<span id="updated">載入中…</span></div>
+  <div class="quotes" id="quotes"></div>
+  <div id="app">載入資料中…</div>
+  <footer id="foot"></footer>
+</div>
+<div class="drawer" id="drawer"><div class="bg" id="drawerBg"></div><div class="panel" id="drawerPanel"></div></div>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const stanceZh={bullish:'看多',bearish:'看空',neutral:'中立',mention:'提及'};
+const creatorZh={gooaye:'股癌',yutinghao:'游庭皓',jenny:'財女珍妮'};
+const dirArrow=d=>d==='bullish'?'▲':d==='bearish'?'▼':'●';
+const fmt=(n,d=2)=>n==null?'—':Number(n).toLocaleString('zh-TW',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=n=>n==null?'—':(n>0?'+':'')+Number(n).toFixed(2)+'%';
+const cls=n=>n>0?'up':n<0?'down':'flat';
+let DATA=null;
+
+async function loadQuotes(fallback){
+  const defs=[['加權','^TWII'],['S&P 500','^GSPC'],['Nasdaq','^IXIC'],['費半','^SOX'],['道瓊','^DJI']];
+  const box=$('#quotes');
+  const render=list=>{box.innerHTML=list.map(q=>`<div class="q"><div class="n">${esc(q.name)}</div><div class="p">${fmt(q.price)}</div><div class="c ${cls(q.changePct)}">${pct(q.changePct)}</div></div>`).join('')};
+  if(fallback&&fallback.length)render(fallback);
+  else render(defs.map(([name])=>({name,price:null,changePct:null})));
+  const out=[];
+  for(const [name,sym] of defs){
+    let got=null;
+    const url=`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=5d&interval=1d`;
+    for(const u of [url,'https://api.allorigins.win/raw?url='+encodeURIComponent(url)]){
+      try{
+        const r=await fetch(u); if(!r.ok)continue;
+        const j=await r.json(); const res=j?.chart?.result?.[0]; const m=res?.meta;
+        if(m&&m.regularMarketPrice!=null){
+          const closes=(res?.indicators?.quote?.[0]?.close||[]).filter(v=>v!=null);
+          const prev=closes.length>=2?closes[closes.length-2]:m.previousClose;
+          got={name,price:m.regularMarketPrice,changePct:prev?(m.regularMarketPrice/prev-1)*100:null};
+          break;
+        }
+      }catch(e){}
+    }
+    out.push(got||(fallback||[]).find(q=>q.name===name)||{name,price:null,changePct:null});
+    render(out.concat(defs.slice(out.length).map(([n])=>(fallback||[]).find(q=>q.name===n)||{name:n,price:null,changePct:null})));
+  }
+}
+
+function openCard(c){
+  const views=(c.creatorViews||[]).map(v=>`<div class="view"><b>${esc(creatorZh[v.creator]||v.creator)}</b> <span class="badge ${esc(v.stance)}">${esc(stanceZh[v.stance]||v.stance)}</span> <span class="small">${esc(v.label)}・${esc(v.date)}</span><div>${esc(v.note)}</div></div>`).join('');
+  $('#drawerPanel').innerHTML=`<button class="x" onclick="closeDrawer()">✕</button>
+    <div class="sub">${esc(c.sector||'')}</div><h2 style="margin:4px 0">${esc(c.symbol)} ${esc(c.name)}</h2>
+    <div class="bigscore" style="font-size:26px">${fmt(c.close)} <span class="${cls(c.changePct)}" style="font-size:15px">${pct(c.changePct)}</span></div>
+    <div class="small">收盤 ${esc(c.closeDate||'—')}・共識分數 ${c.score100>0?'+':''}${esc(c.score100)}・${esc(c.creatorCount)} 位創作者提及</div>
+    ${views||'<p class="small">尚無看法紀錄</p>'}`;
+  $('#drawer').classList.add('open');
+}
+function closeDrawer(){$('#drawer').classList.remove('open')}
+$('#drawerBg').onclick=closeDrawer;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
+
+function render(){
+  const d=DATA,o=d.overview||{};
+  $('#updated').textContent='資料更新 '+(d.meta?.updatedAt||'').replace('T',' ').slice(0,16)+'・股價至 '+(d.meta?.priceDate||'—');
+  const score=o.directionScore??0, pos=Math.max(0,Math.min(100,(score+100)/2));
+  const divergent=d.cards.filter(c=>{const s=new Set((c.creatorViews||[]).map(v=>v.stance));return s.has('bullish')&&s.has('bearish')});
+  const top=(o.topTargets||[]).slice(0,5);
+  const sectors=[...(d.sectors||[])].sort((a,b)=>b.score100-a.score100).slice(0,3);
+  $('#app').innerHTML=`
+  <section class="card">
+    <div class="sub">共識方向指數</div>
+    <div style="display:flex;align-items:baseline;gap:12px"><div class="bigscore">${score>0?'+':''}${score}</div><div>${esc(o.directionLabel||'')}</div></div>
+    <div class="gauge"><div class="pin" style="left:${pos}%"></div></div>
+    <div class="zones"><span>強空</span><span>偏空</span><span>中性</span><span>偏多</span><span>強多</span></div>
+    <p>${esc(o.headline||'')}</p><p class="small">${esc(o.directionBasis||'')}</p>
+  </section>
+  <div class="tiles">
+    <button class="tile" onclick="document.getElementById('list').scrollIntoView({behavior:'smooth'})"><div class="t">分歧標的</div><div class="v">${divergent.length} 檔</div><div class="small">${divergent.map(c=>esc(c.symbol)).join('、')||'無'}</div></button>
+    <button class="tile" onclick="document.getElementById('sectors').scrollIntoView({behavior:'smooth'})"><div class="t">最強族群</div><div class="v">${esc(sectors[0]?.sector||'—')}</div><div class="small">分數 ${sectors[0]?.score100>0?'+':''}${esc(sectors[0]?.score100??'—')}</div></button>
+    <button class="tile" onclick="document.getElementById('eps').scrollIntoView({behavior:'smooth'})"><div class="t">追蹤集數</div><div class="v">${(d.episodes||[]).length} 集</div><div class="small">三位創作者</div></button>
+    <button class="tile" onclick="document.getElementById('list').scrollIntoView({behavior:'smooth'})"><div class="t">標的總數</div><div class="v">${d.cards.length} 檔</div><div class="small">點標的看三人看法</div></button>
+  </div>
+  <h2>重點目標</h2>
+  ${top.map(t=>`<button class="row" data-sym="${esc(t.symbol)}"><span class="sym">${dirArrow(t.direction)} ${esc(t.symbol)}</span><span class="nm">${esc(t.name)}・${esc(t.sector)}</span><span class="badge ${esc(t.direction)}">${t.score100>0?'+':''}${esc(t.score100)}</span></button>`).join('')}
+  <h2>三位創作者最新看法</h2>
+  <div class="tiles">${(d.creators||[]).map(c=>`<div class="tile" style="cursor:default"><div class="t">${esc(c.latestDate)}・${esc(c.episodeCount)} 集</div><div class="v">${esc(c.name)} <span class="badge">${esc(c.stanceLabel)}</span></div><div class="small">${esc(c.oneLiner)}</div></div>`).join('')}</div>
+  <h2 id="sectors">族群趨勢</h2>
+  ${(d.sectors||[]).map(s=>`<div class="row" style="cursor:default"><span class="sym" style="min-width:120px">${esc(s.sector)}</span><span class="nm">${esc(s.tickerCount)} 檔</span><span class="${cls(s.score100)}">${s.score100>0?'+':''}${esc(s.score100)}</span></div>`).join('')}
+  <h2 id="list">標的清單</h2>
+  <div class="controls">
+    <input id="q" type="search" placeholder="搜尋代號或名稱">
+    <select id="f"><option value="">全部方向</option><option value="bullish">看多</option><option value="bearish">看空</option><option value="neutral">中立</option><option value="divergent">分歧</option></select>
+    <select id="sort"><option value="score">依分數</option><option value="recent">依最新提及</option><option value="change">依漲跌</option></select>
+  </div>
+  <div id="rows"></div>
+  <h2 id="eps">節目摘要</h2>
+  ${(d.episodes||[]).map(e=>`<details><summary>${esc(creatorZh[e.creator]||e.creator)} ${esc(e.label)}・${esc(e.date)}</summary><p><b>${esc(e.title)}</b></p><p>${esc(e.summary)}</p>${e.sourceUrl?`<p class="small">來源：<a href="${esc(e.sourceUrl)}" target="_blank" rel="noopener">公開逐字稿／摘要</a></p>`:''}</details>`).join('')}
+  <details><summary>計分方式</summary><p class="small">近 7／14 天看法加權：看多 +1、看空 −1、中立 0、僅提及 +0.25；同一創作者同標的以最近看法為主、舊看法衰減。方向指數 −100～+100，由共識與單人方向綜合推估，樣本累積中，僅供資訊整理參考。</p></details>`;
+  const draw=()=>{
+    const q=$('#q').value.trim().toLowerCase(),f=$('#f').value,sort=$('#sort').value;
+    let list=d.cards.filter(c=>{
+      if(q&&!(c.symbol.toLowerCase().includes(q)||(c.name||'').toLowerCase().includes(q)))return false;
+      if(f==='divergent')return divergent.includes(c);
+      if(f&&c.direction!==f)return false;
+      return true;
+    });
+    list.sort((a,b)=>sort==='recent'?String(b.latestDate).localeCompare(String(a.latestDate)):sort==='change'?(b.changePct??-999)-(a.changePct??-999):(b.score100??0)-(a.score100??0));
+    $('#rows').innerHTML=list.map(c=>`<button class="row" data-sym="${esc(c.symbol)}"><span class="sym">${dirArrow(c.direction)} ${esc(c.symbol)}</span><span class="nm">${esc(c.name)}・${esc(c.sector||'')}</span><span>${fmt(c.close)}</span><span class="${cls(c.changePct)}">${pct(c.changePct)}</span><span class="badge ${esc(c.direction)}">${c.score100>0?'+':''}${esc(c.score100)}</span></button>`).join('')||'<p class="small">沒有符合的標的</p>';
+    bindRows();
+  };
+  const bindRows=()=>document.querySelectorAll('[data-sym]').forEach(el=>el.onclick=()=>{const c=d.cards.find(x=>x.symbol===el.dataset.sym);if(c)openCard(c)});
+  ['q','f','sort'].forEach(id=>$('#'+id).addEventListener('input',draw));
+  draw();bindRows();
+  $('#foot').innerHTML=`${esc(d.meta?.disclaimer||'非投資建議。')}<br>資料來源：${esc(d.meta?.source||'')}<br>報價為公開市場資料，可能延遲；抓不到時顯示「—」。`;
+}
+
+fetch('data.json?t='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+  .then(d=>{DATA=d;render();loadQuotes(d.quotes||[])})
+  .catch(e=>{$('#app').textContent='資料載入失敗，請稍後重新整理。';loadQuotes([])});
+setInterval(()=>{if(DATA)loadQuotes(DATA.quotes||[])},60000);
+</script>
+</body>
+</html>
