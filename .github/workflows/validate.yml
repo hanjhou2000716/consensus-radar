@@ -30,6 +30,7 @@ jobs:
           python -m pip install --disable-pip-version-check playwright==1.55.0
           python -m playwright install --with-deps chromium
       - name: Run real browser acceptance suite
+        timeout-minutes: 10
         env:
           CR_UI_ARTIFACTS: ${{ runner.temp }}/cr-ui-artifacts
         run: python -m unittest discover -s tests -p "test_ui_acceptance.py" -v
