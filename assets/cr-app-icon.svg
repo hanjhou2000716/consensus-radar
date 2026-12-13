@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="104" fill="#141311"/><circle cx="256" cy="190" r="165" fill="none" stroke="#C6AA76" stroke-width="8"/><circle cx="256" cy="190" r="112" fill="none" stroke="#C6AA76" stroke-width="5" opacity=".62"/><circle cx="256" cy="190" r="58" fill="none" stroke="#C6AA76" stroke-width="5" opacity=".48"/><path d="M256 190 382 82" fill="none" stroke="#C6AA76" stroke-width="12" stroke-linecap="round"/><path d="M371 132a128 128 0 0 1 16 76" fill="none" stroke="#E57373" stroke-width="14" stroke-linecap="round"/><circle cx="256" cy="190" r="15" fill="#ECE7DC"/><text x="256" y="458" text-anchor="middle" fill="#ECE7DC" font-family="Georgia,serif" font-size="66" font-weight="600" letter-spacing="8">CR</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<rect width="128" height="128" rx="20" fill="#0d253b"/>
+<title id="title">Consensus Radar CR</title><desc id="desc">以雷達圓弧與幾何 R 組成的深藍標誌，帶有一個橘色訊號點。</desc>
+<path d="M97 32 A45 45 0 1 0 97 96" fill="none" stroke="#fbfbf9" stroke-width="8" stroke-linecap="round"/>
+<path fill="#fbfbf9" fill-rule="evenodd" d="M52 34h20c16 0 26 9 26 23 0 11-6 18-17 21l20 24H83L65 80h-1v22H52zm12 11v23h8c8 0 13-3 13-11 0-8-5-12-13-12z"/>
+<circle cx="42" cy="64" r="4.5" fill="#c77b43"/>
+</svg>

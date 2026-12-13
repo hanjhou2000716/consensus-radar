@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 128" role="img" aria-labelledby="title desc">
+<title id="title">Consensus Radar</title>
+<desc id="desc">以雷達 C 圓弧、幾何 R 與單一訊號點組成的全名標誌；字標由內嵌向量路徑繪製。</desc>
+<g><path d="M97 32 A45 45 0 1 0 97 96" fill="none" stroke="#244967" stroke-width="8" stroke-linecap="round"/>
+<path fill="#244967" fill-rule="evenodd" d="M52 34h20c16 0 26 9 26 23 0 11-6 18-17 21l20 24H83L65 80h-1v22H52zm12 11v23h8c8 0 13-3 13-11 0-8-5-12-13-12z"/>
+<circle cx="42" cy="64" r="4.5" fill="#c77b43"/>
+</g>
+<defs>
+  <g id="glyph-C"><path d="M24 4H12C5 4 2 8 2 14V26C2 32 5 36 12 36H24M17 4H24M17 36H24"/></g>
+  <g id="glyph-O"><path d="M12 3C5 3 2 8 2 20S5 37 12 37 22 32 22 20 19 3 12 3ZM7 3H17M7 37H17"/></g>
+  <g id="glyph-N"><path d="M3 37V3L23 37V3M0 3H7M19 3H26M0 37H7M19 37H26"/></g>
+  <g id="glyph-S"><path d="M23 5C19 2 8 2 4 7 0 13 5 17 13 20S25 26 21 32C17 39 7 37 2 34M16 4H24M0 36H8"/></g>
+  <g id="glyph-E"><path d="M22 3H4V37H22M4 20H19M0 3H8M0 37H8M16 3H25M16 20H22M16 37H25"/></g>
+  <g id="glyph-U"><path d="M3 3V25C3 33 7 37 13 37S23 33 23 25V3M0 3H7M19 3H26"/></g>
+  <g id="glyph-R"><path d="M4 37V3H14C21 3 24 7 24 13S20 22 14 22H4M15 22L25 37M0 3H8M0 37H8M18 37H27"/></g>
+  <g id="glyph-A"><path d="M2 37L11 3H16L25 37M6 23H21M0 37H7M20 37H27"/></g>
+  <g id="glyph-D"><path d="M4 3V37H12C21 37 24 30 24 20S21 3 12 3H4M0 3H8M0 37H8M16 3H25M16 37H25"/></g>
+</defs>
+<g fill="none" stroke="#1d3044" stroke-width="2.1" stroke-linecap="square" stroke-linejoin="round" transform="translate(148 0)">
+  <use href="#glyph-C" x="0"/><use href="#glyph-O" x="28"/><use href="#glyph-N" x="56"/><use href="#glyph-S" x="84"/><use href="#glyph-E" x="112"/><use href="#glyph-N" x="140"/><use href="#glyph-S" x="168"/><use href="#glyph-U" x="196"/><use href="#glyph-S" x="224"/>
+  <use href="#glyph-R" x="266"/><use href="#glyph-A" x="294"/><use href="#glyph-D" x="322"/><use href="#glyph-A" x="350"/><use href="#glyph-R" x="378"/>
+</g>
+<path d="M149 96H574" fill="none" stroke="#ced5d8" stroke-width="1"/>
+</svg>

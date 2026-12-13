@@ -6,7 +6,7 @@ PRStK ｜ D.inv ｜ CR。Consensus Radar 是 GitHub Pages 上的創作者觀點�
 
 - `index.html` — App 主畫面與資料瀏覽：方向量表、重點目標、創作者看法、族群趨勢、標的搜尋／篩選／排序、標的詳情與節目摘要。支援窄螢幕與桌面版。
 - `watchlist.js` — 自選標的管理。Telegram Mini App 內透過 Telegram CloudStorage 同步，其他瀏覽器儲存在本機。
-- `scripts/validate_app.py`、`tests/test_update_prices.py` — HTML、PWA 資源、資料及價格更新失敗情境驗證。
+- `scripts/validate_app.py`、`tests/test_update_prices.py`、`tests/test_ui_acceptance.py` — HTML、PWA 資源、資料、價格更新失敗情境及 Chromium 瀏覽器驗收。
 - `data.json` — 全部內容資料：`meta`、`overview`（方向指數與重點目標）、`creators`、`sectors`、`episodes`（節目摘要）、`cards`（標的與三人看法）、`quotes`（指數報價備援）。外部更新只要改這個檔，頁面即同步。
 - `scripts/update_prices.py` — 從公開市場資料抓收盤價，只更新價格欄位（`cards[].close/changePct/closeDate`、`quotes`、`meta.priceDate/pricesUpdatedAt`），不動判讀內容；抓不到的標的保留舊值。
 - `.github/workflows/update-prices.yml` — GitHub Actions 定時更新價格並 commit：
@@ -20,10 +20,13 @@ PRStK ｜ D.inv ｜ CR。Consensus Radar 是 GitHub Pages 上的創作者觀點�
 
 ```bash
 python scripts/validate_app.py
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -p "test_update_prices.py" -v
+python -m pip install playwright==1.55.0
+python -m playwright install chromium
+python -m unittest discover -s tests -p "test_ui_acceptance.py" -v
 ```
 
-GitHub Actions 也會在 pull request 與 `main` 更新時執行相同檢查。
+瀏覽器驗收會啟動本機靜態伺服器，實際檢查手機到桌面寬度、搜尋／篩選／排序、詳細資料、自選、Telegram CloudStorage 成功與失敗情境及離線快取。測試輸出桌面與手機截圖到暫存目錄；GitHub Actions 會保存截圖 artifact。CloudStorage 模擬只驗證前端處理方式，不代表已通過真實 Telegram 帳號驗證。
 
 ## App 與 Telegram 使用
 
