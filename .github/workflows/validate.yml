@@ -13,8 +13,6 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    env:
-      CR_UI_ARTIFACTS: ${{ runner.temp }}/cr-ui-artifacts
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,6 +30,8 @@ jobs:
           python -m pip install --disable-pip-version-check playwright==1.55.0
           python -m playwright install --with-deps chromium
       - name: Run real browser acceptance suite
+        env:
+          CR_UI_ARTIFACTS: ${{ runner.temp }}/cr-ui-artifacts
         run: python -m unittest discover -s tests -p "test_ui_acceptance.py" -v
       - name: Compile Python scripts
         run: python -m py_compile scripts/update_prices.py scripts/validate_app.py
