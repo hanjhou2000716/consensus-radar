@@ -1,5 +1,6 @@
 (() => {
-  const key = "consensus-radar.watchlist.v1";
+  const key = "consensus-radar_watchlist_v1";
+  const legacyKey = "consensus-radar.watchlist.v1";
   const tg = window.Telegram && window.Telegram.WebApp;
   const cloud = tg && tg.CloudStorage;
   let symbols = new Set();
@@ -11,7 +12,7 @@
     try { const data = JSON.parse(value || "[]"); return Array.isArray(data) ? data.filter((item) => typeof item === "string") : []; }
     catch (_) { return []; }
   };
-  const readLocal = () => { try { return parse(localStorage.getItem(key)); } catch (_) { return []; } };
+  const readLocal = () => { try { const current = localStorage.getItem(key); return parse(current === null ? localStorage.getItem(legacyKey) : current); } catch (_) { return []; } };
   const writeLocal = () => { try { localStorage.setItem(key, JSON.stringify([...symbols])); } catch (_) {} };
   const updateStatus = () => {
     const node = document.getElementById("network-status");
