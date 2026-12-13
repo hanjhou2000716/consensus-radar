@@ -4,11 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Consensus Radar — 創作者共識追蹤</title>
-<meta name="description" content="股癌 × 游庭皓 × 財女珍妮・創作者共識追蹤">
+<meta name="description" content="PRStK Lab × D.inv × Consensus Radar，追蹤財經創作者觀點與市場共識。">
+<meta name="theme-color" content="#141311">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./assets/cr-app-icon.svg">
+<link rel="apple-touch-icon" href="./assets/cr-app-icon.png">
+<script src="https://telegram.org/js/telegram-web-app.js?61"></script>
 <style>
-:root{--bg:#141311;--surface:#1d1c19;--surface2:#24231f;--text:#ece7dc;--muted:#a39c8d;--border:#33312b;--accent:#c8b88a;--up:#c46a5a;--down:#7d9b76;--neutral:#a39c8d}
+:root{color-scheme:dark;--bg:#141311;--surface:#1d1c19;--surface2:#24231f;--text:#ece7dc;--muted:#a39c8d;--border:#33312b;--accent:#c6aa76;--up:#e57373;--down:#65b99a;--neutral:#969696}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.55}
-.wrap{max-width:880px;margin:0 auto;padding:20px 16px 64px}
+.wrap{width:min(100% - 32px,1200px);margin:0 auto;padding:24px 0 calc(76px + env(safe-area-inset-bottom))}
 h1{font-family:"Noto Serif TC",serif;font-size:30px;margin:8px 0 2px;letter-spacing:.02em}
 .sub{color:var(--muted);font-size:13px}
 .quotes{display:flex;gap:0;overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:16px 0;background:var(--surface);scrollbar-width:none}
@@ -49,18 +54,68 @@ summary::before{content:"＋ ";color:var(--accent)}details[open] summary::before
 .view{border-top:1px solid var(--border);padding:10px 0}
 .small{font-size:12px;color:var(--muted)}a{color:var(--accent)}
 footer{margin-top:34px;color:var(--muted);font-size:12px;border-top:1px solid var(--border);padding-top:14px}
+
+.brand-header{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:4px 0 18px;border-bottom:1px solid var(--border)}
+.brand-lockup{display:flex;align-items:center;gap:14px;min-width:0}
+.brand-prstk{width:132px;height:34px;object-fit:contain}.brand-dinv{width:94px;height:38px;object-fit:contain}.brand-cr{width:70px;height:40px;object-fit:contain}
+.brand-divider{width:1px;height:28px;background:var(--border);flex:0 0 1px}
+.brand-meta{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12px;white-space:nowrap}
+.lab-badge{border:1px solid var(--border);border-radius:99px;padding:5px 10px;color:var(--accent);letter-spacing:.04em}
+#network-status.offline{color:var(--up)}.page-intro{padding:24px 0 4px}
+.page-intro h1{font-size:clamp(28px,4vw,40px);margin:0 0 4px}
+.eyebrow{font-size:10px;letter-spacing:.16em;color:var(--accent);margin:0 0 6px}
+.bottom-nav{display:none}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.watch-button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 15px;margin:16px 0 6px;border:1px solid var(--accent);border-radius:10px;background:transparent;color:var(--accent);font:inherit;font-weight:650;cursor:pointer}
+#watchRows .row{border-color:color-mix(in srgb,var(--accent) 42%,var(--border))}
+@media(min-width:1024px){.wrap{width:min(100% - 56px,1280px)}#app .tiles{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.row{padding:12px 16px}}
+@media(max-width:719px){
+.wrap{width:calc(100% - 24px);padding-top:14px;padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+.brand-header{align-items:flex-start;flex-direction:column;gap:10px;padding-bottom:12px}.brand-lockup{gap:9px}
+.brand-prstk{width:110px;height:30px}.brand-dinv{width:78px;height:32px}.brand-cr{width:59px;height:34px}.brand-divider{height:22px}
+.brand-meta{width:100%;justify-content:space-between}.quotes{margin:12px -12px;border-left:0;border-right:0;border-radius:0}
+.q{min-width:96px;padding:9px 11px}.card{padding:14px;border-radius:12px}
+.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tile{padding:11px;min-width:0}.tile .v{font-size:18px}
+.row{gap:7px;padding:10px 9px;margin:7px 0;border-radius:10px}.row .sym{min-width:0;font-size:12px}.row .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}
+#rows .row{display:grid;grid-template-columns:minmax(64px,auto) minmax(0,1fr) auto auto;align-items:center}
+#rows .row .sym{grid-column:1;grid-row:1 / span 2}#rows .row .nm{grid-column:2;grid-row:1 / span 2;min-width:0}
+#rows .row span:nth-child(3){grid-column:3;grid-row:1;font-size:12px}#rows .row span:nth-child(4){grid-column:4;grid-row:1;font-size:11px}
+#rows .row .badge{grid-column:4;grid-row:2;justify-self:end}
+#watchRows .row{display:grid;grid-template-columns:minmax(64px,auto) minmax(0,1fr) auto auto}
+#watchRows .row .sym,#watchRows .row .nm{grid-row:1}#watchRows .row .badge{grid-column:4}
+.bottom-nav{position:fixed;z-index:15;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);padding:8px 8px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--border);background:rgba(20,19,17,.96);backdrop-filter:blur(14px)}
+.bottom-nav a{text-align:center;padding:7px 4px;text-decoration:none;color:var(--muted);font-size:12px}
+.bottom-nav a:active,.bottom-nav a:focus{color:var(--accent)}
+}
+@media(max-width:360px){.brand-prstk{width:92px}.brand-dinv{width:67px}.brand-cr{width:52px}.brand-lockup{gap:7px}#rows .row{grid-template-columns:58px minmax(0,1fr) auto}#rows .row span:nth-child(4){display:none}#rows .row .badge{grid-column:3;grid-row:1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="sub">股癌 × 游庭皓 × 財女珍妮</div>
-  <h1>Consensus Radar</h1>
-  <div class="sub">創作者共識追蹤・<span id="updated">載入中…</span></div>
+  <header class="brand-header">
+    <div class="brand-lockup" aria-label="PRStK、D.inv、CR">
+      <img class="brand-prstk" src="./assets/brand-prstk.png" alt="PRStK">
+      <span class="brand-divider" aria-hidden="true"></span>
+      <img class="brand-dinv" src="./assets/brand-dinv.png" alt="D.inv">
+      <span class="brand-divider" aria-hidden="true"></span>
+      <img class="brand-cr" src="./assets/cr-mark.svg" alt="CR">
+    </div>
+    <div class="brand-meta"><span class="lab-badge">PRStK Lab</span><span id="network-status" aria-live="polite">資料載入中</span></div>
+  </header>
+  <section class="page-intro">
+    <p class="eyebrow">PRStK LAB · D.INV</p>
+    <h1>Consensus Radar</h1>
+    <p class="sub">共識雷達・財經創作者觀點追蹤</p>
+    <p class="small"><span id="updated">載入中…</span></p>
+  </section>
   <div class="quotes" id="quotes"></div>
   <div id="app">載入資料中…</div>
   <footer id="foot"></footer>
 </div>
 <div class="drawer" id="drawer"><div class="bg" id="drawerBg"></div><div class="panel" id="drawerPanel"></div></div>
+<nav class="bottom-nav" aria-label="快速導覽"><a href="#overview">總覽</a><a href="#list">標的</a><a href="#watchlist">自選</a><a href="#eps">節目</a></nav>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -121,7 +176,7 @@ function render(){
   const sectors=[...(d.sectors||[])].sort((a,b)=>b.score100-a.score100).slice(0,3);
   $('#app').innerHTML=`
   <section class="card">
-    <div class="sub">共識方向指數</div>
+    <div id="overview" class="sub">共識方向指數</div>
     <div style="display:flex;align-items:baseline;gap:12px"><div class="bigscore">${score>0?'+':''}${score}</div><div>${esc(o.directionLabel||'')}</div></div>
     <div class="gauge"><div class="pin" style="left:${pos}%"></div></div>
     <div class="zones"><span>強空</span><span>偏空</span><span>中性</span><span>偏多</span><span>強多</span></div>
@@ -172,5 +227,6 @@ fetch('data.json?t='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);ret
   .catch(e=>{$('#app').textContent='資料載入失敗，請稍後重新整理。';loadQuotes([])});
 setInterval(()=>{if(DATA)loadQuotes(DATA.quotes||[])},60000);
 </script>
+<script src="./watchlist.js"></script>
 </body>
 </html>
