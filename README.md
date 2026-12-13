@@ -6,12 +6,24 @@ PRStK ｜ D.inv ｜ CR。Consensus Radar 是 GitHub Pages 上的創作者觀點�
 
 - `index.html` — App 主畫面與資料瀏覽：方向量表、重點目標、創作者看法、族群趨勢、標的搜尋／篩選／排序、標的詳情與節目摘要。支援窄螢幕與桌面版。
 - `watchlist.js` — 自選標的管理。Telegram Mini App 內透過 Telegram CloudStorage 同步，其他瀏覽器儲存在本機。
+- `scripts/validate_app.py`、`tests/test_update_prices.py` — HTML、PWA 資源、資料及價格更新失敗情境驗證。
 - `data.json` — 全部內容資料：`meta`、`overview`（方向指數與重點目標）、`creators`、`sectors`、`episodes`（節目摘要）、`cards`（標的與三人看法）、`quotes`（指數報價備援）。外部更新只要改這個檔，頁面即同步。
 - `scripts/update_prices.py` — 從公開市場資料抓收盤價，只更新價格欄位（`cards[].close/changePct/closeDate`、`quotes`、`meta.priceDate/pricesUpdatedAt`），不動判讀內容；抓不到的標的保留舊值。
 - `.github/workflows/update-prices.yml` — GitHub Actions 定時更新價格並 commit：
   - 平日 14:10（Asia/Taipei，台股盤後）
   - 平日 05:10（Asia/Taipei，美股盤後）
   - 也可手動觸發（Actions → Update prices → Run workflow）
+
+- `.github/workflows/validate.yml` — Pull Request 與 `main` 更新時執行前端與價格更新檢查。
+
+## 本機驗證
+
+```bash
+python scripts/validate_app.py
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions 也會在 pull request 與 `main` 更新時執行相同檢查。
 
 ## App 與 Telegram 使用
 
