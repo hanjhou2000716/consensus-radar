@@ -60,6 +60,13 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page = context.new_page()
         page.set_default_timeout(10000)
         page.set_default_navigation_timeout(15000)
+        original_wait_for_function = page.wait_for_function
+
+        def bounded_wait_for_function(*args, **kwargs):
+            kwargs.setdefault("timeout", 10000)
+            return original_wait_for_function(*args, **kwargs)
+
+        page.wait_for_function = bounded_wait_for_function
         page.on("pageerror", lambda error: self.page_errors.append(str(error)))
         page.route(
             "https://telegram.org/**",
