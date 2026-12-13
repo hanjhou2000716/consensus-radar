@@ -148,7 +148,7 @@
       list.append(message);
       return;
     }
-    const cards = typeof DATA !== "undefined" && Array.isArray(DATA.cards) ? DATA.cards : [];
+    const cards = typeof DATA !== "undefined" && DATA && Array.isArray(DATA.cards) ? DATA.cards : [];
     const saved = cards.filter((card) => symbols.has(card.symbol)).sort((a, b) => (b.score100 ?? 0) - (a.score100 ?? 0));
     if (!saved.length) {
       const empty = document.createElement("p");
