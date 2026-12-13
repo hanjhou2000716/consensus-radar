@@ -94,7 +94,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
   const writeCloud = (state) => localStorage.setItem(cloudStorageKey, JSON.stringify(state));
   if (cfg.seed) {
     const state = readCloud();
-    state.consensus-radar_watchlist_v1 = JSON.stringify(cfg.seed);
+    state["consensus-radar_watchlist_v1"] = JSON.stringify(cfg.seed);
     writeCloud(state);
   }
   window.Telegram = { WebApp: {
