@@ -58,6 +58,8 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
     def new_page(self, telegram: dict | None = None) -> tuple[BrowserContext, Page]:
         context = self.browser.new_context(viewport={"width": 1440, "height": 900})
         page = context.new_page()
+        page.set_default_timeout(10000)
+        page.set_default_navigation_timeout(15000)
         page.on("pageerror", lambda error: self.page_errors.append(str(error)))
         page.route(
             "https://telegram.org/**",
