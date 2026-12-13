@@ -395,12 +395,16 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
 
     def test_pwa_service_worker_caches_watchlist_and_offline_snapshot(self) -> None:
         page = self.page
-        page.evaluate(
+        worker_ready = page.evaluate(
             """async () => {
               await caches.open("prstklab-detector-preserve-test");
-              await navigator.serviceWorker.ready;
+              return Promise.race([
+                navigator.serviceWorker.ready.then(() => true),
+                new Promise((resolve) => setTimeout(() => resolve(false), 10000))
+              ]);
             }"""
         )
+        self.assertTrue(worker_ready, "service worker registration did not become ready within 10 seconds")
         page.wait_for_function("navigator.serviceWorker.controller !== null", timeout=10000)
         cache_state = page.evaluate(
             """async () => {
