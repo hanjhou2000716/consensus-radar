@@ -21,7 +21,7 @@ self.addEventListener('fetch',event=>{
     return;
   }
   if(request.mode==='navigate'){
-    event.respondWith(fetch(request).then(async response=>{if(response.ok)await caches.open(SHELL_CACHE).then(cache=>cache.put('./index.html',response.clone()));return response}).catch(async()=>await caches.match('./index.html')||new Response('目前離線，尚無可用的頁面快取。',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})));
+    event.respondWith(fetch(request).then(async response=>{if(response.ok)await caches.open(SHELL_CACHE).then(cache=>cache.put('./index.html',response.clone()));return response}).catch(async()=>{const shell=await caches.open(SHELL_CACHE);return await shell.match(request)||await shell.match(SCOPE_URL.href)||await shell.match(new URL('index.html',SCOPE_URL).href)||new Response('目前離線，尚無可用的頁面快取。',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}));
     return;
   }
   if(url.pathname.startsWith(SCOPE_URL.pathname)&&(url.pathname.endsWith('/manifest.webmanifest')||url.pathname.includes('/assets/'))){
