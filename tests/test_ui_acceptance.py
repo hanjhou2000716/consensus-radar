@@ -253,6 +253,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             "() => document.querySelector('#cr-watch-button')?.getAttribute('aria-pressed') === 'false'"
         )
         self.assertEqual(page.locator("#watchRows .row").count(), 0)
+        page.get_by_role("button", name="關閉標的詳細資料").click()
 
         summary = page.locator("#episodes details summary").first
         details = page.locator("#episodes details").first
