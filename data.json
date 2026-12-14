@@ -2,7 +2,7 @@
  "meta": {
   "title": "Consensus Radar",
   "subtitle": "股癌 × 游庭皓 × 財女珍妮・創作者共識追蹤",
-  "updatedAt": "2026-12-14T10:47:28+08:00",
+  "updatedAt": "2026-12-14T22:04:07+08:00",
   "priceDate": "2026-12-14",
   "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要），股價為公開市場收盤資料",
   "disclaimer": "本頁為公開資訊整理，非投資建議。",
@@ -96,13 +96,13 @@
   },
   {
    "creator": "jenny",
-   "episodeCount": 3,
-   "latestDate": "2026-12-11",
-   "latestTitle": "2026/12/11(五) AI缺錢了，資料中心開始停？",
+   "episodeCount": 4,
+   "latestDate": "2026-12-14",
+   "latestTitle": "2026/12/14(一) 年底還有反彈嗎？",
    "name": "財女珍妮",
-   "oneLiner": "新興雲端商暫停資料中心建設、輝達揭露客戶募資延遲風險，美股全面重挫",
+   "oneLiner": "年底震盪下避免追高殺低，不全面棄守 AI，並篩選估值合理的成長股；她相對看好博通，同時提醒輝達新規對二線雲端商與部分供應鏈的風險。",
    "short": "珍",
-   "stanceLabel": "偏多",
+   "stanceLabel": "謹慎",
    "weight": 1,
    "weightSample": 0
   }
@@ -218,6 +218,16 @@
    "sourceUrl": "https://www.youtube.com/watch?v=V1OowMl34Yg",
    "summary": "他認為這波下跌主因是流動性被抽乾與情緒反身性，而非 AI 基本面崩壞；聯準會雖仍升息抗通膨，但已重啟小規模準備金管理購債，可能是築底過程的早期訊號。不過投降式賣壓與底部確認尚未出現，現階段重點是避開槓桿、等聯準會流動性轉向，而非急著猜底。",
    "title": "2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】"
+  },
+  {
+   "creator": "jenny",
+   "date": "2026-12-14",
+   "ep": 20261214,
+   "label": "12/14",
+   "mentionCount": 18,
+   "sourceUrl": "https://tinboker.com/episode/e55a9f33_fe57ae30c8e55b94",
+   "summary": "年底美股震盪但半導體反彈，她建議避免追高殺低，留意資金輪動與跌深股反彈，同時不必全面棄守 AI。她提醒輝達「只租不賣」政策可能限制二線雲端商融資與擴張，並認為估值較合理、較少受晶片禁令直接衝擊的博通仍具長期吸引力。",
+   "title": "2026/12/14(一) 年底還有反彈嗎？"
   },
   {
    "creator": "gooaye",
