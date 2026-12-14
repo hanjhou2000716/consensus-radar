@@ -131,9 +131,10 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
     def load_app(self, page: Page, url: str | None = None) -> None:
         page.goto(url or self.base_url, wait_until="load")
         page.wait_for_selector("#overview", timeout=15000)
-        page.wait_for_function("document.querySelectorAll('#quotes .q').length === 5", timeout=15000)
-        page.wait_for_selector("#rows .row", timeout=15000)
-        page.wait_for_selector("#watchlist-section")
+        page.wait_for_selector("#highlights", timeout=15000)
+        page.wait_for_function("document.querySelector('#rows .row') !== null", timeout=15000)
+        page.wait_for_selector("#watchlist-section", state="attached", timeout=15000)
+        page.locator("#list > summary").click()
 
     def test_brand_navigation_market_and_responsive_widths(self) -> None:
         page = self.page
@@ -147,23 +148,25 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         self.assertEqual(page.locator(".detector-return").get_attribute("target"), None)
         self.assertIn("prstklab-stk-detector", page.locator(".detector-return").get_attribute("href") or "")
         self.assertEqual(page.locator(".quick-nav a").count(), 4)
-        expected = ["#overview", "#list", "#watchlist", "#eps"]
+        self.assertEqual([page.locator(".quick-nav a").nth(i).inner_text() for i in range(4)], ["重點", "族群", "標的", "節目"])
+        expected = ["#highlights", "#sectors", "#list", "#episodes"]
         self.assertEqual(
             [page.locator(".quick-nav a").nth(i).get_attribute("href") for i in range(4)],
             expected,
         )
         for anchor in expected:
             self.assertTrue(page.locator(anchor).count(), f"missing quick navigation target {anchor}")
-        for obsolete in ("Telegram Mini App", "PRStK LAB · D.INV"):
+        for obsolete in ("Telegram Mini App", "PRStK LAB · D.INV", "市場指數", "追蹤集數", "標的總數", "Telegram 自選已讀取"):
             self.assertNotIn(obsolete, page.locator("body").inner_text())
-        self.assertEqual(page.locator("#quotes .q").count(), 5)
-        self.assertEqual(
-            [page.locator("#quotes .q").nth(i).locator(".n").inner_text() for i in range(5)],
-            [quote["name"] for quote in self.data["quotes"]],
-        )
-        up_color = page.locator("#quotes .q .c.up").first.evaluate("(el) => getComputedStyle(el).color")
-        down_color = page.locator("#quotes .q .c.down").first.evaluate("(el) => getComputedStyle(el).color")
-        self.assertNotEqual(up_color, down_color)
+        self.assertEqual(page.locator(".quote-panel").count(), 0)
+        self.assertEqual(page.locator(".stat-card").count(), 2)
+        self.assertEqual(page.locator(".creator-card").count(), 3)
+        self.assertEqual(page.locator("#list #watchlist-section").count(), 1)
+        self.assertEqual(page.locator("#network-status").evaluate("(el) => getComputedStyle(el).display"), "none")
+        self.assertTrue(all(page.locator(anchor).evaluate("(el) => el.tagName === 'DETAILS'") for anchor in ("#sectors", "#list", "#episodes")))
+        logo_heights = [logos.nth(i).evaluate("(img) => Math.round(img.getBoundingClientRect().height)") for i in range(3)]
+        self.assertLessEqual(max(logo_heights) - min(logo_heights), 3, f"brand logo heights differ: {logo_heights}")
+        page.locator("#list > summary").click()
         page.screenshot(path=str(self.artifacts / "consensus-radar-desktop-1440.png"), full_page=True)
         page.set_viewport_size({"width": 390, "height": 844})
         page.screenshot(path=str(self.artifacts / "consensus-radar-mobile-390.png"), full_page=True)
@@ -176,7 +179,11 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
                   viewport: innerWidth,
                   document: document.documentElement.scrollWidth,
                   body: document.body.scrollWidth,
-                  quotes: [...document.querySelectorAll("#quotes .q")].map((el) => {
+                  logos: [...document.querySelectorAll(".brand-lockup img")].map((el) => {
+                    const r = el.getBoundingClientRect();
+                    return {right: r.right, left: r.left, width: r.width};
+                  }),
+                  nav: [...document.querySelectorAll(".quick-nav a")].map((el) => {
                     const r = el.getBoundingClientRect();
                     return {right: r.right, left: r.left, width: r.width};
                   })
@@ -184,15 +191,19 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             )
             self.assertLessEqual(metrics["document"], width, f"document overflow at {width}px: {metrics}")
             self.assertLessEqual(metrics["body"], width, f"body overflow at {width}px: {metrics}")
-            self.assertEqual(len(metrics["quotes"]), 5)
+            self.assertEqual(len(metrics["logos"]), 3)
+            self.assertEqual(len(metrics["nav"]), 4)
             self.assertTrue(
-                all(q["left"] >= 0 and q["right"] <= width + 1 for q in metrics["quotes"]),
-                f"market quote clipped at {width}px: {metrics}",
+                all(x["left"] >= 0 and x["right"] <= width + 1 for x in metrics["logos"] + metrics["nav"]),
+                f"header or navigation clipped at {width}px: {metrics}",
             )
         page.set_viewport_size({"width": 844, "height": 390})
         self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 844)
         page.evaluate("document.documentElement.style.fontSize = '125%'")
         self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 844)
+        for link, panel in [("族群", "#sectors"), ("標的", "#list"), ("節目", "#episodes")]:
+            page.get_by_role("link", name=link).click()
+            self.assertIsNotNone(page.locator(panel).get_attribute("open"), f"{link} navigation did not expand its panel")
         self.assertEqual(self.page_errors, [])
 
     def test_search_filter_sort_drawer_watchlist_and_episode_details(self) -> None:
@@ -255,6 +266,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         self.assertEqual(page.locator("#watchRows .row").count(), 0)
         page.get_by_role("button", name="關閉標的詳細資料").click()
 
+        page.locator("#episodes > summary").click()
         summary = page.locator("#episodes details summary").first
         details = page.locator("#episodes details").first
         summary.click()
@@ -286,25 +298,26 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         try:
             self.load_app(success_page, self.base_url + "?account=account-a")
             success_page.wait_for_function(
-                "() => document.querySelector('.watchlist-status')?.textContent.includes('已讀取此 Telegram 帳號的雲端自選')"
+                "() => document.querySelector('.watchlist-status')?.textContent === '' && document.querySelector('#watchRows .empty-state')?.textContent.includes('在標的詳情加入追蹤')"
             )
             success_page.locator(f'#rows [data-sym="{symbol}"]').click()
             success_page.wait_for_selector("#drawer.open")
             success_page.get_by_role("button", name="☆ 加入自選").click()
             success_page.wait_for_function(
-                "() => document.querySelector('.watchlist-status')?.textContent.includes('已同步至目前 Telegram 帳號')"
+                "() => document.querySelector('.watchlist-status')?.textContent === '' && document.querySelector('#watchRows .row')"
             )
             self.assertIsNone(
                 success_page.evaluate("localStorage.getItem('consensus-radar_watchlist_v1')")
             )
             success_page.reload(wait_until="load")
+            success_page.locator("#list > summary").click()
             success_page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
 
             isolated_context, isolated_page = self.new_page({"mode": "success", "account": "account-b"})
             try:
                 self.load_app(isolated_page, self.base_url + "?account=account-b")
                 isolated_page.wait_for_function(
-                    "() => document.querySelector('.watchlist-status')?.textContent.includes('已讀取此 Telegram 帳號的雲端自選')"
+                    "() => document.querySelector('.watchlist-status')?.textContent === '' && document.querySelector('#watchRows .empty-state')?.textContent.includes('在標的詳情加入追蹤')"
                 )
                 self.assertEqual(isolated_page.locator("#watchRows .row").count(), 0)
             finally:
@@ -344,7 +357,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             try:
                 self.load_app(write_page, self.base_url + "?account=account-write-error")
                 write_page.wait_for_function(
-                    "() => document.querySelector('.watchlist-status')?.textContent.includes('已讀取此 Telegram 帳號的雲端自選')"
+                    "() => document.querySelector('.watchlist-status')?.textContent === '' && document.querySelector('#watchRows .empty-state')?.textContent.includes('在標的詳情加入追蹤')"
                 )
                 write_page.locator(f'#rows [data-sym="{symbol}"]').click()
                 write_page.wait_for_selector("#drawer.open")
@@ -374,7 +387,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             )
             page.get_by_role("button", name="匯入舊版自選至此帳號").click()
             page.wait_for_function(
-                "() => document.querySelector('.watchlist-status')?.textContent.includes('已同步至目前 Telegram 帳號')"
+                "() => document.querySelector('.watchlist-status')?.textContent === '' && document.querySelector('#watchRows .row')"
             )
             self.assertEqual(page.locator(f'#watchRows [aria-label^="{symbol}"]').count(), 1)
         finally:
@@ -410,12 +423,14 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         cache_state = page.evaluate(
             """async () => {
               const names = await caches.keys();
-              const shell = await caches.open("consensus-radar-shell-v2");
+              const shell = await caches.open("consensus-radar-shell-v3");
               const watchlist = await shell.match(new URL("watchlist.js", location.href).href);
               return {names, hasWatchlist: Boolean(watchlist)};
             }"""
         )
         self.assertIn("prstklab-detector-preserve-test", cache_state["names"])
+        self.assertIn("consensus-radar-shell-v3", cache_state["names"])
+        self.assertNotIn("consensus-radar-shell-v2", cache_state["names"])
         self.assertIn("consensus-radar-data-v2", cache_state["names"])
         self.assertTrue(cache_state["hasWatchlist"])
         page.evaluate(
@@ -425,8 +440,10 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         self.context.set_offline(True)
         page.reload(wait_until="domcontentloaded")
         page.wait_for_selector("#overview", timeout=15000)
-        page.wait_for_selector("#quotes .q", timeout=15000)
-        self.assertEqual(page.locator("#quotes .q").count(), 5)
+        page.wait_for_selector("#highlights", timeout=15000)
+        page.wait_for_selector("#watchlist-section", state="attached", timeout=15000)
+        page.locator("#list > summary").click()
+        self.assertEqual(page.locator(".quote-panel").count(), 0)
         self.assertIn("離線", page.locator("#network-status").inner_text())
         self.assertEqual(page.locator("#watchRows .row").count(), 1)
         self.assertIn(
