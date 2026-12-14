@@ -1,4 +1,4 @@
-const SHELL_CACHE='consensus-radar-shell-v2';
+const SHELL_CACHE='consensus-radar-shell-v3';
 const DATA_CACHE='consensus-radar-data-v2';
 const LEGACY_DATA_CACHE='consensus-radar-data-v1';
 const SCOPE_URL=new URL(self.registration.scope);
