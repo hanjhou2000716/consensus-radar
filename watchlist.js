@@ -68,15 +68,15 @@
   const updateStatus = () => {
     const node = document.getElementById("network-status");
     if (!node) return;
-    let text = "線上瀏覽", kind = "";
+    let text = "", kind = "";
     if (!navigator.onLine) { text = "離線"; kind = "offline"; }
     else if (isTelegram && !cloud) { text = "Telegram 雲端自選不可用"; kind = "error"; }
     else if (isTelegram && cloudState === "loading") { text = "正在同步自選"; }
     else if (isTelegram && cloudState === "error") { text = "Telegram 自選讀取失敗"; kind = "error"; }
     else if (isTelegram && cloudState === "write-error") { text = "Telegram 自選尚未確認保存"; kind = "error"; }
     else if (isTelegram && cloudState === "pending") { text = "正在同步自選"; }
-    else if (isTelegram && cloudState === "loaded") { text = "Telegram 自選已讀取"; kind = "synced"; }
-    else if (isTelegram && cloudState === "synced" && cloudSynced) { text = "Telegram 自選已同步"; kind = "synced"; }
+    else if (isTelegram && cloudState === "loaded") { text = ""; }
+    else if (isTelegram && cloudState === "synced" && cloudSynced) { text = ""; }
     node.textContent = text;
     node.classList.toggle("offline", kind === "offline");
     node.classList.toggle("error", kind === "error");
@@ -93,9 +93,10 @@
       section.className = "watch-section";
       section.id = "watchlist-section";
       section.setAttribute("aria-labelledby", "watchlist");
-      section.innerHTML = '<div class="section-heading"><div><p class="eyebrow">SAVED ASSETS</p><h2 id="watchlist">我的自選</h2></div></div><p class="watchlist-status" aria-live="polite"></p><div class="watchlist-actions"></div><div id="watchRows" class="watchlist-rows"></div>';
-      const episodes = document.getElementById("episodes");
-      if (episodes) app.insertBefore(section, episodes); else app.append(section);
+      section.innerHTML = '<div class="section-heading"><h3 id="watchlist">我的自選</h3></div><p class="watchlist-status" aria-live="polite"></p><div class="watchlist-actions"></div><div id="watchRows" class="watchlist-rows"></div>';
+      const mount = document.getElementById("watchlistMount");
+      if (!mount) return;
+      mount.append(section);
     }
     const status = section.querySelector(".watchlist-status");
     const actions = section.querySelector(".watchlist-actions");
@@ -110,7 +111,7 @@
       retry.onclick = () => location.reload();
       actions.append(retry);
     } else if (isTelegram && cloudState === "loading") {
-      status.textContent = "正在讀取目前 Telegram 帳號的雲端自選…";
+      status.textContent = "";
     } else if (isTelegram && cloudState === "error") {
       status.textContent = "雲端讀取失敗或逾時；為避免覆蓋舊資料，暫不載入或寫入自選。";
       const retry = document.createElement("button");
@@ -124,7 +125,7 @@
       retry.onclick = loadCloud;
       actions.append(retry);
     } else if (isTelegram && cloudState === "pending") {
-      status.textContent = "自選變更同步中；成功後才會顯示同步完成。";
+      status.textContent = "";
     } else if (isTelegram && migrationAvailable) {
       status.textContent = "找到此裝置的舊版自選資料。只有按下匯入，才會寫入目前 Telegram 帳號。";
       const importButton = document.createElement("button");
@@ -132,13 +133,13 @@
       importButton.onclick = importLegacy;
       actions.append(importButton);
     } else if (isTelegram && cloudSynced) {
-      status.textContent = "自選已同步至目前 Telegram 帳號。";
+      status.textContent = "";
     } else if (isTelegram && cloudState === "loaded") {
-      status.textContent = "已讀取此 Telegram 帳號的雲端自選。";
+      status.textContent = "";
     } else if (isTelegram) {
-      status.textContent = "此 Telegram 帳號目前沒有已保存的自選。";
+      status.textContent = "";
     } else {
-      status.textContent = "自選儲存在此瀏覽器；舊版清單已自動遷移。";
+      status.textContent = "";
     }
     list.replaceChildren();
     if (isTelegram && (!cloud || !cloudReadable)) {

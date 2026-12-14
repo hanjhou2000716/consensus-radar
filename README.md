@@ -4,7 +4,7 @@ PRStK ｜ D.inv ｜ CR。Consensus Radar 是 GitHub Pages 上的創作者觀點�
 
 ## 架構
 
-- `index.html` — App 主畫面與資料瀏覽：方向量表、重點目標、創作者看法、族群趨勢、標的搜尋／篩選／排序、標的詳情與節目摘要。支援窄螢幕與桌面版。
+- `index.html` — App 主畫面與資料瀏覽：方向量表、共識重點、族群趨勢、標的搜尋／篩選／排序、標的詳情與節目摘要。支援窄螢幕與桌面版。
 - `watchlist.js` — 自選標的管理。Telegram Mini App 內透過 Telegram CloudStorage 同步，其他瀏覽器儲存在本機。
 - `scripts/validate_app.py`、`tests/test_update_prices.py`、`tests/test_ui_acceptance.py` — HTML、PWA 資源、資料、價格更新失敗情境及 Chromium 瀏覽器驗收。
 - `data.json` — 全部內容資料：`meta`、`overview`（方向指數與重點目標）、`creators`、`sectors`、`episodes`（節目摘要）、`cards`（標的與三人看法）、`quotes`（指數報價備援）。外部更新只要改這個檔，頁面即同步。
@@ -36,9 +36,9 @@ python -m unittest discover -s tests -p "test_ui_acceptance.py" -v
 
 ## 即時更新方式
 
-1. **報價列**：頁面開啟時前端即時抓公開報價（加權、S&P 500、Nasdaq、費半、道瓊），每 60 秒刷新；抓不到時顯示 `data.json` 的備援報價，再不行顯示「—」。
-2. **標的價格**：GitHub Actions 盤後自動更新 `data.json` 並 commit，Pages 隨即同步，不依賴任何外部服務。
-3. **逐字稿判讀**（新集數、看法、共識分數）：由維護者更新 `data.json` 的 `episodes` / `cards` / `overview` 後 push，頁面自動反映。價格排程只更新報價欄位，並保留最近一次成功的報價快照。
+1. **標的價格**：GitHub Actions 盤後自動更新 `data.json` 並 commit，Pages 隨即同步；抓取失敗時保留有效報價快照。
+2. **共識內容**（新集數、看法、共識分數）：由維護者更新 `data.json` 的 `episodes` / `cards` / `overview` 後 push，頁面自動反映。排程只更新價格欄位，不更動創作者判讀。
+3. **市場指數資料**：現有 `quotes` 欄位保留相容性，本版首頁不顯示市場指數區塊。
 
 ## 資料來源與聲明
 
