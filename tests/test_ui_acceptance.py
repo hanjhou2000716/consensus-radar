@@ -136,7 +136,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.wait_for_selector("#watchlist-section", state="attached", timeout=15000)
         page.locator("#list > summary").click()
 
-    def test_brand_navigation_market_and_responsive_widths(self) -> None:
+    def test_brand_navigation_content_and_responsive_widths(self) -> None:
         page = self.page
         logos = page.locator(".brand-lockup img")
         self.assertEqual(logos.count(), 3)
@@ -256,6 +256,8 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         self.assertEqual(page.locator("#drawer").get_attribute("aria-hidden"), "true")
         page.reload(wait_until="load")
         page.wait_for_selector("#overview")
+        page.wait_for_selector("#watchlist-section", state="attached")
+        page.locator("#list > summary").click()
         page.wait_for_selector(f'#watchRows [aria-label^="{first_symbol}"]')
         page.locator(f'#rows [data-sym="{first_symbol}"]').click()
         page.wait_for_selector("#drawer.open")
@@ -287,6 +289,8 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         )
         page.reload(wait_until="load")
         page.wait_for_selector("#overview")
+        page.wait_for_selector("#watchlist-section", state="attached")
+        page.locator("#list > summary").click()
         page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
         stored = page.evaluate("localStorage.getItem('consensus-radar_watchlist_v1')")
         self.assertEqual(json.loads(stored or "[]"), [symbol])
@@ -398,7 +402,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         )
         try:
             self.load_app(browser_page, self.base_url + "?account=no-handshake")
-            self.assertIn("舊版清單已自動遷移", browser_page.locator(".watchlist-status").inner_text())
+            self.assertEqual(browser_page.locator(".watchlist-status").inner_text(), "")
             self.assertEqual(browser_page.locator(f'#watchRows [aria-label^="{symbol}"]').count(), 1)
             self.assertIsNone(
                 browser_page.evaluate("localStorage.getItem('__cr_mock_cloud_no-handshake')")
