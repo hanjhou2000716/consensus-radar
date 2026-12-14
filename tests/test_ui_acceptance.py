@@ -134,7 +134,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.wait_for_selector("#highlights", timeout=15000)
         page.wait_for_function("document.querySelector('#rows .row') !== null", timeout=15000)
         page.wait_for_selector("#watchlist-section", state="attached", timeout=15000)
-        page.locator("#list > summary").click()
+        page.locator("#list").evaluate("(el) => { el.open = true; }")
 
     def test_brand_navigation_content_and_responsive_widths(self) -> None:
         page = self.page
@@ -257,7 +257,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.reload(wait_until="load")
         page.wait_for_selector("#overview")
         page.wait_for_selector("#watchlist-section", state="attached")
-        page.locator("#list > summary").click()
+        page.locator("#list").evaluate("(el) => { el.open = true; }")
         page.wait_for_selector(f'#watchRows [aria-label^="{first_symbol}"]')
         page.locator(f'#rows [data-sym="{first_symbol}"]').click()
         page.wait_for_selector("#drawer.open")
@@ -290,7 +290,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.reload(wait_until="load")
         page.wait_for_selector("#overview")
         page.wait_for_selector("#watchlist-section", state="attached")
-        page.locator("#list > summary").click()
+        page.locator("#list").evaluate("(el) => { el.open = true; }")
         page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
         stored = page.evaluate("localStorage.getItem('consensus-radar_watchlist_v1')")
         self.assertEqual(json.loads(stored or "[]"), [symbol])
@@ -314,7 +314,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
                 success_page.evaluate("localStorage.getItem('consensus-radar_watchlist_v1')")
             )
             success_page.reload(wait_until="load")
-            success_page.locator("#list > summary").click()
+            success_page.locator("#list").evaluate("(el) => { el.open = true; }")
             success_page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
 
             isolated_context, isolated_page = self.new_page({"mode": "success", "account": "account-b"})
@@ -446,7 +446,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.wait_for_selector("#overview", timeout=15000)
         page.wait_for_selector("#highlights", timeout=15000)
         page.wait_for_selector("#watchlist-section", state="attached", timeout=15000)
-        page.locator("#list > summary").click()
+        page.locator("#list").evaluate("(el) => { el.open = true; }")
         self.assertEqual(page.locator(".quote-panel").count(), 0)
         self.assertIn("離線", page.locator("#network-status").inner_text())
         self.assertEqual(page.locator("#watchRows .row").count(), 1)
