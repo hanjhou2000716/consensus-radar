@@ -1,0 +1,62 @@
+from __future__ import annotations
+
+import copy
+import unittest
+
+from scripts.consensus_notification import changed, content_version, render_message
+
+
+class ConsensusNotificationTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.old = {
+            "meta": {"priceDate": "2026-12-14", "pricesUpdatedAt": "old"},
+            "overview": {"asOf": "2026-12-14", "directionScore": 31, "directionLabel": "偏多", "topTargets": []},
+            "creators": [{"creator": "gooaye", "latestDate": "2026-12-12", "oneLiner": "AI <長期>"}],
+            "episodes": [{"creator": "gooaye", "date": "2026-12-12", "ep": 722, "title": "EP722", "summary": "summary", "sourceUrl": "https://example.test/ep"}],
+            "cards": [{"symbol": "A", "close": 10, "changePct": 1, "closeDate": "2026-12-14", "direction": "bullish"}],
+            "sectors": [{"sector": "ETF/指數", "score14": 99}, {"sector": "AI 晶片", "score14": 2}, {"sector": "軟體", "score14": -1}],
+        }
+
+    def test_price_fields_do_not_change_content_version(self) -> None:
+        next_data = copy.deepcopy(self.old)
+        next_data["meta"]["pricesUpdatedAt"] = "new"
+        next_data["meta"]["priceDate"] = "2026-12-15"
+        next_data["cards"][0].update(close=11, changePct=10, closeDate="2026-12-15")
+        self.assertEqual(content_version(self.old), content_version(next_data))
+        self.assertFalse(changed(self.old, next_data))
+
+    def test_editorial_change_changes_content_version(self) -> None:
+        next_data = copy.deepcopy(self.old)
+        next_data["episodes"][0]["summary"] = "changed"
+        self.assertTrue(changed(self.old, next_data))
+
+    def test_render_message_uses_delta_and_escapes_html(self) -> None:
+        current = copy.deepcopy(self.old)
+        current["overview"].update(asOf="2026-12-15", directionScore=23, directionLabel="偏多",
+                                   topTargets=[{"symbol":"CRWV","direction":"bearish"}])
+        current["creators"] = [
+            {"creator":"yutinghao","oneLiner":"需求 <強>"},
+            {"creator":"jenny","oneLiner":"現金流 & 風險"},
+            {"creator":"gooaye","latestDate":"2026-12-12","oneLiner":"AI <長期>"},
+        ]
+        current["episodes"].append({"creator":"jenny","date":"2026-12-15","ep":1002,
+                                    "title":"new","summary":"new","sourceUrl":"https://example.test/new?a=1&b=2"})
+        current["sectors"] += [{"sector":"AI 伺服器","score14":2.4},{"sector":"電力","score14":-2}]
+        message = render_message(self.old, current)
+        self.assertIn("+31→+23", message)
+        self.assertIn("CRWV 📉", message)
+        self.assertIn("需求 &lt;強&gt;", message)
+        self.assertIn("現金流 &amp; 風險", message)
+        self.assertIn("AI 伺服器", message)
+        self.assertIn('a=1&amp;b=2', message)
+        self.assertNotIn("ETF/指數 💪", message)
+
+    def test_render_handles_missing_optional_sections(self) -> None:
+        message = render_message({}, self.old)
+        self.assertIn("無明顯分歧", message)
+        self.assertIn("AI 晶片 💪、軟體 📉", message)
+        self.assertIn("開啟 Consensus Radar", message)
+
+
+if __name__ == "__main__":
+    unittest.main()
