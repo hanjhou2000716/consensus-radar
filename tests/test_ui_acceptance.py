@@ -313,6 +313,19 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             self.assertIsNone(
                 success_page.evaluate("localStorage.getItem('consensus-radar_watchlist_v1')")
             )
+            # The row renders optimistically before CloudStorage.setItem's callback.
+            # Wait for the mock's durable value before testing reload restoration.
+            success_page.wait_for_function(
+                """symbol => {
+                  const raw = localStorage.getItem("__cr_mock_cloud_account-a");
+                  if (!raw) return false;
+                  try {
+                    const state = JSON.parse(raw);
+                    return JSON.parse(state["consensus-radar_watchlist_v1"] || "[]").includes(symbol);
+                  } catch (_) { return false; }
+                }""",
+                arg=symbol,
+            )
             success_page.reload(wait_until="load")
             success_page.locator("#list").evaluate("(el) => { el.open = true; }")
             try:
