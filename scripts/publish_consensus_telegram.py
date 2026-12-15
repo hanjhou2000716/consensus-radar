@@ -19,7 +19,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-try:\n    from .consensus_notification import changed, content_version, episode_ids, render_message\nexcept ImportError:  # pragma: no cover - direct script entry point\n    from consensus_notification import changed, content_version, episode_ids, render_message
+try:
+    from .consensus_notification import changed, content_version, episode_ids, render_message
+except ImportError:  # pragma: no cover - direct script entry point
+    from consensus_notification import changed, content_version, episode_ids, render_message
 
 SITE = "https://hanjhou2000716.github.io/consensus-radar/"
 LEDGER_SCHEMA = 1
