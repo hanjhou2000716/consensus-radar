@@ -54,7 +54,7 @@ class ConsensusNotificationTests(unittest.TestCase):
     def test_render_handles_missing_optional_sections(self) -> None:
         message = render_message({}, self.old)
         self.assertIn("無明顯分歧", message)
-        self.assertIn("尚無明確族群", message)
+        self.assertIn("AI 晶片 💪、軟體 📉", message)
         self.assertIn("開啟 Consensus Radar", message)
 
 
