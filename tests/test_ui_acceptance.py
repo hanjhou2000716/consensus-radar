@@ -315,7 +315,17 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             )
             success_page.reload(wait_until="load")
             success_page.locator("#list").evaluate("(el) => { el.open = true; }")
-            success_page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
+            try:
+                success_page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
+            except Exception as error:
+                diagnostic = success_page.evaluate("""() => ({
+                  url: location.href,
+                  cloud: localStorage.getItem("__cr_mock_cloud_account-a"),
+                  rows: document.querySelector("#watchRows")?.innerHTML,
+                  status: document.querySelector(".watchlist-status")?.textContent,
+                  pageErrors: window.__crTestErrors || []
+                })""")
+                self.fail(f"CloudStorage reload did not restore saved symbol: {diagnostic}; {type(error).__name__}")
 
             isolated_context, isolated_page = self.new_page({"mode": "success", "account": "account-b"}, service_workers="block")
             try:
