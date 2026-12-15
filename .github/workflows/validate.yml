@@ -23,6 +23,8 @@ jobs:
           node-version: "22"
       - name: Validate app files and JavaScript
         run: python scripts/validate_app.py
+      - name: Test notification rendering and content versioning
+        run: python -m unittest discover -s tests -p "test_consensus_notification.py" -v
       - name: Test price update failure handling
         run: python -m unittest discover -s tests -p "test_update_prices.py" -v
       - name: Install Playwright browser
