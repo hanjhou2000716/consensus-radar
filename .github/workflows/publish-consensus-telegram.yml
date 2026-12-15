@@ -47,69 +47,30 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           CONSENSUS_RADAR_TELEGRAM_CHAT_ID: ${{ secrets.CONSENSUS_RADAR_TELEGRAM_CHAT_ID }}
           CONTENT_SHA: ${{ github.event.workflow_run.head_sha }}
+        shell: bash
         run: |
-          git show "${CONTENT_SHA}^:data.json" > previous-data.json
+          git show "$CONTENT_SHA^:data.json" > previous-data.json
           set +e
-          output=$(python scripts/publish_consensus_telegram.py prepare \
+          output="$(python scripts/publish_consensus_telegram.py prepare \
             --previous previous-data.json \
             --current data.json \
             --ledger ../ledger/consensus-telegram-deliveries.json \
             --notice notification.html \
-            --commit "${CONTENT_SHA}" \
-            --wait-seconds 240 2>&1)
+            --commit "$CONTENT_SHA" \
+            --wait-seconds 240 2>&1)"
           result=$?
           set -e
-          printf '%s\n' "${output}" | tee -a "${GITHUB_STEP_SUMMARY}"
-          if [ "${result}" -eq 0 ] && grep -q '^delivery_status=SKIP
-
-      - name: Persist SENDING claim before Telegram call
-        if: steps.prepare.outputs.status == 'ready'
-        run: |
-          git -C ledger config user.name "github-actions[bot]"
-          git -C ledger config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C ledger add consensus-telegram-deliveries.json
-          if ! git -C ledger diff --cached --quiet; then
-            git -C ledger commit -m "delivery: claim Consensus Radar content version"
-            git -C ledger push origin HEAD:tg-consensus-delivery-ledger
-          fi
-
-      - name: Send through PRStK Lab Bot
-        id: send
-        if: steps.prepare.outputs.status == 'ready'
-        working-directory: app
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          CONSENSUS_RADAR_TELEGRAM_CHAT_ID: ${{ secrets.CONSENSUS_RADAR_TELEGRAM_CHAT_ID }}
-        run: python scripts/publish_consensus_telegram.py send --ledger ../ledger/consensus-telegram-deliveries.json --notice notification.html
-
-      - name: Persist Telegram result
-        if: always() && steps.prepare.outputs.status == 'ready'
-        run: |
-          git -C ledger config user.name "github-actions[bot]"
-          git -C ledger config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C ledger add consensus-telegram-deliveries.json
-          if ! git -C ledger diff --cached --quiet; then
-            git -C ledger commit -m "delivery: record Consensus Radar Telegram result"
-            git -C ledger push origin HEAD:tg-consensus-delivery-ledger
-          fi
-
-      - name: Preserve reviewable draft
-        if: always() && hashFiles('app/notification.html') != ''
-        uses: actions/upload-artifact@v4
-        with:
-          name: consensus-radar-telegram-draft
-          path: app/notification.html
-          if-no-files-found: ignore
- <<< "${output}"; then
-            echo "status=skip" >> "${GITHUB_OUTPUT}"
-          elif [ "${result}" -eq 0 ]; then
-            echo "status=ready" >> "${GITHUB_OUTPUT}"
-          elif [ "${result}" -eq 2 ]; then
-            echo "status=blocked" >> "${GITHUB_OUTPUT}"
+          printf '%s\n' "$output" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$result" -eq 0 ] && grep -q '^delivery_status=SKIP$' <<< "$output"; then
+            echo "status=skip" >> "$GITHUB_OUTPUT"
+          elif [ "$result" -eq 0 ]; then
+            echo "status=ready" >> "$GITHUB_OUTPUT"
+          elif [ "$result" -eq 2 ]; then
+            echo "status=blocked" >> "$GITHUB_OUTPUT"
             exit 1
           else
-            echo "status=failed" >> "${GITHUB_OUTPUT}"
-            exit "${result}"
+            echo "status=failed" >> "$GITHUB_OUTPUT"
+            exit "$result"
           fi
 
       - name: Persist SENDING claim before Telegram call
@@ -124,7 +85,6 @@ jobs:
           fi
 
       - name: Send through PRStK Lab Bot
-        id: send
         if: steps.prepare.outputs.status == 'ready'
         working-directory: app
         env:
