@@ -107,7 +107,7 @@ def render_message(previous: dict[str, Any], current: dict[str, Any]) -> str:
     lookup = {f"{e.get('creator')}:{e.get('ep')}:{e.get('date')}": e for e in current.get("episodes", [])}
     for identity in new_episodes:
         e = lookup[identity]
-        label = next((c.get("name") for c in current.get("creators", []) if c.get("creator") == e.get("creator")), e.get("creator"))
+        label = next((c.get("name") or e.get("creator") for c in current.get("creators", []) if c.get("creator") == e.get("creator")), e.get("creator"))
         titles.append(f"{label} {e.get('date')}")
     change_note = "新增 " + "、".join(titles) if titles else "內容觀點更新"
     lines += ["", f"🔄 方向 {delta_text}；{html.escape(change_note)}"]
