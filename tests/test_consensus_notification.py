@@ -43,7 +43,7 @@ class ConsensusNotificationTests(unittest.TestCase):
                                     "title":"new","summary":"new","sourceUrl":"https://example.test/new?a=1&b=2"})
         current["sectors"] += [{"sector":"AI 伺服器","score14":2.4},{"sector":"電力","score14":-2}]
         message = render_message(self.old, current)
-        self.assertIn("31→+23", message)
+        self.assertIn("+31→+23", message)
         self.assertIn("CRWV 📉", message)
         self.assertIn("需求 &lt;強&gt;", message)
         self.assertIn("現金流 &amp; 風險", message)
