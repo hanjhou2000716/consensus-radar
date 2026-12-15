@@ -25,6 +25,8 @@ jobs:
         run: python scripts/validate_app.py
       - name: Test notification rendering and content versioning
         run: python -m unittest discover -s tests -p "test_consensus_notification.py" -v
+      - name: Test Telegram delivery and persistent ledger
+        run: python -m unittest discover -s tests -p "test_publish_consensus_telegram.py" -v
       - name: Test price update failure handling
         run: python -m unittest discover -s tests -p "test_update_prices.py" -v
       - name: Install Playwright browser
