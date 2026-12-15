@@ -159,7 +159,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         for obsolete in ("Telegram Mini App", "PRStK LAB · D.INV", "市場指數", "追蹤集數", "標的總數", "Telegram 自選已讀取"):
             self.assertNotIn(obsolete, page.locator("body").inner_text())
         self.assertEqual(page.locator(".quote-panel").count(), 0)
-        self.assertEqual(page.locator(".stat-card").count(), 2)
+        self.assertEqual(page.locator(".stat-card, .stats-grid, #highlights-title").count(), 0)
         self.assertEqual(page.locator(".creator-card").count(), 3)
         self.assertEqual(page.locator("#list #watchlist-section").count(), 1)
         self.assertEqual(page.locator("#network-status").evaluate("(el) => getComputedStyle(el).display"), "none")
@@ -225,6 +225,25 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             page.get_by_role("link", name=link).click()
             self.assertIsNotNone(page.locator(panel).get_attribute("open"), f"{link} navigation did not expand its panel")
         self.assertEqual(self.page_errors, [])
+
+    def test_highlight_navigation_and_independent_disclosures(self):
+        page = self.page
+        targets = page.locator("#highlights")
+        creators = page.locator("#creators")
+        self.assertEqual(targets.locator("summary span").inner_text(), "重點標的")
+        self.assertEqual(creators.locator("summary span").inner_text(), "三位創作者看法")
+        for panel in (targets, creators):
+            self.assertFalse(panel.evaluate("e => e.open"))
+        page.locator('.quick-nav a[href="#highlights"]').click()
+        targets.locator(".focus-target").first.wait_for()
+        self.assertFalse(creators.evaluate("e => e.open"))
+        creators.locator("summary").click()
+        self.assertEqual(creators.locator(".creator-card:visible").count(), 3)
+        targets.locator("summary").click()
+        self.assertFalse(targets.evaluate("e => e.open"))
+        self.assertTrue(creators.evaluate("e => e.open"))
+        creators.locator("summary").press("Enter")
+        self.assertFalse(creators.evaluate("e => e.open"))
 
     def test_search_filter_sort_drawer_watchlist_and_episode_details(self) -> None:
         page = self.page
