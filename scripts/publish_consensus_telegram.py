@@ -130,23 +130,40 @@ def send(ledger_path: Path, notice_path: Path) -> str:
         method="POST",
     )
     try:
-        with urllib.request.urlopen(request, timeout=25) as response:
-            body = json.loads(response.read().decode("utf-8"))
-        result = body.get("result") if isinstance(body, dict) else None
+        response_payload: dict[str, Any] | None = None
+        for attempt in range(2):
+            try:
+                with urllib.request.urlopen(request, timeout=25) as response:
+                    response_payload = json.loads(response.read().decode("utf-8"))
+            except urllib.error.HTTPError as error:
+                if error.code == 429 and attempt == 0:
+                    error_payload = json.loads(error.read().decode("utf-8") or "{}")
+                    params = error_payload.get("parameters", {}) if isinstance(error_payload, dict) else {}
+                    retry_after = min(10, max(1, int(params.get("retry_after", 1) or 1)))
+                    time.sleep(retry_after)
+                    continue
+                version.update({"status": "BLOCKED" if 400 <= error.code < 500 else "UNKNOWN",
+                                "last_error": f"http_{error.code}", "completed_at": _now()})
+                _save(ledger_path, ledger)
+                raise RuntimeError(f"Telegram API rejected or ambiguously failed (HTTP {error.code})") from error
+            break
+        if not isinstance(response_payload, dict) or response_payload.get("ok") is not True:
+            code = response_payload.get("error_code") if isinstance(response_payload, dict) else None
+            version.update({"status": "BLOCKED", "last_error": f"telegram_api_{code or 'rejected'}", "completed_at": _now()})
+            _save(ledger_path, ledger)
+            raise RuntimeError("Telegram API rejected the message")
+        result = response_payload.get("result")
         message_id = result.get("message_id") if isinstance(result, dict) else None
-        if body.get("ok") is not True or not isinstance(message_id, int):
-            raise RuntimeError("Telegram API did not confirm a message_id")
+        if not isinstance(message_id, int):
+            version.update({"status": "UNKNOWN", "last_error": "missing_message_id", "completed_at": _now()})
+            _save(ledger_path, ledger)
+            raise RuntimeError("Telegram API response did not include message_id")
         version.update({"status": "SENT", "message_id": message_id, "sent_at": _now(), "last_error": None})
-    except urllib.error.HTTPError as error:
-        # An explicit API error is a confirmed rejection; no success is claimed.
-        version.update({"status": "BLOCKED" if 400 <= error.code < 500 else "UNKNOWN",
-                        "last_error": f"http_{error.code}", "completed_at": _now()})
-        _save(ledger_path, ledger)
-        raise RuntimeError(f"Telegram API rejected or ambiguously failed (HTTP {error.code})") from error
     except Exception as error:
-        version.update({"status": "UNKNOWN", "last_error": type(error).__name__, "completed_at": _now()})
-        _save(ledger_path, ledger)
-        raise RuntimeError("Telegram delivery is UNKNOWN; do not retry automatically") from error
+        if version.get("status") == "SENDING":
+            version.update({"status": "UNKNOWN", "last_error": type(error).__name__, "completed_at": _now()})
+            _save(ledger_path, ledger)
+        raise RuntimeError("Telegram delivery failed or is UNKNOWN; do not retry automatically") from error
     _save(ledger_path, ledger)
     print(f"sent: content_version={version['content_version']} message_id={message_id}")
     return "SENT"
