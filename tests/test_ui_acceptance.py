@@ -55,8 +55,8 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
     def tearDown(self) -> None:
         self.context.close()
 
-    def new_page(self, telegram: dict | None = None) -> tuple[BrowserContext, Page]:
-        context = self.browser.new_context(viewport={"width": 1440, "height": 900})
+    def new_page(self, telegram: dict | None = None, *, service_workers: str = "allow") -> tuple[BrowserContext, Page]:
+        context = self.browser.new_context(viewport={"width": 1440, "height": 900}, service_workers=service_workers)
         page = context.new_page()
         page.set_default_timeout(10000)
         page.set_default_navigation_timeout(15000)
@@ -298,7 +298,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
 
     def test_telegram_cloud_success_failure_timeout_and_account_isolation(self) -> None:
         symbol = self.data["cards"][0]["symbol"]
-        success_context, success_page = self.new_page({"mode": "success", "account": "account-a"})
+        success_context, success_page = self.new_page({"mode": "success", "account": "account-a"}, service_workers="block")
         try:
             self.load_app(success_page, self.base_url + "?account=account-a")
             success_page.wait_for_function(
@@ -317,7 +317,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             success_page.locator("#list").evaluate("(el) => { el.open = true; }")
             success_page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
 
-            isolated_context, isolated_page = self.new_page({"mode": "success", "account": "account-b"})
+            isolated_context, isolated_page = self.new_page({"mode": "success", "account": "account-b"}, service_workers="block")
             try:
                 self.load_app(isolated_page, self.base_url + "?account=account-b")
                 isolated_page.wait_for_function(
@@ -328,7 +328,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
                 isolated_context.close()
 
             failed_context, failed_page = self.new_page(
-                {"mode": "read-error", "account": "account-read-error", "legacy": [symbol]}
+                {"mode": "read-error", "account": "account-read-error", "legacy": [symbol]}, service_workers="block"
             )
             try:
                 self.load_app(failed_page, self.base_url + "?account=account-read-error")
