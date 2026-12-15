@@ -171,11 +171,30 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.set_viewport_size({"width": 390, "height": 844})
         page.screenshot(path=str(self.artifacts / "consensus-radar-mobile-390.png"), full_page=True)
 
+        self.assertEqual(page.locator(".hero-kicker").inner_text(), "Consensus Radar")
+        self.assertEqual(page.locator("h1").inner_text(), "共識雷達")
+        self.assertEqual(page.locator(".hero-subtitle").inner_text(), "財經創作者觀點追蹤")
+        self.assertEqual(page.locator("#foot").inner_text(), "@2026 PRStK Lab & D.INV | All right reserved.")
+        page.locator(".detector-return").focus()
+        page.keyboard.press("Tab")
+        self.assertTrue(page.locator(".quick-nav a").first.evaluate(
+            "e => e.matches(':focus-visible') && getComputedStyle(e).outlineStyle !== 'none'"))
         for width in WIDTHS:
             page.set_viewport_size({"width": width, "height": 900})
             page.wait_for_timeout(40)
             metrics = page.evaluate(
                 """() => ({
+                  aligned: (() => {
+                    const titles = [...document.querySelectorAll('.hero-kicker,h1,.hero-subtitle')];
+                    const links = [...document.querySelectorAll('.quick-nav a')];
+                    const box = e => e.getBoundingClientRect();
+                    return titles.every((e,i) => e.scrollWidth <= e.clientWidth &&
+                      (!i || box(e).top >= box(titles[i-1]).bottom)) &&
+                      links.every((e,i) => box(e).height >= 44 && box(e).top === box(links[0]).top &&
+                        Math.abs(box(e).width-box(links[0]).width)<1 &&
+                        (!i || box(e).left >= box(links[i-1]).right)) &&
+                      document.querySelector('#foot').scrollWidth <= document.querySelector('#foot').clientWidth;
+                  })(),
                   viewport: innerWidth,
                   document: document.documentElement.scrollWidth,
                   body: document.body.scrollWidth,
@@ -191,6 +210,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             )
             self.assertLessEqual(metrics["document"], width, f"document overflow at {width}px: {metrics}")
             self.assertLessEqual(metrics["body"], width, f"body overflow at {width}px: {metrics}")
+            self.assertTrue(metrics["aligned"], f"layout failed at {width}px")
             self.assertEqual(len(metrics["logos"]), 3)
             self.assertEqual(len(metrics["nav"]), 4)
             self.assertTrue(
