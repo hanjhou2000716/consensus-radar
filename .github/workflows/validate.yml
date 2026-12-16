@@ -23,6 +23,8 @@ jobs:
           node-version: "22"
       - name: Validate app files and JavaScript
         run: python scripts/validate_app.py
+      - name: Test private subscriptions without network access
+        run: python -m unittest discover -s tests -p "test_radar_subscribers.py" -v
       - name: Test notification rendering and content versioning
         run: python -m unittest discover -s tests -p "test_consensus_notification.py" -v
       - name: Test Telegram delivery and persistent ledger
