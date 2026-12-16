@@ -137,7 +137,7 @@ function render(){
     '<div class="hero-summary"><p class="hero-summary-label">最近市場共識摘要</p><p>'+esc(o.headline||'暫無共識摘要')+'</p></div><div class="hero-meta"><span>資料更新 '+esc(updated)+'</span><span>股價至 '+esc(priceDate)+'</span></div></section>',
     '<nav class="quick-nav" aria-label="Consensus Radar 快速導覽"><a href="#highlights">重點</a><a href="#sectors">族群</a><a href="#list">標的</a><a href="#episodes">節目</a></nav>',
     '<section class="content-section" id="highlights">'+sectionHead('HIGHLIGHTS','共識重點')+
-      '<details class="disclosure" id="highlight-targets"><summary>'+cardSummary('重點標的','TOP 5')+'</summary><div class="disclosure-body target-grid">'+targetRows+'</div></details>'+
+      '<details class="disclosure" id="highlight-targets" open><summary>'+cardSummary('重點標的','TOP 5')+'</summary><div class="disclosure-body target-grid">'+targetRows+'</div></details>'+
       '<details class="disclosure" id="creators" open><summary>'+cardSummary('三位創作者看法','更新至 '+esc((d.meta?.updatedAt||'').slice(5,10).replace('-','/')))+'</summary><div class="disclosure-body creator-grid">'+(creatorCards||'<p class="empty-state">目前沒有創作者摘要。</p>')+'</div></details></section>',
     '<section class="content-section" id="sectors">'+sectionHead('SECTORS','族群動向','近 14 日')+
       '<details class="disclosure" id="sector-stocks"><summary>'+cardSummary('個股族群趨勢','標準化分數')+'</summary><div class="disclosure-body"><p class="section-note">ETF／指數獨立列示。族群分數沿用原有共識計算。</p><div class="sector-list">'+sectorRows(equitySectors)+'</div></div></details>'+
