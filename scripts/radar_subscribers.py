@@ -8,6 +8,7 @@ from pathlib import Path
 import subprocess
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 from .consensus_notification import content_version, episode_ids, WEBSITE_URL
@@ -35,25 +36,42 @@ def result(reply):
     return reply["result"]
 
 
-def process(state, updates):
-    for update in updates:
-        if update["update_id"] < state["offset"]:
-            continue
-        state["offset"] = update["update_id"] + 1
-        msg = update.get("message", {})
-        chat = msg.get("chat", {})
-        if chat.get("type") != "private" or chat.get("id") != msg.get("from", {}).get("id"):
-            continue
-        key = str(chat["id"])
-        command = (msg.get("text", "").split() or [""])[0].lower().removesuffix("@prstk_lab_bot")
-        users = state["users"]
-        if command == "/start":
-            users.setdefault(key, {"seen": []})
-        elif command == "/stop":
-            users.pop(key, None)
-        elif command != "/status":
-            continue
-        state["answers"][key] = key in users
+def active_chats():
+    endpoint = "https://jpsohtutyaondeyvcjls.supabase.co/functions/v1/radar-active-chats"
+    url = os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"]
+    url += ("&" if "?" in url else "?") + urllib.parse.urlencode({"audience": endpoint})
+    try:
+        request = urllib.request.Request(url, headers={
+            "Authorization": "Bearer " + os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"]})
+        with urllib.request.urlopen(request, timeout=15) as response:
+            jwt = json.load(response)["value"]
+        request = urllib.request.Request(endpoint, data=b"", headers={"Authorization": "Bearer " + jwt})
+        with urllib.request.urlopen(request, timeout=25) as response:
+            rows = json.load(response)
+        if not isinstance(rows, list):
+            raise ValueError()
+        chats = {}
+        for key, started in rows:
+            if not (isinstance(key, str) and key.isascii() and key.isdigit()
+                    and int(key) > 0 and isinstance(started, str) and key not in chats):
+                raise ValueError()
+            chats[key] = started
+        return chats
+    except urllib.error.HTTPError as err:
+        raise RuntimeError(f"Subscriber authentication or lookup failed: HTTP {err.code}") from None
+    except Exception:
+        raise RuntimeError("Cannot verify subscription list") from None
+
+
+def reconcile(state, chats):
+    users = {}
+    for key, started in chats.items():
+        user = state["users"].get(key, {"seen": []})
+        if user.get("blocked") and user.get("started") != started:
+            user = {"seen": []}
+        user["started"] = started
+        users[key] = user
+    state["users"] = users
 
 
 def notice(data, added):
@@ -99,29 +117,14 @@ def deliver(key, user, text):
 
 
 def sync(state, data, save):
-    for _ in range(10):
-        batch = result(api("getUpdates", offset=state["offset"], limit=100, timeout=0))
-        if not batch:
-            break
-        process(state, batch)
-        save()
-        if len(batch) < 100:
-            break
-    else:
-        raise RuntimeError("Update backlog, resume before publishing")
-    for key, active in list(state["answers"].items()):
-        reply = api("sendMessage", chat_id=int(key), text=(
-            "已訂閱 Consensus Radar，最新摘要會更新在同一則訊息。輸入 /stop 取消訂閱。" if active
-            else "目前未訂閱 Consensus Radar。輸入 /start 即可訂閱。"))
-        if reply.get("ok") is True or reply.get("error_code") == 403:
-            del state["answers"][key]
-        if reply.get("error_code") == 403:
-            state["users"].pop(key, None)
+    reconcile(state, active_chats())
     save()
     ids = episode_ids(data)
     counts = {}
     pending = {}
     for key, user in state["users"].items():
+        if user.get("blocked"):
+            continue
         if user.get("pending"):
             counts["unresolved"] = counts.get("unresolved", 0) + 1
             continue
@@ -143,7 +146,8 @@ def sync(state, data, save):
             status = deliver(key, user, pending[key])
             counts[status] = counts.get(status, 0) + 1
             if status == "blocked":
-                del state["users"][key]
+                user.pop("pending")
+                user["blocked"] = True
             elif status != "unknown":
                 user.pop("pending")
                 if status != "retry":
@@ -151,7 +155,7 @@ def sync(state, data, save):
             time.sleep(0.1)
         save()
     print("Subscribers:", len(state["users"]), "Delivery outcomes:", counts)
-    if state["answers"] or any(counts.get(x) for x in ("retry", "unknown", "unresolved")):
+    if any(counts.get(x) for x in ("retry", "unknown", "unresolved")):
         raise RuntimeError("Some deliveries need retry or receipt review")
 
 
@@ -160,9 +164,11 @@ def main():
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not token or result(api("getMe"))["username"].lower() != "prstk_lab_bot":
         raise RuntimeError("Missing token or incorrect bot")
-    if result(api("getWebhookInfo"))["url"]:
-        raise RuntimeError("Existing webhook detected, polling disabled")
-    print("PRStK Lab Bot identity verified; no webhook")
+    info = result(api("getWebhookInfo"))
+    if not info.get("url"):
+        raise RuntimeError("Shared webhook missing; refusing to poll or publish")
+    print("Bot verified, shared webhook retained; Detector path:",
+          urllib.parse.urlsplit(info["url"]).path.rstrip("/") == "/api/telegram-webhook")
     data = json.loads(Path("data.json").read_text(encoding="utf-8"))
     for _ in range(25):
         if _verify_pages(content_version(data)):
@@ -172,7 +178,7 @@ def main():
         raise RuntimeError("Waiting for matched Pages content")
     cipher = Fernet(base64.urlsafe_b64encode(hashlib.sha256(("radar-v1:" + token).encode()).digest()))
     path = Path("../ledger/subscribers.enc")
-    state = json.loads(cipher.decrypt(path.read_bytes())) if path.exists() else dict(offset=0, users={}, answers={})
+    state = json.loads(cipher.decrypt(path.read_bytes())) if path.exists() else dict(users={})
     def save():
         if state == save.previous:
             return
