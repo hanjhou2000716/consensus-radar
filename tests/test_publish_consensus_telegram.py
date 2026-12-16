@@ -65,7 +65,7 @@ class ConsensusTelegramDeliveryTests(unittest.TestCase):
             response=type("Response",(),{"__enter__":lambda self:self,"__exit__":lambda *args:None,
                                          "read":lambda self:b'{"ok":true,"result":{"message_id":123}}'})()
             with patch.dict(os.environ,{"TELEGRAM_BOT_TOKEN":"token","CONSENSUS_RADAR_TELEGRAM_CHAT_ID":"chat"},clear=True), \
-                 patch("scripts.publish_consensus_telegram.urllib.request.urlopen",return_value=response):
+                 patch("scripts.publish_consensus_telegram.urllib.request.urlopen",return_value=response) as api:
                 # Prepare the matching key with the real privacy hash.
                 import hashlib
                 key=hashlib.sha256(b"chat").hexdigest()[:16]+":version"
