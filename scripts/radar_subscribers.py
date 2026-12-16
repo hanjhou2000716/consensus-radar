@@ -11,7 +11,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from .consensus_notification import content_version, episode_ids, WEBSITE_URL
+from .consensus_notification import content_version, episode_ids, render_keyboard, render_message
 from .publish_consensus_telegram import _verify_pages
 
 
@@ -34,6 +34,12 @@ def result(reply):
     if reply.get("ok") is not True:
         raise RuntimeError("Telegram check failed, code " + str(reply.get("error_code", "unknown")))
     return reply["result"]
+
+
+def _print_draft(data, reason):
+    print(reason)
+    print("可直接發布的 Telegram 摘要草稿：")
+    print(render_message({}, data, selected_episodes=set()))
 
 
 def active_chats():
@@ -74,33 +80,30 @@ def reconcile(state, chats):
     state["users"] = users
 
 
-def notice(data, added):
-    lines = ["📡 Consensus Radar｜" + html.escape(data["meta"]["updatedAt"][:10])]
-    for ep in data["episodes"]:
-        if not episode_ids({"episodes": [ep]}) & added:
-            continue
-        name = next(c["name"] for c in data["creators"] if c["creator"] == ep["creator"])
-        url = ep["sourceUrl"]
-        if not url.startswith("https://"):
-            raise ValueError("invalid source")
-        part = f'\n<b>{html.escape(name)} {html.escape(ep["label"])}</b>\n{html.escape(ep["summary"][:280])}\n<a href="{html.escape(url)}">來源</a>'
-        if sum(map(len, lines)) + len(part) > 3600:
-            lines.append("其餘節目請見網站")
-            break
-        lines.append(part)
-    return "\n".join(lines + [f'\n<a href="{WEBSITE_URL}">開啟 Consensus Radar</a>｜非投資建議'])
+RENDERER_VERSION = "consensus-radar-v2.3"
 
 
-def deliver(key, user, text):
-    args = dict(chat_id=int(key), text=text, parse_mode="HTML", disable_web_page_preview=True)
+def notice(previous, data, added):
+    return render_message(previous, data, added)
+
+
+def deliver(key, user, text, *, force_edit=False):
+    args = dict(chat_id=int(key), text=text, parse_mode="HTML",
+                disable_web_page_preview=True, reply_markup=render_keyboard())
     old = user.get("message_id")
-    if old:
+    edit = bool(old) and force_edit
+    if edit:
         reply = api("editMessageText", message_id=old, **args)
         reason = reply.get("description", "").lower()
         if reply.get("error_code") == 400 and "message is not modified" in reason:
             return "unchanged"
-        if reply.get("error_code") == 400 and ("message to edit not found" in reason or "message can't be edited" in reason):
+        if reply.get("error_code") == 400 and (
+                "message to edit not found" in reason or "message can't be edited" in reason):
             reply = api("sendMessage", **args)
+            edit = False
+        elif reply.get("ok") is not True:
+            return "retry" if reply.get("error_code") == 429 else (
+                "blocked" if reply.get("error_code") == 403 else "unknown")
     else:
         reply = api("sendMessage", **args)
     receipt = reply.get("result") or {}
@@ -108,7 +111,7 @@ def deliver(key, user, text):
             and receipt.get("chat", {}).get("id") == int(key)
             and type(receipt.get("message_id")) is int and receipt["message_id"] > 0):
         user["message_id"] = receipt["message_id"]
-        return "confirmed"
+        return "edited" if edit else "sent"
     if reply.get("error_code") == 403:
         return "blocked"
     if reply.get("error_code") == 429:
@@ -116,42 +119,66 @@ def deliver(key, user, text):
     return "unknown"
 
 
-def sync(state, data, save):
-    reconcile(state, active_chats())
+def sync(state, data, save, chats=None):
+    reconcile(state, active_chats() if chats is None else chats)
     save()
     ids = episode_ids(data)
     counts = {}
     pending = {}
     for key, user in state["users"].items():
-        if user.get("blocked"):
+        if user.get("blocked") or user.get("pending"):
+            if user.get("pending"):
+                counts["unresolved"] = counts.get("unresolved", 0) + 1
             continue
-        if user.get("pending"):
-            counts["unresolved"] = counts.get("unresolved", 0) + 1
+        added = ids - set(user.get("seen", []))
+        migrate = user.get("renderer_version") != RENDERER_VERSION
+        correction = bool(user.get("snapshot")) and content_version(user["snapshot"]) != content_version(data)
+        if not added and not migrate and not correction:
             continue
-        added = ids - set(user["seen"])
+        # A same-batch editorial correction updates its own message. New episodes
+        # form a new batch and get a fresh notification.
         if not added:
+            selected = set()
+            force_edit = True
+        else:
+            if not user.get("seen"):
+                latest = max((e["date"] for e in data.get("episodes", [])), default="")
+                added = episode_ids({"episodes": [e for e in data.get("episodes", []) if e.get("date") == latest]})
+            selected = added
+            force_edit = False
+        previous = user.get("snapshot", {})
+        notice_text = notice(previous, data, selected)
+        if force_edit and not user.get("message_id"):
+            counts["skipped_missing_message_id"] = counts.get("skipped_missing_message_id", 0) + 1
+            if user.get("migration_blocked") != "missing_message_id":
+                print("Manual migration required: missing Telegram message_id; no message sent. Draft:")
+                print(notice_text)
+                user["migration_blocked"] = "missing_message_id"
             continue
-        if not user["seen"]:
-            latest = max(e["date"] for e in data["episodes"])
-            added = episode_ids({"episodes": [e for e in data["episodes"] if e["date"] == latest]})
-        pending[key] = notice(data, added)
-    keys = list(pending)
-    for start in range(0, len(keys), 10):
-        chunk = keys[start:start+10]
-        for key in chunk:
+        user.pop("migration_blocked", None)
+        pending[key] = (notice_text, force_edit, sorted(ids))
+    save()
+    for start in range(0, len(pending), 10):
+        keys = list(pending)[start:start+10]
+        for key in keys:
             state["users"][key]["pending"] = content_version(data)
         save()
-        for key in chunk:
+        for key in keys:
             user = state["users"][key]
-            status = deliver(key, user, pending[key])
+            text, force_edit, all_ids = pending[key]
+            status = deliver(key, user, text, force_edit=force_edit)
             counts[status] = counts.get(status, 0) + 1
             if status == "blocked":
-                user.pop("pending")
+                user.pop("pending", None)
                 user["blocked"] = True
-            elif status != "unknown":
-                user.pop("pending")
-                if status != "retry":
-                    user["seen"] = sorted(ids)
+            elif status in {"sent", "edited", "unchanged"}:
+                user.pop("pending", None)
+                user.pop("new_batch_pending", None)
+                user["seen"] = all_ids
+                user["snapshot"] = data
+                user["renderer_version"] = RENDERER_VERSION
+            elif status == "retry":
+                user.pop("pending", None)
             time.sleep(0.1)
         save()
     print("Subscribers:", len(state["users"]), "Delivery outcomes:", counts)
@@ -160,22 +187,48 @@ def sync(state, data, save):
 
 
 def main():
-    from cryptography.fernet import Fernet
+    data = json.loads(Path("data.json").read_text(encoding="utf-8"))
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    if not token or result(api("getMe"))["username"].lower() != "prstk_lab_bot":
-        raise RuntimeError("Missing token or incorrect bot")
-    info = result(api("getWebhookInfo"))
+    if not token:
+        _print_draft(data, "blocked: missing TELEGRAM_BOT_TOKEN; no Telegram message sent")
+        raise RuntimeError("Telegram Bot credential missing; draft printed")
+    try:
+        bot_info = result(api("getMe"))
+    except RuntimeError:
+        _print_draft(data, "blocked: Telegram Bot authentication failed; no Telegram message sent")
+        raise RuntimeError("Telegram Bot authentication failed; draft printed") from None
+    if str(bot_info.get("username", "")).lower() != "prstk_lab_bot":
+        _print_draft(data, "blocked: configured Bot is not PRStK Lab Bot; no Telegram message sent")
+        raise RuntimeError("Incorrect Telegram Bot; draft printed")
+    try:
+        info = result(api("getWebhookInfo"))
+    except RuntimeError:
+        _print_draft(data, "blocked: cannot verify the shared Webhook; no Telegram message sent")
+        raise RuntimeError("Shared Telegram Webhook could not be verified; draft printed") from None
     if not info.get("url"):
+        _print_draft(data, "blocked: shared Webhook is missing; no Telegram message sent")
         raise RuntimeError("Shared webhook missing; refusing to poll or publish")
     print("Bot verified, shared webhook retained; Detector path:",
           urllib.parse.urlsplit(info["url"]).path.rstrip("/") == "/api/telegram-webhook")
-    data = json.loads(Path("data.json").read_text(encoding="utf-8"))
     for _ in range(25):
-        if _verify_pages(content_version(data)):
-            break
+        try:
+            if _verify_pages(content_version(data)):
+                break
+        except Exception:
+            pass
         time.sleep(5)
     else:
-        raise RuntimeError("Waiting for matched Pages content")
+        _print_draft(data, "blocked: GitHub Pages is not serving the current revision; no Telegram message sent")
+        raise RuntimeError("Waiting for matched Pages content; draft printed")
+    try:
+        chats = active_chats()
+    except RuntimeError:
+        _print_draft(data, "blocked: active subscriber destinations cannot be verified; no Telegram message sent")
+        raise RuntimeError("Cannot verify active Telegram destinations; draft printed") from None
+    if not chats:
+        _print_draft(data, "blocked: no active Telegram subscriber destination; no Telegram messages sent")
+        return
+    from cryptography.fernet import Fernet
     cipher = Fernet(base64.urlsafe_b64encode(hashlib.sha256(("radar-v1:" + token).encode()).digest()))
     path = Path("../ledger/subscribers.enc")
     state = json.loads(cipher.decrypt(path.read_bytes())) if path.exists() else dict(users={})
@@ -191,7 +244,7 @@ def main():
             subprocess.run(["git", "-C", "../ledger", *command], check=True)
         save.previous = json.loads(raw)
     save.previous = json.loads(json.dumps(state))
-    sync(state, data, save)
+    sync(state, data, save, chats=chats)
 
 
 if __name__ == "__main__":

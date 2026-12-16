@@ -3,7 +3,7 @@ from __future__ import annotations
 import copy
 import unittest
 
-from scripts.consensus_notification import changed, content_version, render_message
+from scripts.consensus_notification import changed, content_version, render_keyboard, render_message
 
 
 class ConsensusNotificationTests(unittest.TestCase):
@@ -54,8 +54,49 @@ class ConsensusNotificationTests(unittest.TestCase):
     def test_render_handles_missing_optional_sections(self) -> None:
         message = render_message({}, self.old)
         self.assertIn("無明顯分歧", message)
-        self.assertIn("AI 晶片 💪、軟體 📉", message)
-        self.assertIn("開啟 Consensus Radar", message)
+        self.assertIn("AI 晶片 💪・軟體 📉", message)
+        self.assertIn("📚", message)
+
+
+    def test_keyboard_uses_telegram_mini_app_button(self) -> None:
+        button = render_keyboard()["inline_keyboard"][0][0]
+        self.assertEqual(button["text"], "🎙️ Consensus Radar")
+        self.assertEqual(button["web_app"]["url"], "https://hanjhou2000716.github.io/consensus-radar/")
+        self.assertNotIn("url", button)
+
+    def test_latest_creator_conflict_is_rendered_with_directions(self) -> None:
+        current = copy.deepcopy(self.old)
+        current["overview"]["topTargets"] = [{"symbol": "NVDA", "direction": "divergent"}]
+        current["cards"] = [{"symbol": "NVDA", "creatorViews": [
+            {"creator": "gooaye", "date": "2026-12-16", "stance": "mention"},
+            {"creator": "yutinghao", "date": "2026-12-16", "stance": "bearish"},
+            {"creator": "jenny", "date": "2026-12-16", "stance": "bullish"},
+        ]}]
+        text = render_message({}, current)
+        self.assertIn("NVDA ⚖️", text)
+        self.assertIn("NVDA｜", text)
+        self.assertIn("游庭皓", text)
+        self.assertIn("財女珍妮", text)
+
+    def test_sectors_without_one_polarity_do_not_claim_false_downtrend(self) -> None:
+        positive = copy.deepcopy(self.old)
+        positive["sectors"] = [{"sector": "AI 晶片", "score14": 2}]
+        self.assertIn("AI 晶片 💪・尚無負向族群 📉", render_message({}, positive))
+        negative = copy.deepcopy(self.old)
+        negative["sectors"] = [{"sector": "軟體", "score14": -2}]
+        self.assertIn("尚無正向族群 💪・軟體 📉", render_message({}, negative))
+
+    def test_stance_change_is_reported(self) -> None:
+        previous = copy.deepcopy(self.old)
+        current = copy.deepcopy(self.old)
+        previous["cards"][0]["creatorViews"] = [
+            {"creator": "gooaye", "date": "2026-12-14", "stance": "neutral"}
+        ]
+        current["cards"][0]["creatorViews"] = [
+            {"creator": "gooaye", "date": "2026-12-16", "stance": "bullish"}
+        ]
+        message = render_message(previous, current, selected_episodes=set())
+        self.assertIn("觀點 A 🐳 股癌 中立→偏多", message)
 
 
 if __name__ == "__main__":
