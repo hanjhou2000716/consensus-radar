@@ -95,6 +95,30 @@ def disagreements(data: dict[str, Any]) -> list[tuple[str, str]]:
     return found
 
 
+def stance_changes(previous: dict[str, Any], current: dict[str, Any]) -> list[str]:
+    labels = {"bullish": "偏多", "bearish": "偏空", "neutral": "中立", "mention": "提及"}
+    def latest_views(data: dict[str, Any]) -> dict[tuple[str, str], dict[str, Any]]:
+        latest: dict[tuple[str, str], dict[str, Any]] = {}
+        for card in data.get("cards", []):
+            symbol = str(card.get("symbol", ""))
+            for view in card.get("creatorViews", []):
+                key = (symbol, str(view.get("creator", "")))
+                old = latest.get(key)
+                if old is None or str(view.get("date", "")) >= str(old.get("date", "")):
+                    latest[key] = view
+        return latest
+    old_views = latest_views(previous)
+    changes = []
+    for (symbol, creator), view in latest_views(current).items():
+        old = old_views.get((symbol, creator))
+        before, after = (old or {}).get("stance"), view.get("stance")
+        if old and before in labels and after in labels and before != after:
+            name = CREATOR_LABELS.get(creator, creator)
+            changes.append((str(view.get("date", "")), f"{symbol} {name} {labels[before]}→{labels[after]}"))
+    changes.sort(key=lambda item: (item[0], item[1]), reverse=True)
+    return [text for _, text in changes[:2]]
+
+
 def render_message(previous: dict[str, Any], current: dict[str, Any],
                    selected_episodes: set[str] | None = None) -> str:
     """Render one short, source-linked Consensus Radar digest."""
@@ -148,6 +172,9 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
                          if c.get("creator") == e.get("creator")), e.get("creator", "新節目"))
             labels.append(f"{name} {e.get('label') or e.get('date')}")
         changes.append("新增 " + "、".join(labels))
+    stance_updates = stance_changes(previous, current)
+    if stance_updates:
+        changes.append("觀點 " + "、".join(stance_updates))
     if changes:
         lines += ["", "🔄 " + "；".join(changes)]
     conflicts = disagreements(current)
