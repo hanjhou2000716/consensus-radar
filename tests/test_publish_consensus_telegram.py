@@ -37,6 +37,23 @@ class ConsensusTelegramDeliveryTests(unittest.TestCase):
             self.assertTrue(notice.exists())
             self.assertFalse(ledger.exists())
 
+    def test_missing_previous_message_keeps_draft_without_claim(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            prev, curr = root / "prev.json", root / "curr.json"
+            ledger, notice = root / "ledger.json", root / "notice.html"
+            prev.write_text("{}", encoding="utf-8")
+            curr.write_text(json.dumps(payload()), encoding="utf-8")
+            original = '{"schema": 1, "deliveries": {}}'
+            ledger.write_text(original, encoding="utf-8")
+            with patch.dict(os.environ, {"TELEGRAM_BOT_TOKEN": "token", "CONSENSUS_RADAR_TELEGRAM_CHAT_ID": "chat"}), \
+                 patch("scripts.publish_consensus_telegram._verify_pages", return_value=True), \
+                 patch("scripts.publish_consensus_telegram.urllib.request.urlopen") as api:
+                self.assertEqual(prepare(prev, curr, ledger, notice, "abc123"), "SKIP")
+                api.assert_not_called()
+            self.assertTrue(notice.read_text(encoding="utf-8").strip())
+            self.assertEqual(ledger.read_text(encoding="utf-8"), original)
+
     def test_send_requires_confirmation_and_persists_message_id(self):
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory); ledger=root/"ledger.json"; notice=root/"notice.html"
