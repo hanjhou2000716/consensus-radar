@@ -2,48 +2,48 @@
  "meta": {
   "title": "Consensus Radar",
   "subtitle": "股癌 × 游庭皓 × 財女珍妮・創作者共識追蹤",
-  "updatedAt": "2026-12-16T10:37:18+08:00",
+  "updatedAt": "2026-12-16T10:47:08+08:00",
   "priceDate": "2026-12-16",
   "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要），股價為公開市場收盤資料",
   "disclaimer": "本頁為公開資訊整理，非投資建議。",
   "pricesUpdatedAt": "2026-12-16T10:13:43+08:00"
  },
  "overview": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "direction": "bullish",
-  "directionBasis": "近 14 天 0 檔共識偏多、1 檔共識偏空、0 檔分歧（另 20 檔單人方向）；最強個股族群「AI 伺服器/組裝」。驗證樣本累積中，創作者權重暫為 1.00。",
+  "directionBasis": "近 14 天 0 檔共識偏多、1 檔共識偏空、1 檔分歧（另 19 檔單人方向）；最強個股族群「AI 伺服器/組裝」。驗證樣本累積中，創作者權重暫為 1.00。",
   "directionLabel": "偏多",
-  "directionScore": 23,
-  "directionStrength": 0.23,
-  "headline": "近兩週共識最強的個股族群是「AI 伺服器/組裝」（分數 +2.46）；目前沒有明顯的看法分歧標的。",
+  "directionScore": 17,
+  "directionStrength": 0.17,
+  "headline": "近兩週共識最強的個股族群是「AI 伺服器/組裝」（分數 +2.24）；最大分歧在 輝達（NVDA），看法相反宜特別留意。",
   "topTargets": [
    {
     "creatorCount": 3,
     "direction": "bearish",
     "name": "CoreWeave",
     "sameDirectionCount": 2,
-    "score": -1.85,
-    "score100": -73,
+    "score": -1.68,
+    "score100": -69,
     "sector": "軟體/AI 應用",
     "symbol": "CRWV"
    },
    {
-    "creatorCount": 3,
+    "creatorCount": 1,
     "direction": "bullish",
-    "name": "博通 Broadcom",
+    "name": "Cloudflare",
     "sameDirectionCount": 1,
-    "score": 1.79,
-    "score100": 71,
-    "sector": "AI 晶片",
-    "symbol": "AVGO"
+    "score": 1.15,
+    "score100": 52,
+    "sector": "資安",
+    "symbol": "NET"
    },
    {
     "creatorCount": 2,
     "direction": "bullish",
     "name": "元大台灣50",
     "sameDirectionCount": 1,
-    "score": 1.11,
-    "score100": 50,
+    "score": 1.01,
+    "score100": 47,
     "sector": "ETF/指數",
     "symbol": "0050"
    },
@@ -52,8 +52,8 @@
     "direction": "bullish",
     "name": "Vanguard 全球股票 ETF",
     "sameDirectionCount": 1,
-    "score": 0.97,
-    "score100": 45,
+    "score": 0.87,
+    "score100": 41,
     "sector": "ETF/指數",
     "symbol": "VT"
    },
@@ -62,8 +62,8 @@
     "direction": "bullish",
     "name": "緯創",
     "sameDirectionCount": 1,
-    "score": 0.91,
-    "score100": 43,
+    "score": 0.82,
+    "score100": 39,
     "sector": "AI 伺服器/組裝",
     "symbol": "3231"
    }
@@ -88,7 +88,7 @@
    "latestDate": "2026-12-16",
    "latestTitle": "2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】",
    "name": "游庭皓",
-   "oneLiner": "游庭皓認為 AI 基建與大型 IPO 吸走資金，輝達跌破前低又引發停損。台股方面，他更關注投信賣超與長期持有者離場。",
+   "oneLiner": "輝達跌破120美元與200周均線、觸發程式停損，市場陷入量縮緩跌與流動性枯竭；AI資本支出排擠資金、晶片通膨推升物價，使聯準會緊縮難鬆",
    "short": "皓",
    "stanceLabel": "謹慎",
    "weight": 1,
@@ -100,46 +100,46 @@
    "latestDate": "2026-12-16",
    "latestTitle": "2026/12/16(三) 該看空了嗎？輝達一直跌，川普都怕了 #NVDA #NET",
    "name": "財女珍妮",
-   "oneLiner": "珍妮傾向分批布局輝達，同時追蹤毛利率與收款天數。她看好 AI 代理帶動 Cloudflare 的 CPU 需求，也提醒估值偏高。",
+   "oneLiner": "輝達讓大客戶延後付款、應收天數拉長，顯示議價能力可能鬆動，毛利率與現金回收將是後續財報關鍵",
    "short": "珍",
-   "stanceLabel": "謹慎",
+   "stanceLabel": "偏多",
    "weight": 1,
    "weightSample": 0
   }
  ],
  "sectors": [
   {
-   "prevScore7": 0.97,
-   "score100": 63,
-   "score14": 3.73,
-   "score7": 3.59,
+   "prevScore7": 3.87,
+   "score100": 59,
+   "score14": 3.38,
+   "score7": 1.74,
    "sector": "ETF/指數",
    "tickerCount": 15,
    "trend": "new"
   },
   {
-   "prevScore7": 0,
-   "score100": 46,
-   "score14": 2.46,
-   "score7": 3.74,
+   "prevScore7": 1,
+   "score100": 42,
+   "score14": 2.24,
+   "score7": 2.88,
    "sector": "AI 伺服器/組裝",
    "tickerCount": 11,
    "trend": "new"
   },
   {
-   "prevScore7": 0,
-   "score100": 32,
-   "score14": 1.65,
-   "score7": 1.65,
+   "prevScore7": 3,
+   "score100": 41,
+   "score14": 2.15,
+   "score7": 1,
    "sector": "資安",
    "tickerCount": 10,
    "trend": "new"
   },
   {
-   "prevScore7": 0,
-   "score100": 30,
-   "score14": 1.53,
-   "score7": 2.78,
+   "prevScore7": -3,
+   "score100": 15,
+   "score14": 0.76,
+   "score7": 4.03,
    "sector": "AI 晶片",
    "tickerCount": 5,
    "trend": "new"
@@ -147,17 +147,17 @@
   {
    "prevScore7": 0,
    "score100": 4,
-   "score14": 0.2,
-   "score7": 0.67,
+   "score14": 0.18,
+   "score7": 0.61,
    "sector": "半導體製造/設備",
-   "tickerCount": 2,
+   "tickerCount": 3,
    "trend": "new"
   },
   {
    "prevScore7": 0,
-   "score100": 4,
-   "score14": 0.18,
-   "score7": 0.61,
+   "score100": 3,
+   "score14": 0.17,
+   "score7": 0.55,
    "sector": "記憶體/儲存",
    "tickerCount": 1,
    "trend": "new"
@@ -182,27 +182,27 @@
   },
   {
    "prevScore7": 0,
-   "score100": -12,
-   "score14": -0.61,
-   "score7": -0.61,
+   "score100": -11,
+   "score14": -0.55,
+   "score7": -0.55,
    "sector": "傳產/金融/消費",
    "tickerCount": 10,
    "trend": "new"
   },
   {
    "prevScore7": 0,
-   "score100": -29,
-   "score14": -1.48,
-   "score7": -1.48,
+   "score100": -26,
+   "score14": -1.34,
+   "score7": -1.34,
    "sector": "電力/散熱",
    "tickerCount": 2,
    "trend": "new"
   },
   {
-   "prevScore7": 0,
-   "score100": -46,
-   "score14": -2.51,
-   "score7": -1.66,
+   "prevScore7": 2,
+   "score100": -43,
+   "score14": -2.28,
+   "score7": -2.5,
    "sector": "軟體/AI 應用",
    "tickerCount": 9,
    "trend": "new"
@@ -210,24 +210,24 @@
  ],
  "episodes": [
   {
-   "creator": "yutinghao",
-   "date": "2026-12-16",
-   "ep": 20261216,
-   "label": "12/16",
-   "mentionCount": 4,
-   "sourceUrl": "https://pod-summarist.rock070.dev/episodes/%E6%B8%B8%E5%BA%AD%E7%9A%93%E7%9A%84%E8%B2%A1%E7%B6%93%E7%9A%93%E8%A7%92/1216-2026%E4%B8%89%E8%BC%9D%E9%81%94%E7%A0%B4%E5%BA%95%E5%8D%B1%E6%A9%9F%E7%B7%A9%E8%B7%8C%E8%A6%81%E4%BA%BA%E5%91%BD%E5%A4%96%E8%B3%87%E5%A4%A7%E6%92%A4%E9%80%80%E5%85%A7%E8%B3%87%E6%B2%92%E4%BF%A1%E5%BF%83%E5%A4%AE%E8%A1%8C%E5%A6%82%E4%BD%95%E6%8E%A5%E6%8B%9B%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80",
-   "summary": "據 Pod Summarist 摘要，游庭皓認為 AI 基建與新股募資排擠市場買盤，輝達跌破前低後，停損賣壓可能延續，需觀察成交量是否放大。他也從甲骨文財報後的反彈談到自由現金流，並提醒台股投信賣超反映內資信心轉弱。",
-   "title": "2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】"
-  },
-  {
    "creator": "jenny",
    "date": "2026-12-16",
    "ep": 20261216,
    "label": "12/16",
-   "mentionCount": 3,
+   "mentionCount": 7,
    "sourceUrl": "https://tinboker.com/episode/e55a9f33_915f0e94f772756d",
-   "summary": "珍妮認為輝達放寬付款條件可能削弱議價能力，傾向分批建立部位，持續檢查獲利與收現速度。她以甲骨文提醒投資人比較下檔風險，也看好 Cloudflare 透過邊緣運算承接 AI 代理的 CPU 需求，但仍要衡量估值與資本支出。",
+   "summary": "輝達讓大客戶延後付款、應收天數拉長，顯示議價能力可能鬆動，毛利率與現金回收將是後續財報關鍵。她主張成長型投資人以分批布局取代猜底，並把 AI 配置從硬體擴及 Cloudflare 等軟體平台，甲骨文反彈則應優先考量風險控管。",
    "title": "2026/12/16(三) 該看空了嗎？輝達一直跌，川普都怕了 #NVDA #NET"
+  },
+  {
+   "creator": "yutinghao",
+   "date": "2026-12-16",
+   "ep": 20261216,
+   "label": "12/16",
+   "mentionCount": 6,
+   "sourceUrl": "https://tinboker.com/episode/f595f5ab_18af71c159bb299b",
+   "summary": "輝達跌破120美元與200周均線、觸發程式停損，市場陷入量縮緩跌與流動性枯竭；AI資本支出排擠資金、晶片通膨推升物價，使聯準會緊縮難鬆。台股則面臨外資大賣、投信鬆動與央行升息預期，內資信心轉弱。",
+   "title": "2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】"
   },
   {
    "creator": "yutinghao",
@@ -370,9 +370,9 @@
    "close": 41.24,
    "changePct": 1.2025,
    "closeDate": "2026-12-16",
-   "consensus7": -1.85,
-   "consensus14": -1.85,
-   "score100": -73,
+   "consensus7": -1.68,
+   "consensus14": -1.68,
+   "score100": -69,
    "direction": "bearish",
    "creatorCount": 3,
    "sameDirectionCount": 2,
@@ -430,45 +430,29 @@
    ]
   },
   {
-   "symbol": "AVGO",
-   "name": "博通 Broadcom",
+   "symbol": "NET",
+   "name": "Cloudflare",
    "market": "us",
    "currency": "USD",
-   "sector": "AI 晶片",
-   "close": 349.95,
-   "changePct": -0.2423,
+   "sector": "資安",
+   "close": 343.54,
+   "changePct": 11.0235,
    "closeDate": "2026-12-16",
-   "consensus7": 1.79,
-   "consensus14": 1.79,
-   "score100": 71,
+   "consensus7": 1,
+   "consensus14": 1.15,
+   "score100": 52,
    "direction": "bullish",
-   "creatorCount": 3,
+   "creatorCount": 1,
    "sameDirectionCount": 1,
-   "mentionCount": 6,
-   "latestDate": "2026-12-15",
-   "latestLabel": "12/15",
+   "mentionCount": 2,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
    "creatorViews": [
     {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "財報很好甚至超預期，股價卻盤整半年、漲了又被壓回；現在這個盤基本面分析不一定帶來報酬。",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "note": "博通 AI 半導體營收展望強勁，市場反應卻保守，他解讀為價格下跌後投資人反推基本面出問題的反身性。基本面看法偏正面，但對股價反應保持謹慎，沒有明確加碼表態。",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
      "creator": "jenny",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "note": "股價相對抗跌，歸因於先前估值相對便宜，修正時展現較強防禦性。認為估值合理、基本面穩健的公司能提供較佳下檔保護，摘要頁亦標示看多。",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "代理式 AI 讓 CPU 需求上升，Cloudflare 憑全球分散式運算網路拿下大型算力合約，成為軟體平台受惠代表。估值仍不便宜且資本支出需留意，但她認為適度配置有助平衡硬體股風險。",
      "stance": "bullish",
      "strength": "medium"
     }
@@ -476,43 +460,15 @@
    "history": [
     {
      "creator": "jenny",
-     "date": "2026-12-10",
-     "label": "12/10",
-     "stance": "bullish",
-     "strength": "strong"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-11",
-     "label": "12/11",
+     "date": "2026-12-09",
+     "label": "12/09",
      "stance": "bullish",
      "strength": "medium"
     },
     {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
      "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "stance": "bullish",
-     "strength": "strong"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-15",
-     "label": "12/15",
+     "date": "2026-12-16",
+     "label": "12/16",
      "stance": "bullish",
      "strength": "medium"
     }
@@ -527,9 +483,9 @@
    "close": 82.2,
    "changePct": -5.5715,
    "closeDate": "2026-12-16",
-   "consensus7": 0.97,
-   "consensus14": 1.11,
-   "score100": 50,
+   "consensus7": 0.87,
+   "consensus14": 1.01,
+   "score100": 47,
    "direction": "bullish",
    "creatorCount": 2,
    "sameDirectionCount": 1,
@@ -586,6 +542,102 @@
    ]
   },
   {
+   "symbol": "AVGO",
+   "name": "博通 Broadcom",
+   "market": "us",
+   "currency": "USD",
+   "sector": "AI 晶片",
+   "close": 349.95,
+   "changePct": -0.2423,
+   "closeDate": "2026-12-16",
+   "consensus7": 0.99,
+   "consensus14": 0.99,
+   "score100": 46,
+   "direction": "neutral",
+   "creatorCount": 3,
+   "sameDirectionCount": 0,
+   "mentionCount": 7,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "財報很好甚至超預期，股價卻盤整半年、漲了又被壓回；現在這個盤基本面分析不一定帶來報酬。",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "note": "博通 AI 半導體營收展望強勁，市場反應卻保守，他解讀為價格下跌後投資人反推基本面出問題的反身性。基本面看法偏正面，但對股價反應保持謹慎，沒有明確加碼表態。",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "本集僅提到其逆勢收紅，顯示半導體內部走勢分化。未在本集給出明確方向或部位建議。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "bullish",
+     "strength": "strong"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "stance": "bullish",
+     "strength": "strong"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ]
+  },
+  {
    "symbol": "VT",
    "name": "Vanguard 全球股票 ETF",
    "market": "us",
@@ -594,9 +646,9 @@
    "close": 142.91,
    "changePct": -2.1901,
    "closeDate": "2026-12-16",
-   "consensus7": 0.97,
-   "consensus14": 0.97,
-   "score100": 45,
+   "consensus7": 0.87,
+   "consensus14": 0.87,
+   "score100": 41,
    "direction": "bullish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -632,9 +684,9 @@
    "close": 132.5,
    "changePct": -6.0284,
    "closeDate": "2026-12-16",
-   "consensus7": 0.91,
-   "consensus14": 0.91,
-   "score100": 43,
+   "consensus7": 0.82,
+   "consensus14": 0.82,
+   "score100": 39,
    "direction": "bullish",
    "creatorCount": 2,
    "sameDirectionCount": 1,
@@ -685,9 +737,9 @@
    "close": 1335.0,
    "changePct": -2.5547,
    "closeDate": "2026-12-16",
-   "consensus7": 0.91,
-   "consensus14": 0.91,
-   "score100": 43,
+   "consensus7": 0.82,
+   "consensus14": 0.82,
+   "score100": 39,
    "direction": "bullish",
    "creatorCount": 2,
    "sameDirectionCount": 1,
@@ -738,9 +790,9 @@
    "close": 85.57,
    "changePct": 1.5186,
    "closeDate": "2026-12-16",
-   "consensus7": -0.91,
-   "consensus14": -0.91,
-   "score100": -43,
+   "consensus7": -0.82,
+   "consensus14": -0.82,
+   "score100": -39,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -776,9 +828,9 @@
    "close": 255.0,
    "changePct": -1.354,
    "closeDate": "2026-12-16",
-   "consensus7": 0.82,
-   "consensus14": 0.82,
-   "score100": 39,
+   "consensus7": 0.25,
+   "consensus14": 0.75,
+   "score100": 36,
    "direction": "bullish",
    "creatorCount": 3,
    "sameDirectionCount": 1,
@@ -851,9 +903,9 @@
    "close": 168.22,
    "changePct": -2.3623,
    "closeDate": "2026-12-16",
-   "consensus7": -0.74,
-   "consensus14": -0.74,
-   "score100": -35,
+   "consensus7": -0.67,
+   "consensus14": -0.67,
+   "score100": -32,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -889,9 +941,9 @@
    "close": 528.5,
    "changePct": -0.283,
    "closeDate": "2026-12-16",
-   "consensus7": -0.74,
-   "consensus14": -0.74,
-   "score100": -35,
+   "consensus7": -0.67,
+   "consensus14": -0.67,
+   "score100": -32,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -927,9 +979,9 @@
    "close": 198.12,
    "changePct": -4.6996,
    "closeDate": "2026-12-16",
-   "consensus7": -0.67,
-   "consensus14": -0.67,
-   "score100": -32,
+   "consensus7": -0.61,
+   "consensus14": -0.61,
+   "score100": -30,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -957,6 +1009,59 @@
    ]
   },
   {
+   "symbol": "SPCX",
+   "name": "SpaceX",
+   "market": "us",
+   "currency": "USD",
+   "sector": "其他",
+   "close": 149.25,
+   "changePct": 3.1017,
+   "closeDate": "2026-12-16",
+   "consensus7": 0.55,
+   "consensus14": 0.55,
+   "score100": 27,
+   "direction": "bullish",
+   "creatorCount": 2,
+   "sameDirectionCount": 1,
+   "mentionCount": 2,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "本集僅順帶提及SpaceX，未展開個股分析。也未給出看多或看空等方向性結論。",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "note": "摘要頁標示本集看法偏多。節目主軸在半導體，僅以標的標記呈現其方向。",
+     "stance": "bullish",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ]
+  },
+  {
    "symbol": "2903",
    "name": "遠東百貨",
    "market": "tw",
@@ -965,9 +1070,9 @@
    "close": 19.3,
    "changePct": 0.2597,
    "closeDate": "2026-12-16",
-   "consensus7": -0.61,
-   "consensus14": -0.61,
-   "score100": -30,
+   "consensus7": -0.55,
+   "consensus14": -0.55,
+   "score100": -27,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -995,44 +1100,6 @@
    ]
   },
   {
-   "symbol": "SPCX",
-   "name": "SpaceX",
-   "market": "us",
-   "currency": "USD",
-   "sector": "其他",
-   "close": 149.25,
-   "changePct": 3.1017,
-   "closeDate": "2026-12-16",
-   "consensus7": 0.61,
-   "consensus14": 0.61,
-   "score100": 30,
-   "direction": "bullish",
-   "creatorCount": 1,
-   "sameDirectionCount": 1,
-   "mentionCount": 1,
-   "latestDate": "2026-12-10",
-   "latestLabel": "12/10",
-   "creatorViews": [
-    {
-     "creator": "jenny",
-     "date": "2026-12-10",
-     "label": "12/10",
-     "note": "摘要頁標示本集看法偏多。節目主軸在半導體，僅以標的標記呈現其方向。",
-     "stance": "bullish",
-     "strength": "medium"
-    }
-   ],
-   "history": [
-    {
-     "creator": "jenny",
-     "date": "2026-12-10",
-     "label": "12/10",
-     "stance": "bullish",
-     "strength": "medium"
-    }
-   ]
-  },
-  {
    "symbol": "TSLA",
    "name": "特斯拉",
    "market": "us",
@@ -1041,9 +1108,9 @@
    "close": 366.18,
    "changePct": 4.8715,
    "closeDate": "2026-12-16",
-   "consensus7": -0.61,
-   "consensus14": -0.61,
-   "score100": -30,
+   "consensus7": -0.55,
+   "consensus14": -0.55,
+   "score100": -27,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -1079,9 +1146,9 @@
    "close": 54.49,
    "changePct": 1.4334,
    "closeDate": "2026-12-16",
-   "consensus7": 0.55,
-   "consensus14": 0.55,
-   "score100": 27,
+   "consensus7": 0,
+   "consensus14": 0.5,
+   "score100": 24,
    "direction": "bullish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -1117,9 +1184,9 @@
    "close": 106.77,
    "changePct": 0.6505,
    "closeDate": "2026-12-16",
-   "consensus7": 0.55,
-   "consensus14": 0.55,
-   "score100": 27,
+   "consensus7": 0,
+   "consensus14": 0.5,
+   "score100": 24,
    "direction": "bullish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -1155,9 +1222,9 @@
    "close": 118.44,
    "changePct": 0.7314,
    "closeDate": "2026-12-16",
-   "consensus7": 0.55,
-   "consensus14": 0.55,
-   "score100": 27,
+   "consensus7": 0,
+   "consensus14": 0.5,
+   "score100": 24,
    "direction": "bullish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -1193,9 +1260,9 @@
    "close": 136.86,
    "changePct": 0.9813,
    "closeDate": "2026-12-16",
-   "consensus7": 0.55,
-   "consensus14": 0.55,
-   "score100": 27,
+   "consensus7": 0,
+   "consensus14": 0.5,
+   "score100": 24,
    "direction": "bullish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -1231,9 +1298,9 @@
    "close": 265.64,
    "changePct": -3.5089,
    "closeDate": "2026-12-16",
-   "consensus7": 0.55,
-   "consensus14": 0.55,
-   "score100": 27,
+   "consensus7": 0,
+   "consensus14": 0.5,
+   "score100": 24,
    "direction": "bullish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -1261,51 +1328,6 @@
    ]
   },
   {
-   "symbol": "NET",
-   "name": "Cloudflare",
-   "market": "us",
-   "currency": "USD",
-   "sector": "資安",
-   "close": 343.54,
-   "changePct": 11.0235,
-   "closeDate": "2026-12-16",
-   "consensus7": 0.55,
-   "consensus14": 0.55,
-   "score100": 27,
-   "direction": "bullish",
-   "creatorCount": 1,
-   "sameDirectionCount": 1,
-   "mentionCount": 2,
-   "latestDate": "2026-12-16",
-   "latestLabel": "12/16",
-   "creatorViews": [
-    {
-     "creator": "jenny",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "note": "她看好 AI 代理執行任務帶來的 CPU 需求，認為 Cloudflare 可透過既有邊緣運算網路受惠，但估值偏高，擴建也可能拖累現金流。",
-     "stance": "bullish",
-     "strength": "medium"
-    }
-   ],
-   "history": [
-    {
-     "creator": "jenny",
-     "date": "2026-12-09",
-     "label": "12/09",
-     "stance": "bullish",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "stance": "bullish",
-     "strength": "medium"
-    }
-   ]
-  },
-  {
    "symbol": "ZS",
    "name": "Zscaler",
    "market": "us",
@@ -1314,9 +1336,9 @@
    "close": 258.48,
    "changePct": 0.1938,
    "closeDate": "2026-12-16",
-   "consensus7": 0.55,
-   "consensus14": 0.55,
-   "score100": 27,
+   "consensus7": 0,
+   "consensus14": 0.5,
+   "score100": 24,
    "direction": "bullish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -1352,9 +1374,9 @@
    "close": 298.3,
    "changePct": -0.8311,
    "closeDate": "2026-12-16",
-   "consensus7": -0.45,
-   "consensus14": -0.45,
-   "score100": -22,
+   "consensus7": -0.4,
+   "consensus14": -0.4,
+   "score100": -20,
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 1,
@@ -1405,9 +1427,9 @@
    "close": 422.28,
    "changePct": -4.0076,
    "closeDate": "2026-12-16",
-   "consensus7": 0.37,
-   "consensus14": 0.37,
-   "score100": 18,
+   "consensus7": 0.18,
+   "consensus14": 0.33,
+   "score100": 16,
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 0,
@@ -1472,9 +1494,9 @@
    "close": 201.5,
    "changePct": -2.1845,
    "closeDate": "2026-12-16",
-   "consensus7": 0.27,
-   "consensus14": 0.27,
-   "score100": 13,
+   "consensus7": 0.25,
+   "consensus14": 0.25,
+   "score100": 12,
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 0,
@@ -1532,9 +1554,9 @@
    "close": 1965.0,
    "changePct": -1.75,
    "closeDate": "2026-12-16",
-   "consensus7": 0.2,
-   "consensus14": 0.2,
-   "score100": 10,
+   "consensus7": 0.18,
+   "consensus14": 0.18,
+   "score100": 9,
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
@@ -1554,9 +1576,9 @@
      "creator": "yutinghao",
      "date": "2026-12-16",
      "label": "12/16",
-     "note": "他以外資持股比重高說明大舉出脫的代價，並認為升息初期的壓力更集中在中小企業與房貸戶。",
+     "note": "談台股外資撤退時提到外資仍持有約67%台積電，賣股主要是換取流動性而非做空台股。本集未對台積電本身給出方向性看法。",
      "stance": "mention",
-     "strength": "medium"
+     "strength": "weak"
     },
     {
      "creator": "jenny",
@@ -1615,7 +1637,7 @@
      "date": "2026-12-16",
      "label": "12/16",
      "stance": "mention",
-     "strength": "medium"
+     "strength": "weak"
     }
    ]
   },
@@ -1628,15 +1650,15 @@
    "close": 743.26,
    "changePct": -1.7826,
    "closeDate": "2026-12-16",
-   "consensus7": 0.18,
-   "consensus14": 0.18,
-   "score100": 9,
+   "consensus7": 0.17,
+   "consensus14": 0.17,
+   "score100": 8,
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 6,
-   "latestDate": "2026-12-15",
-   "latestLabel": "12/15",
+   "mentionCount": 7,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
    "creatorViews": [
     {
      "creator": "yutinghao",
@@ -1648,9 +1670,9 @@
     },
     {
      "creator": "jenny",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "note": "僅提及AI類股回落時美光下跌約2.3%。未對其基本面或部位方向表態。",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "本集僅提到其逆勢收紅，作為半導體族群分歧的例子。未給出明確方向或部位建議。",
      "stance": "mention",
      "strength": "weak"
     }
@@ -1697,6 +1719,13 @@
      "label": "12/15",
      "stance": "mention",
      "strength": "weak"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "mention",
+     "strength": "weak"
     }
    ]
   },
@@ -1709,15 +1738,15 @@
    "close": 415.79,
    "changePct": -1.0683,
    "closeDate": "2026-12-16",
-   "consensus7": -0.17,
-   "consensus14": -0.17,
-   "score100": -8,
+   "consensus7": 0,
+   "consensus14": -0.15,
+   "score100": -7,
    "direction": "neutral",
-   "creatorCount": 2,
+   "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 3,
-   "latestDate": "2026-12-12",
-   "latestLabel": "EP722",
+   "mentionCount": 5,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
    "creatorViews": [
     {
      "creator": "gooaye",
@@ -1728,12 +1757,20 @@
      "strength": "medium"
     },
     {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "僅在談Anthropic龐大算力採購承諾時提及，指出若納入尚未確認的超微協議，承諾金額還會再增加。本集未對超微本身給出方向性看法。",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
      "creator": "jenny",
-     "date": "2026-12-10",
-     "label": "12/10",
-     "note": "今年股價已漲一倍，預估本益比仍高達五十倍以上。成長率與同業趨同下，估值相對不便宜。",
-     "stance": "neutral",
-     "strength": "medium"
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "本集僅提到其在半導體族群分歧中逆勢上漲，與輝達持續走低形成對照。未給出明確方向或部位建議。",
+     "stance": "mention",
+     "strength": "weak"
     }
    ],
    "history": [
@@ -1757,6 +1794,20 @@
      "label": "EP722",
      "stance": "mention",
      "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "mention",
+     "strength": "weak"
     }
    ]
   },
@@ -1769,12 +1820,12 @@
    "close": 119.22,
    "changePct": -6.5161,
    "closeDate": "2026-12-16",
-   "consensus7": -0.09,
-   "consensus14": -0.09,
+   "consensus7": 0.22,
+   "consensus14": -0.08,
    "score100": -4,
-   "direction": "neutral",
+   "direction": "divergent",
    "creatorCount": 3,
-   "sameDirectionCount": 0,
+   "sameDirectionCount": 1,
    "mentionCount": 14,
    "latestDate": "2026-12-16",
    "latestLabel": "12/16",
@@ -1791,7 +1842,7 @@
      "creator": "yutinghao",
      "date": "2026-12-16",
      "label": "12/16",
-     "note": "短線偏空。跌破前低可能引發連鎖停損，買盤又受資金緊縮限制。他會觀察能否放量止跌。",
+     "note": "股價自高點腰斬並跌破120美元與200周均線，周線連黑、空方動能極端，破底觸發程式停損賣壓。他認為買盤消失、流動性枯竭，短期需見爆量才有望止跌，整體對輝達走勢偏空看待。",
      "stance": "bearish",
      "strength": "medium"
     },
@@ -1799,7 +1850,7 @@
      "creator": "jenny",
      "date": "2026-12-16",
      "label": "12/16",
-     "note": "傾向分批建立基本部位，保留加碼彈性。客戶付款期限拉長可能反映議價能力轉弱，她會追蹤毛利率和應收帳款天數。",
+     "note": "股價已回到相對便宜區間，但付款期延長、應收天數拉長與潛在降價壓力是主要警訊。她不建議猜測底部，主張先建立基本倉位並分批布局，保留下跌時加碼的資金彈性。",
      "stance": "bullish",
      "strength": "medium"
     }
@@ -1890,18 +1941,205 @@
      "strength": "medium"
     },
     {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
      "creator": "yutinghao",
      "date": "2026-12-16",
      "label": "12/16",
      "stance": "bearish",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "谷哥",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 262.57,
+   "changePct": -2.3359,
+   "closeDate": "2026-12-16",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 3,
+   "sameDirectionCount": 0,
+   "mentionCount": 5,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "note": "舉例前面一堆人笑 Google，AI 世界換手很快，模型與市場看法不斷輪替，別太早下定論。",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "同樣只在Anthropic算力採購承諾的脈絡中被提及，屬尚未確認的協議對象。本集未對谷歌本身給出方向性看法。",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "note": "大型 CSP 不在輝達只租不賣的區域雲端範圍內，可續買輝達或自研晶片，核心訂單支撐台系供應鏈，未給明確買賣方向。",
+     "stance": "neutral",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ]
+  },
+  {
+   "symbol": "ORCL",
+   "name": "甲骨文",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 108.32,
+   "changePct": 11.4633,
+   "closeDate": "2026-12-16",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 0,
+   "mentionCount": 4,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "本集僅順帶提及甲骨文，未展開個股分析。也未給出看多或看空等方向性結論。",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "財報後大漲帶來抄底討論，但單季利多未必能延續。她認為長期投資應比較下檔風險與規模保護，不宜只追跌深反彈動能。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "neutral",
      "strength": "medium"
     },
     {
      "creator": "jenny",
      "date": "2026-12-16",
      "label": "12/16",
-     "stance": "bullish",
+     "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ]
+  },
+  {
+   "symbol": "INTC",
+   "name": "英特爾",
+   "market": "us",
+   "currency": "USD",
+   "sector": "半導體製造/設備",
+   "close": 51.86,
+   "changePct": -1.0413,
+   "closeDate": "2026-12-14",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "本集僅以其過去股價淨值比低於 1 的情形，類比極端估值時可能出現的價值機會。未對英特爾本身給出方向判斷。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "mention",
+     "strength": "weak"
     }
    ]
   },
@@ -2124,73 +2362,6 @@
    ]
   },
   {
-   "symbol": "ORCL",
-   "name": "甲骨文",
-   "market": "us",
-   "currency": "USD",
-   "sector": "軟體/AI 應用",
-   "close": 108.32,
-   "changePct": 11.4633,
-   "closeDate": "2026-12-16",
-   "consensus7": 0,
-   "consensus14": 0,
-   "score100": 0,
-   "direction": "neutral",
-   "creatorCount": 2,
-   "sameDirectionCount": 0,
-   "mentionCount": 4,
-   "latestDate": "2026-12-16",
-   "latestLabel": "12/16",
-   "creatorViews": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "note": "財報後雖出現反彈，他認為市場更在意營收能否轉成自由現金流，未給出買賣方向。",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "note": "她提醒財報後的反彈可能短暫，長期投資應比較不同雲端業者在相同預期報酬下的下檔風險。",
-     "stance": "neutral",
-     "strength": "medium"
-    }
-   ],
-   "history": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "stance": "neutral",
-     "strength": "medium"
-    }
-   ]
-  },
-  {
    "symbol": "3706",
    "name": "神達",
    "market": "tw",
@@ -2225,81 +2396,6 @@
      "label": "12/15",
      "stance": "neutral",
      "strength": "medium"
-    }
-   ]
-  },
-  {
-   "symbol": "GOOGL",
-   "name": "谷哥",
-   "market": "us",
-   "currency": "USD",
-   "sector": "軟體/AI 應用",
-   "close": 262.57,
-   "changePct": -2.3359,
-   "closeDate": "2026-12-16",
-   "consensus7": 0,
-   "consensus14": 0,
-   "score100": 0,
-   "direction": "neutral",
-   "creatorCount": 3,
-   "sameDirectionCount": 0,
-   "mentionCount": 4,
-   "latestDate": "2026-12-14",
-   "latestLabel": "12/14",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "舉例前面一堆人笑 Google，AI 世界換手很快，模型與市場看法不斷輪替，別太早下定論。",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "巨頭仍持續發債與股權融資投入AI，並為合作夥伴提供信用擔保。顯示大型業者未因融資收緊而停下資本支出。",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "note": "大型 CSP 不在輝達只租不賣的區域雲端範圍內，可續買輝達或自研晶片，核心訂單支撐台系供應鏈，未給明確買賣方向。",
-     "stance": "neutral",
-     "strength": "weak"
-    }
-   ],
-   "history": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-09",
-     "label": "EP721",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "stance": "neutral",
-     "strength": "weak"
     }
    ]
   },
@@ -2559,15 +2655,15 @@
    "direction": "neutral",
    "creatorCount": 1,
    "sameDirectionCount": 0,
-   "mentionCount": 2,
-   "latestDate": "2026-12-16",
-   "latestLabel": "12/16",
+   "mentionCount": 1,
+   "latestDate": "2026-12-14",
+   "latestLabel": "12/14",
    "creatorViews": [
     {
      "creator": "yutinghao",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "note": "相較外資累計賣超，他更在意投信賣壓及長期持有者離場，將其視為內資信心轉弱的訊號。",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "note": "台股今年仍大幅正報酬且相對抗跌，但近幾日量縮重挫、單日震幅可達兩千點，顯示流動性明顯收縮。他強調槓桿投資人可能在反轉前被迫出場，反彈先看量能，未給方向性買賣結論。",
      "stance": "neutral",
      "strength": "medium"
     }
@@ -2577,13 +2673,6 @@
      "creator": "yutinghao",
      "date": "2026-12-14",
      "label": "12/14",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-16",
-     "label": "12/16",
      "stance": "neutral",
      "strength": "medium"
     }
@@ -2823,9 +2912,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 560.72,
-   "changePct": 0.1177,
-   "closeDate": "2026-12-11",
+   "close": 561.38,
+   "changePct": -1.2701,
+   "closeDate": "2026-12-14",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -3491,9 +3580,9 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 63.7,
-   "changePct": -2.1978,
-   "closeDate": "2026-12-11",
+   "close": 62.3,
+   "changePct": -8.1241,
+   "closeDate": "2026-12-14",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -3567,9 +3656,9 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 111.5,
-   "changePct": 9.8655,
-   "closeDate": "2026-12-11",
+   "close": 122.5,
+   "changePct": -7.6613,
+   "closeDate": "2026-12-14",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -3605,9 +3694,9 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 60.1,
-   "changePct": 9.9834,
-   "closeDate": "2026-12-11",
+   "close": 66.1,
+   "changePct": -7.2948,
+   "closeDate": "2026-12-14",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
