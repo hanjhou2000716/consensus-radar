@@ -17,25 +17,25 @@
   ],
   "icons": [
     {
-      "src": "./assets/cr-app-icon.svg",
+      "src": "./assets/06-cr-app-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "./assets/cr-icon-192.png",
+      "src": "./assets/06-cr-icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./assets/cr-icon-512.png",
+      "src": "./assets/06-cr-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./assets/cr-maskable-512.png",
+      "src": "./assets/06-cr-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

@@ -1,9 +1,9 @@
-const SHELL_CACHE='consensus-radar-shell-v5';
+const SHELL_CACHE='consensus-radar-shell-v6';
 const DATA_CACHE='consensus-radar-data-v2';
 const LEGACY_DATA_CACHE='consensus-radar-data-v1';
 const SCOPE_URL=new URL(self.registration.scope);
 const DATA_KEY=new URL('data.json',SCOPE_URL).href;
-const SHELL_FILES=['./','./index.html','./manifest.webmanifest','./watchlist.js','./assets/cr-app-icon.svg','./assets/cr-app-icon.png','./assets/cr-mark.svg','./assets/cr-logo-full.svg','./assets/cr-icon-192.png','./assets/cr-icon-512.png','./assets/cr-maskable-512.png','./assets/apple-touch-icon.png','./assets/favicon.svg','./assets/favicon.ico','./assets/brand-prstk.png','./assets/brand-dinv.png'];
+const SHELL_FILES=['./','./index.html','./manifest.webmanifest','./watchlist.js','./assets/06-cr-app-icon.svg','./assets/06-cr-app-icon.png','./assets/06-cr-mark.svg','./assets/cr-logo-full.svg','./assets/06-cr-icon-192.png','./assets/06-cr-icon-512.png','./assets/06-cr-maskable-512.png','./assets/06-apple-touch-icon.png','./assets/06-favicon.svg','./assets/06-favicon.ico','./assets/brand-prstk.png','./assets/brand-dinv.png'];
 async function validData(response){
   try{const text=await response.clone().text();const parsed=JSON.parse(text);return Array.isArray(parsed.cards)?text:null}catch(_){return null}
 }

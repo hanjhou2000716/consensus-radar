@@ -126,7 +126,7 @@ def main() -> None:
             raise SystemExit(f"{logo_name} must be drawn as a vector path")
     if not parser.inline_scripts:
         raise SystemExit("index.html has no app script")
-    if not all(item in html for item in ("PRStK", "D.inv", "CR", "Consensus Radar", "返回 Detector")):
+    if not all(item in html for item in ("PRStK", "D.inv", "CR", "Consensus Radar", "返回D.iNV")):
         raise SystemExit("brand lockup or return-to-Detector link is incomplete")
     if any(item in html for item in ("Telegram Mini App", "PRStK LAB · D.INV", "bottom-nav")):
         raise SystemExit("redundant header text or fixed duplicate navigation remains")
