@@ -29,15 +29,15 @@ class TestSubscriptions(unittest.TestCase):
         user = dict(message_id=2)
         api.side_effect = [{"error_code":400,"description":"message to edit not found"},
                            {"ok":True,"result":{"message_id":3,"chat":{"id":7}}}, {}, {"error_code":403}]
-        self.assertEqual(bot.deliver("7", user, "hello"), "confirmed")
+        self.assertEqual(bot.deliver("7", user, "hello", force_edit=True), "edited")
         self.assertEqual(user["message_id"], 3)
-        self.assertEqual(bot.deliver("7", user, "hello"), "unknown")
-        self.assertEqual(bot.deliver("7", user, "hello"), "blocked")
+        self.assertEqual(bot.deliver("7", user, "hello", force_edit=True), "unknown")
+        self.assertEqual(bot.deliver("7", user, "hello", force_edit=True), "blocked")
         self.assertEqual([c.args[0] for c in api.call_args_list],
                          ["editMessageText","sendMessage","editMessageText","editMessageText"])
 
     @patch.object(bot, "active_chats", return_value={"7":"a","8":"b"})
-    @patch.object(bot, "deliver", side_effect=["blocked","confirmed"])
+    @patch.object(bot, "deliver", side_effect=["blocked","sent"])
     def test_isolated_and_deduplicated(self, deliver, api):
         s = dict(offset=0, answers={}, users={"7":{"seen":[]}, "8":{"seen":[]}})
         data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
@@ -46,3 +46,19 @@ class TestSubscriptions(unittest.TestCase):
         self.assertEqual(deliver.call_count, 2)
         self.assertTrue(s["users"]["7"]["blocked"])
         self.assertTrue(s["users"]["8"]["seen"])
+
+
+    @patch.object(bot, "active_chats", return_value={"7": "a"})
+    @patch.object(bot, "deliver", return_value="edited")
+    def test_v23_migrates_existing_message_once(self, deliver, _lookup):
+        state = {"users": {"7": {
+            "seen": sorted(bot.episode_ids(bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8")))),
+            "message_id": 99, "renderer_version": "consensus-radar-v2.2",
+        }}}
+        data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
+        bot.sync(state, data, lambda: None)
+        self.assertEqual(deliver.call_count, 1)
+        self.assertTrue(deliver.call_args.kwargs["force_edit"])
+        self.assertEqual(state["users"]["7"]["renderer_version"], bot.RENDERER_VERSION)
+        bot.sync(state, data, lambda: None)
+        self.assertEqual(deliver.call_count, 1)
