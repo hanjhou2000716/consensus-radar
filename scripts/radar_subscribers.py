@@ -11,7 +11,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from .consensus_notification import content_version, episode_ids, WEBSITE_URL
+from .consensus_notification import content_version, episode_ids, render_keyboard, render_message
 from .publish_consensus_telegram import _verify_pages
 
 
@@ -74,33 +74,29 @@ def reconcile(state, chats):
     state["users"] = users
 
 
-def notice(data, added):
-    lines = ["📡 Consensus Radar｜" + html.escape(data["meta"]["updatedAt"][:10])]
-    for ep in data["episodes"]:
-        if not episode_ids({"episodes": [ep]}) & added:
-            continue
-        name = next(c["name"] for c in data["creators"] if c["creator"] == ep["creator"])
-        url = ep["sourceUrl"]
-        if not url.startswith("https://"):
-            raise ValueError("invalid source")
-        part = f'\n<b>{html.escape(name)} {html.escape(ep["label"])}</b>\n{html.escape(ep["summary"][:280])}\n<a href="{html.escape(url)}">來源</a>'
-        if sum(map(len, lines)) + len(part) > 3600:
-            lines.append("其餘節目請見網站")
-            break
-        lines.append(part)
-    return "\n".join(lines + [f'\n<a href="{WEBSITE_URL}">開啟 Consensus Radar</a>｜非投資建議'])
+RENDERER_VERSION = "consensus-radar-v2.3"
 
 
-def deliver(key, user, text):
-    args = dict(chat_id=int(key), text=text, parse_mode="HTML", disable_web_page_preview=True)
+def notice(previous, data, added):
+    return render_message(previous, data, added)
+
+
+def deliver(key, user, text, *, force_edit=False):
+    args = dict(chat_id=int(key), text=text, parse_mode="HTML",
+                disable_web_page_preview=True, reply_markup=render_keyboard())
     old = user.get("message_id")
-    if old:
+    edit = bool(old) and force_edit
+    if edit:
         reply = api("editMessageText", message_id=old, **args)
         reason = reply.get("description", "").lower()
         if reply.get("error_code") == 400 and "message is not modified" in reason:
             return "unchanged"
-        if reply.get("error_code") == 400 and ("message to edit not found" in reason or "message can't be edited" in reason):
+        if reply.get("error_code") == 400 and (
+                "message to edit not found" in reason or "message can't be edited" in reason):
             reply = api("sendMessage", **args)
+        elif reply.get("ok") is not True:
+            return "retry" if reply.get("error_code") == 429 else (
+                "blocked" if reply.get("error_code") == 403 else "unknown")
     else:
         reply = api("sendMessage", **args)
     receipt = reply.get("result") or {}
@@ -108,7 +104,7 @@ def deliver(key, user, text):
             and receipt.get("chat", {}).get("id") == int(key)
             and type(receipt.get("message_id")) is int and receipt["message_id"] > 0):
         user["message_id"] = receipt["message_id"]
-        return "confirmed"
+        return "edited" if edit else "sent"
     if reply.get("error_code") == 403:
         return "blocked"
     if reply.get("error_code") == 429:
@@ -123,35 +119,53 @@ def sync(state, data, save):
     counts = {}
     pending = {}
     for key, user in state["users"].items():
-        if user.get("blocked"):
+        if user.get("blocked") or user.get("pending"):
+            if user.get("pending"):
+                counts["unresolved"] = counts.get("unresolved", 0) + 1
             continue
-        if user.get("pending"):
-            counts["unresolved"] = counts.get("unresolved", 0) + 1
+        added = ids - set(user.get("seen", []))
+        migrate = user.get("renderer_version") != RENDERER_VERSION
+        correction = bool(user.get("snapshot")) and content_version(user["snapshot"]) != content_version(data)
+        if not added and not migrate and not correction:
             continue
-        added = ids - set(user["seen"])
+        # A same-batch editorial correction updates its own message. New episodes
+        # form a new batch and get a fresh notification.
         if not added:
-            continue
-        if not user["seen"]:
-            latest = max(e["date"] for e in data["episodes"])
-            added = episode_ids({"episodes": [e for e in data["episodes"] if e["date"] == latest]})
-        pending[key] = notice(data, added)
-    keys = list(pending)
-    for start in range(0, len(keys), 10):
-        chunk = keys[start:start+10]
-        for key in chunk:
+            if not user.get("message_id"):
+                counts["skipped"] = counts.get("skipped", 0) + 1
+                continue
+            selected = set()
+            force_edit = True
+        else:
+            if not user.get("seen"):
+                latest = max((e["date"] for e in data.get("episodes", [])), default="")
+                added = episode_ids({"episodes": [e for e in data.get("episodes", []) if e.get("date") == latest]})
+            selected = added
+            force_edit = False
+        previous = user.get("snapshot", {})
+        notice_text = notice(previous, data, selected)
+        pending[key] = (notice_text, force_edit, sorted(ids))
+    for start in range(0, len(pending), 10):
+        keys = list(pending)[start:start+10]
+        for key in keys:
             state["users"][key]["pending"] = content_version(data)
         save()
-        for key in chunk:
+        for key in keys:
             user = state["users"][key]
-            status = deliver(key, user, pending[key])
+            text, force_edit, all_ids = pending[key]
+            status = deliver(key, user, text, force_edit=force_edit)
             counts[status] = counts.get(status, 0) + 1
             if status == "blocked":
-                user.pop("pending")
+                user.pop("pending", None)
                 user["blocked"] = True
-            elif status != "unknown":
-                user.pop("pending")
-                if status != "retry":
-                    user["seen"] = sorted(ids)
+            elif status in {"sent", "edited", "unchanged"}:
+                user.pop("pending", None)
+                user.pop("new_batch_pending", None)
+                user["seen"] = all_ids
+                user["snapshot"] = data
+                user["renderer_version"] = RENDERER_VERSION
+            elif status == "retry":
+                user.pop("pending", None)
             time.sleep(0.1)
         save()
     print("Subscribers:", len(state["users"]), "Delivery outcomes:", counts)
