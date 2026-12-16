@@ -134,6 +134,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.wait_for_selector("#highlights", timeout=15000)
         page.wait_for_function("document.querySelector('#rows .row') !== null", timeout=15000)
         page.wait_for_selector("#watchlist-section", state="attached", timeout=15000)
+        page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
         page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
 
     def test_brand_navigation_content_and_responsive_widths(self) -> None:
@@ -491,13 +492,13 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         cache_state = page.evaluate(
             """async () => {
               const names = await caches.keys();
-              const shell = await caches.open("consensus-radar-shell-v3");
+              const shell = await caches.open("consensus-radar-shell-v4");
               const watchlist = await shell.match(new URL("watchlist.js", location.href).href);
               return {names, hasWatchlist: Boolean(watchlist)};
             }"""
         )
         self.assertIn("prstklab-detector-preserve-test", cache_state["names"])
-        self.assertIn("consensus-radar-shell-v3", cache_state["names"])
+        self.assertIn("consensus-radar-shell-v4", cache_state["names"])
         self.assertNotIn("consensus-radar-shell-v2", cache_state["names"])
         self.assertIn("consensus-radar-data-v2", cache_state["names"])
         self.assertTrue(cache_state["hasWatchlist"])
