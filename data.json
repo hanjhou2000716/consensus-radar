@@ -2,7 +2,7 @@
  "meta": {
   "title": "Consensus Radar",
   "subtitle": "股癌 × 游庭皓 × 財女珍妮・創作者共識追蹤",
-  "updatedAt": "2026-12-15T10:47:29+08:00",
+  "updatedAt": "2026-12-16T10:37:18+08:00",
   "priceDate": "2026-12-16",
   "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要），股價為公開市場收盤資料",
   "disclaimer": "本頁為公開資訊整理，非投資建議。",
@@ -84,11 +84,11 @@
   },
   {
    "creator": "yutinghao",
-   "episodeCount": 5,
-   "latestDate": "2026-12-15",
-   "latestTitle": "2026/12/15(二)甲骨文止血 AI缺錢不缺訂單?反彈無力!美股再探底?【早晨財經速解讀】",
+   "episodeCount": 6,
+   "latestDate": "2026-12-16",
+   "latestTitle": "2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】",
    "name": "游庭皓",
-   "oneLiner": "美股開高走低、反彈力道偏弱，資金轉向防禦型類股；甲骨文雲端成長強勁但資本支出與融資風險成為最大疑慮，台股量能不足短期恐需整理",
+   "oneLiner": "游庭皓認為 AI 基建與大型 IPO 吸走資金，輝達跌破前低又引發停損。台股方面，他更關注投信賣超與長期持有者離場。",
    "short": "皓",
    "stanceLabel": "謹慎",
    "weight": 1,
@@ -96,11 +96,11 @@
   },
   {
    "creator": "jenny",
-   "episodeCount": 5,
-   "latestDate": "2026-12-15",
-   "latestTitle": "2026/12/15(二) FED重啟購債，放水了為何還在跌？甲骨文(ORCL)財報",
+   "episodeCount": 6,
+   "latestDate": "2026-12-16",
+   "latestTitle": "2026/12/16(三) 該看空了嗎？輝達一直跌，川普都怕了 #NVDA #NET",
    "name": "財女珍妮",
-   "oneLiner": "聯準會RMP購債僅為維持銀行流動性、非全面寬鬆，市場震盪下宜分批投入並聚焦現金流穩健的大型股；甲骨文AI雲端需求強，但自由現金流與客戶集中度風險仍是硬傷",
+   "oneLiner": "珍妮傾向分批布局輝達，同時追蹤毛利率與收款天數。她看好 AI 代理帶動 Cloudflare 的 CPU 需求，也提醒估值偏高。",
    "short": "珍",
    "stanceLabel": "謹慎",
    "weight": 1,
@@ -209,6 +209,26 @@
   }
  ],
  "episodes": [
+  {
+   "creator": "yutinghao",
+   "date": "2026-12-16",
+   "ep": 20261216,
+   "label": "12/16",
+   "mentionCount": 4,
+   "sourceUrl": "https://pod-summarist.rock070.dev/episodes/%E6%B8%B8%E5%BA%AD%E7%9A%93%E7%9A%84%E8%B2%A1%E7%B6%93%E7%9A%93%E8%A7%92/1216-2026%E4%B8%89%E8%BC%9D%E9%81%94%E7%A0%B4%E5%BA%95%E5%8D%B1%E6%A9%9F%E7%B7%A9%E8%B7%8C%E8%A6%81%E4%BA%BA%E5%91%BD%E5%A4%96%E8%B3%87%E5%A4%A7%E6%92%A4%E9%80%80%E5%85%A7%E8%B3%87%E6%B2%92%E4%BF%A1%E5%BF%83%E5%A4%AE%E8%A1%8C%E5%A6%82%E4%BD%95%E6%8E%A5%E6%8B%9B%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80",
+   "summary": "據 Pod Summarist 摘要，游庭皓認為 AI 基建與新股募資排擠市場買盤，輝達跌破前低後，停損賣壓可能延續，需觀察成交量是否放大。他也從甲骨文財報後的反彈談到自由現金流，並提醒台股投信賣超反映內資信心轉弱。",
+   "title": "2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】"
+  },
+  {
+   "creator": "jenny",
+   "date": "2026-12-16",
+   "ep": 20261216,
+   "label": "12/16",
+   "mentionCount": 3,
+   "sourceUrl": "https://tinboker.com/episode/e55a9f33_915f0e94f772756d",
+   "summary": "珍妮認為輝達放寬付款條件可能削弱議價能力，傾向分批建立部位，持續檢查獲利與收現速度。她以甲骨文提醒投資人比較下檔風險，也看好 Cloudflare 透過邊緣運算承接 AI 代理的 CPU 需求，但仍要衡量估值與資本支出。",
+   "title": "2026/12/16(三) 該看空了嗎？輝達一直跌，川普都怕了 #NVDA #NET"
+  },
   {
    "creator": "yutinghao",
    "date": "2026-12-15",
@@ -1255,15 +1275,15 @@
    "direction": "bullish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
-   "mentionCount": 1,
-   "latestDate": "2026-12-09",
-   "latestLabel": "12/09",
+   "mentionCount": 2,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
    "creatorViews": [
     {
      "creator": "jenny",
-     "date": "2026-12-09",
-     "label": "12/09",
-     "note": "把後量子升級期限提前到2027年，顯示需求已成剛性。但免費升級承諾也讓高溢價面臨競爭考驗。",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "她看好 AI 代理執行任務帶來的 CPU 需求，認為 Cloudflare 可透過既有邊緣運算網路受惠，但估值偏高，擴建也可能拖累現金流。",
      "stance": "bullish",
      "strength": "medium"
     }
@@ -1273,6 +1293,13 @@
      "creator": "jenny",
      "date": "2026-12-09",
      "label": "12/09",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
      "stance": "bullish",
      "strength": "medium"
     }
@@ -1511,9 +1538,9 @@
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 6,
-   "latestDate": "2026-12-14",
-   "latestLabel": "12/14",
+   "mentionCount": 7,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
    "creatorViews": [
     {
      "creator": "gooaye",
@@ -1525,9 +1552,9 @@
     },
     {
      "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "ADR重挫拖累亞股開盤，海外擴產也被拿來討論台灣電力供應議題。節目認為其營運核心仍在台灣，未給股價方向。",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "他以外資持股比重高說明大舉出脫的代價，並認為升息初期的壓力更集中在中小企業與房貸戶。",
      "stance": "mention",
      "strength": "medium"
     },
@@ -1582,6 +1609,13 @@
      "label": "12/14",
      "stance": "neutral",
      "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "mention",
+     "strength": "medium"
     }
    ]
   },
@@ -1741,9 +1775,9 @@
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 12,
-   "latestDate": "2026-12-15",
-   "latestLabel": "12/15",
+   "mentionCount": 14,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
    "creatorViews": [
     {
      "creator": "gooaye",
@@ -1755,18 +1789,18 @@
     },
     {
      "creator": "yutinghao",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "note": "他認為輝達大幅落後大盤主因是大型股流動性被抽走，而非單一管理層事件，基本面並未被他否定。但其信用違約交換利差明顯走高，反映 AI 融資風險升溫，短線仍偏謹慎、未給買賣方向。",
-     "stance": "neutral",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "短線偏空。跌破前低可能引發連鎖停損，買盤又受資金緊縮限制。他會觀察能否放量止跌。",
+     "stance": "bearish",
      "strength": "medium"
     },
     {
      "creator": "jenny",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "note": "目標價遭美銀由280美元下修至180美元，反映新雲端業者風險與營收預估下調。提醒關注下修原因並以保守估值比對股價，未明確看空或建議避開。",
-     "stance": "neutral",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "傾向分批建立基本部位，保留加碼彈性。客戶付款期限拉長可能反映議價能力轉弱，她會追蹤毛利率和應收帳款天數。",
+     "stance": "bullish",
      "strength": "medium"
     }
    ],
@@ -1853,6 +1887,20 @@
      "date": "2026-12-15",
      "label": "12/15",
      "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "bearish",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "bullish",
      "strength": "medium"
     }
    ]
@@ -2090,23 +2138,23 @@
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 2,
-   "latestDate": "2026-12-15",
-   "latestLabel": "12/15",
+   "mentionCount": 4,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
    "creatorViews": [
     {
      "creator": "yutinghao",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "note": "雲端基礎設施營收年增146%、營收獲利表現佳，但單季資本支出遠超預估、自由現金流大幅流出。認為AI若成功甲骨文必是重要角色，惟融資風險太大，整體僅勉強及格。",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "財報後雖出現反彈，他認為市場更在意營收能否轉成自由現金流，未給出買賣方向。",
      "stance": "neutral",
      "strength": "medium"
     },
     {
      "creator": "jenny",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "note": "雲端基礎設施營收年增146%顯示AI算力需求強，但自由現金流仍為負244億美元、資本支出增速過快，且客戶集中於OpenAI的風險高。多空並陳，未給明確買賣方向。",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "她提醒財報後的反彈可能短暫，長期投資應比較不同雲端業者在相同預期報酬下的下檔風險。",
      "stance": "neutral",
      "strength": "medium"
     }
@@ -2123,6 +2171,20 @@
      "creator": "jenny",
      "date": "2026-12-15",
      "label": "12/15",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
      "stance": "neutral",
      "strength": "medium"
     }
@@ -2497,15 +2559,15 @@
    "direction": "neutral",
    "creatorCount": 1,
    "sameDirectionCount": 0,
-   "mentionCount": 1,
-   "latestDate": "2026-12-14",
-   "latestLabel": "12/14",
+   "mentionCount": 2,
+   "latestDate": "2026-12-16",
+   "latestLabel": "12/16",
    "creatorViews": [
     {
      "creator": "yutinghao",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "note": "台股今年仍大幅正報酬且相對抗跌，但近幾日量縮重挫、單日震幅可達兩千點，顯示流動性明顯收縮。他強調槓桿投資人可能在反轉前被迫出場，反彈先看量能，未給方向性買賣結論。",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "相較外資累計賣超，他更在意投信賣壓及長期持有者離場，將其視為內資信心轉弱的訊號。",
      "stance": "neutral",
      "strength": "medium"
     }
@@ -2515,6 +2577,13 @@
      "creator": "yutinghao",
      "date": "2026-12-14",
      "label": "12/14",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
      "stance": "neutral",
      "strength": "medium"
     }
