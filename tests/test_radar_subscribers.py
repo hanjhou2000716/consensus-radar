@@ -3,20 +3,26 @@ from unittest.mock import patch
 from scripts import radar_subscribers as bot
 
 
-def update(i, cmd, kind="private"):
-    return dict(update_id=i, message=dict(chat=dict(id=7, type=kind), text=cmd, **{"from": dict(id=7)}))
-
-
 class TestSubscriptions(unittest.TestCase):
-    def test_privacy_and_replay(self):
-        s = dict(users={}, offset=0, answers={})
-        bot.process(s, [update(1, "/start", "group")])
-        self.assertFalse(s["users"])
-        bot.process(s, [update(2, "/start"), update(3, "/status")])
-        self.assertTrue(s["answers"]["7"])
-        bot.process(s, [update(4, "/stop"), update(2, "/start")])
-        self.assertFalse(s["users"])
-        self.assertFalse(s["answers"]["7"])
+    def test_shared_status_and_reactivation(self):
+        state = {"users": {"7":{"seen":["a"]}, "8":{"blocked":True, "started":"old"}}}
+        bot.reconcile(state, {"8":"old"})
+        self.assertNotIn("7", state["users"])
+        self.assertTrue(state["users"]["8"]["blocked"])
+        bot.reconcile(state, {"8":"new"})
+        self.assertFalse(state["users"]["8"].get("blocked"))
+        state["users"]["8"]["message_id"] = 9
+        bot.reconcile(state, {"8":"new"})
+        self.assertEqual(state["users"]["8"]["message_id"], 9)
+
+    @patch.object(bot, "active_chats", side_effect=RuntimeError("offline"))
+    @patch.object(bot, "api")
+    def test_no_polling_on_source_failure(self, api, lookup):
+        state = {"users":{"7":{"seen":[]}}}
+        with self.assertRaises(RuntimeError):
+            bot.sync(state, {}, lambda: None)
+        api.assert_not_called()
+        self.assertIn("7", state["users"])
 
     @patch.object(bot, "api")
     def test_receipts(self, api):
@@ -30,7 +36,7 @@ class TestSubscriptions(unittest.TestCase):
         self.assertEqual([c.args[0] for c in api.call_args_list],
                          ["editMessageText","sendMessage","editMessageText","editMessageText"])
 
-    @patch.object(bot, "api", return_value={"ok":True, "result":[]})
+    @patch.object(bot, "active_chats", return_value={"7":"a","8":"b"})
     @patch.object(bot, "deliver", side_effect=["blocked","confirmed"])
     def test_isolated_and_deduplicated(self, deliver, api):
         s = dict(offset=0, answers={}, users={"7":{"seen":[]}, "8":{"seen":[]}})
@@ -38,4 +44,5 @@ class TestSubscriptions(unittest.TestCase):
         for _ in range(2):
             bot.sync(s, data, lambda: None)
         self.assertEqual(deliver.call_count, 2)
-        self.assertEqual(list(s["users"]), ["8"])
+        self.assertTrue(s["users"]["7"]["blocked"])
+        self.assertTrue(s["users"]["8"]["seen"])
