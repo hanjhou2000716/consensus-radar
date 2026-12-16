@@ -87,6 +87,12 @@ def prepare(previous_path: Path, current_path: Path, ledger_path: Path, notice_p
     if previous_entry and previous_entry.get("status") in {"SENT", "SENDING", "UNKNOWN"}:
         print(f"skip: existing ledger status={previous_entry['status']}")
         return "SKIP"
+    # An empty ledger does not prove that a new post is safe to publish.
+    previous_post = ledger["deliveries"].get(key.split(":")[0] + ":" + previous_version) or {}
+    message_id = previous_post.get("message_id")
+    if previous_post.get("status") != "SENT" or type(message_id) is not int or message_id <= 0:
+        print("skip: missing confirmed previous Telegram message_id for this destination; draft only")
+        return "SKIP"
     ledger["deliveries"][key] = {
         "status": "SENDING",
         "content_version": version,
