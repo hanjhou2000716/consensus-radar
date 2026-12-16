@@ -58,10 +58,6 @@ class ConsensusNotificationTests(unittest.TestCase):
         self.assertIn("📚", message)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
     def test_keyboard_uses_telegram_mini_app_button(self) -> None:
         button = render_keyboard()["inline_keyboard"][0][0]
         self.assertEqual(button["text"], "🎙️ Consensus Radar")
@@ -89,3 +85,19 @@ if __name__ == "__main__":
         negative = copy.deepcopy(self.old)
         negative["sectors"] = [{"sector": "軟體", "score14": -2}]
         self.assertIn("尚無正向族群 💪・軟體 📉", render_message({}, negative))
+
+    def test_stance_change_is_reported(self) -> None:
+        previous = copy.deepcopy(self.old)
+        current = copy.deepcopy(self.old)
+        previous["cards"][0]["creatorViews"] = [
+            {"creator": "gooaye", "date": "2026-12-14", "stance": "neutral"}
+        ]
+        current["cards"][0]["creatorViews"] = [
+            {"creator": "gooaye", "date": "2026-12-16", "stance": "bullish"}
+        ]
+        message = render_message(previous, current, selected_episodes=set())
+        self.assertIn("觀點 A 🐳 股癌 中立→偏多", message)
+
+
+if __name__ == "__main__":
+    unittest.main()
