@@ -495,13 +495,13 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         cache_state = page.evaluate(
             """async () => {
               const names = await caches.keys();
-              const shell = await caches.open("consensus-radar-shell-v4");
+              const shell = await caches.open("consensus-radar-shell-v5");
               const watchlist = await shell.match(new URL("watchlist.js", location.href).href);
               return {names, hasWatchlist: Boolean(watchlist)};
             }"""
         )
         self.assertIn("prstklab-detector-preserve-test", cache_state["names"])
-        self.assertIn("consensus-radar-shell-v4", cache_state["names"])
+        self.assertIn("consensus-radar-shell-v5", cache_state["names"])
         self.assertNotIn("consensus-radar-shell-v2", cache_state["names"])
         self.assertIn("consensus-radar-data-v2", cache_state["names"])
         self.assertTrue(cache_state["hasWatchlist"])
