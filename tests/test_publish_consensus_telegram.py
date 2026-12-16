@@ -8,6 +8,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.publish_consensus_telegram import prepare, send
+from scripts.consensus_notification import render_keyboard
 
 
 def payload():
@@ -74,6 +75,8 @@ class ConsensusTelegramDeliveryTests(unittest.TestCase):
                 data["deliveries"][key]=entry
                 ledger.write_text(json.dumps(data))
                 self.assertEqual(send(ledger,notice),"SENT")
+                sent_payload = json.loads(api.call_args[0][0].data.decode("utf-8"))
+                self.assertEqual(sent_payload["reply_markup"], render_keyboard())
             saved=json.loads(ledger.read_text())
             self.assertEqual(saved["deliveries"][key]["message_id"],123)
             self.assertEqual(saved["deliveries"][key]["status"],"SENT")
