@@ -101,7 +101,8 @@ function render(){
   const targets=(o.topTargets||[]).length?(o.topTargets||[]).slice(0,5):(d.cards||[]).slice().sort((a,b)=>Math.abs(b.score100??0)-Math.abs(a.score100??0)).slice(0,5);
   const updated=(d.meta?.updatedAt||'').replace('T',' ').slice(0,16)||'—',priceDate=d.meta?.priceDate||'—';
   const scoreClass=n=>n>0?'bullish':n<0?'bearish':'neutral',signed=n=>(Number(n)>0?'+':'')+String(n??'—');
-  const creatorCards=(d.creators||[]).slice(0,3).map(c=>{
+  const creatorOrder=['yutinghao','jenny','gooaye'];
+  const creatorCards=creatorOrder.map(k=>(d.creators||[]).find(c=>c.creator===k)).filter(Boolean).map(c=>{
     const s=c.stance==='bullish'||String(c.stanceLabel||'').includes('偏多')?'bullish':c.stance==='bearish'||String(c.stanceLabel||'').includes('偏空')?'bearish':'neutral';
     return '<article class="creator-card"><div class="creator-date">'+esc(c.latestDate||'—')+'</div><div class="creator-name">'+esc(c.name)+' <span class="badge '+s+'">'+esc(c.stanceLabel||'中性')+'</span></div><p class="creator-summary">'+esc(c.oneLiner||'目前沒有可顯示的最新摘要')+'</p></article>';
   }).join('');
@@ -124,7 +125,7 @@ function render(){
     const count=eps.length+' 集';
     const cardId='creator-'+k;
     const items=eps.map((e,i)=>'<details class="episode-item" id="episode-'+esc(k)+'-'+esc(e.ep)+'-'+esc(e.date)+'"><summary><span>'+esc(e.title||e.label)+'</span><span class="card-meta">'+esc(e.date)+'</span></summary><p>'+esc(e.summary||'目前沒有節目摘要')+'</p>'+(e.sourceUrl?'<p class="small">來源：<a href="'+esc(e.sourceUrl)+'" target="_blank" rel="noopener">公開逐字稿／摘要</a></p>':'')+'</details>').join('');
-    return '<details class="disclosure creator-episode" id="'+cardId+'"><summary><span class="card-title">'+esc(creator.name)+'</span><span class="card-meta">'+esc(k==='gooaye'?(creator.latestTitle||'').match(/EP\\d+/)?.[0]||label:label)+'・'+count+'</span></summary><div class="disclosure-body episode-list">'+(items||'<p class="empty-state">目前沒有節目資料。</p>')+'</div></details>';
+    return '<details class="disclosure creator-episode" id="'+cardId+'"><summary><span class="card-title">'+esc(creator.name)+'</span><span class="card-meta">'+esc(k==='gooaye'?(creator.latestTitle||'').match(/EP\d+/)?.[0]||label:label)+'・'+count+'</span></summary><div class="disclosure-body episode-list">'+(items||'<p class="empty-state">目前沒有節目資料。</p>')+'</div></details>';
   }).join('');
   const sectionHead=(eyebrow,title,meta='')=>'<header class="section-heading"><div><p class="eyebrow">'+eyebrow+'</p><h2>'+title+'</h2></div>'+(meta?'<span class="section-heading-meta">'+meta+'</span>':'')+'</header>';
   const cardSummary=(title,meta='')=>'<span class="card-title">'+title+'</span>'+(meta?'<span class="card-meta">'+meta+'</span>':'');
@@ -136,7 +137,7 @@ function render(){
     '<div class="hero-summary"><p class="hero-summary-label">最近市場共識摘要</p><p>'+esc(o.headline||'暫無共識摘要')+'</p></div><div class="hero-meta"><span>資料更新 '+esc(updated)+'</span><span>股價至 '+esc(priceDate)+'</span></div></section>',
     '<nav class="quick-nav" aria-label="Consensus Radar 快速導覽"><a href="#highlights">重點</a><a href="#sectors">族群</a><a href="#list">標的</a><a href="#episodes">節目</a></nav>',
     '<section class="content-section" id="highlights">'+sectionHead('HIGHLIGHTS','共識重點')+
-      '<details class="disclosure" id="highlights"><summary>'+cardSummary('重點標的','TOP 5')+'</summary><div class="disclosure-body target-grid">'+targetRows+'</div></details>'+
+      '<details class="disclosure" id="highlight-targets"><summary>'+cardSummary('重點標的','TOP 5')+'</summary><div class="disclosure-body target-grid">'+targetRows+'</div></details>'+
       '<details class="disclosure" id="creators" open><summary>'+cardSummary('三位創作者看法','更新至 '+esc((d.meta?.updatedAt||'').slice(5,10).replace('-','/')))+'</summary><div class="disclosure-body creator-grid">'+(creatorCards||'<p class="empty-state">目前沒有創作者摘要。</p>')+'</div></details></section>',
     '<section class="content-section" id="sectors">'+sectionHead('SECTORS','族群動向','近 14 日')+
       '<details class="disclosure" id="sector-stocks"><summary>'+cardSummary('個股族群趨勢','標準化分數')+'</summary><div class="disclosure-body"><p class="section-note">ETF／指數獨立列示。族群分數沿用原有共識計算。</p><div class="sector-list">'+sectorRows(equitySectors)+'</div></div></details>'+
