@@ -19,7 +19,7 @@ PRICE_KEYS = {"close", "changePct", "closeDate"}
 def content_payload(data: dict[str, Any]) -> dict[str, Any]:
     """Return only editorial data; price refreshes cannot change this payload."""
     creators = [{
-        key: creator.get(key) for key in ("creator", "latestDate", "latestTitle", "oneLiner", "stanceLabel")
+        key: creator.get(key) for key in ("creator", "latestDate", "latestTitle", "oneLiner", "telegramBrief", "stanceLabel")
     } for creator in data.get("creators", [])]
     episodes = [{
         key: episode.get(key) for key in ("creator", "ep", "date", "title", "summary", "sourceUrl")
@@ -55,17 +55,18 @@ def episode_ids(data: dict[str, Any]) -> set[str]:
 
 
 def _sector_pair(data: dict[str, Any]) -> tuple[str, str]:
-    sectors = [s for s in data.get("sectors", []) if s.get("sector") != "ETF/指數"]
-    if not sectors:
-        return "尚無明確族群", "尚無明確族群"
-    return (
-        str(max(sectors, key=lambda s: s.get("score14", 0)).get("sector", "尚無明確族群")),
-        str(min(sectors, key=lambda s: s.get("score14", 0)).get("sector", "尚無明確族群")),
-    )
+    sectors = [s for s in data.get("sectors", [])
+               if s.get("sector") not in {"ETF/指數", "ETF／指數"}
+               and isinstance(s.get("score14"), (int, float))]
+    positive = [s for s in sectors if s["score14"] > 0]
+    negative = [s for s in sectors if s["score14"] < 0]
+    strongest = max(positive, key=lambda s: (s["score14"], str(s["sector"])))["sector"] if positive else "尚無正向族群"
+    weakest = min(negative, key=lambda s: (s["score14"], str(s["sector"])))["sector"] if negative else "尚無負向族群"
+    return str(strongest), str(weakest)
 
 
 def _stance_icon(direction: str) -> str:
-    return {"bullish": "📈", "bearish": "📉", "neutral": "➖"}.get(direction, "➖")
+    return {"bullish": "📈", "bearish": "📉", "neutral": "➖", "divergent": "⚖️"}.get(direction, "➖")
 
 
 def _date_label(data: dict[str, Any]) -> str:
@@ -73,64 +74,104 @@ def _date_label(data: dict[str, Any]) -> str:
     return f"{date[5:7]}/{date[8:10]}" if len(date) >= 10 else date or "日期未標示"
 
 
-def render_message(previous: dict[str, Any], current: dict[str, Any]) -> str:
-    """Render concise HTML; caller decides whether the versions differ."""
+def disagreements(data: dict[str, Any]) -> list[tuple[str, str]]:
+    found = []
+    for card in data.get("cards", []):
+        latest: dict[str, dict[str, Any]] = {}
+        for view in card.get("creatorViews", []):
+            creator = str(view.get("creator", ""))
+            old = latest.get(creator)
+            if old is None or str(view.get("date", "")) >= str(old.get("date", "")):
+                latest[creator] = view
+        bullish = [v for v in latest.values() if v.get("stance") == "bullish"]
+        bearish = [v for v in latest.values() if v.get("stance") == "bearish"]
+        if bullish and bearish:
+            names = []
+            for v in bullish[:1]:
+                names.append(f"{CREATOR_LABELS.get(v.get('creator'), v.get('creator'))} 📈")
+            for v in bearish[:1]:
+                names.append(f"{CREATOR_LABELS.get(v.get('creator'), v.get('creator'))} 📉")
+            found.append((str(card.get("symbol", "")), "・".join(names)))
+    return found
+
+
+def render_message(previous: dict[str, Any], current: dict[str, Any],
+                   selected_episodes: set[str] | None = None) -> str:
+    """Render one short, source-linked Consensus Radar digest."""
     overview = current.get("overview", {})
+    creators = {c.get("creator"): c for c in current.get("creators", [])}
+    eps = current.get("episodes", [])
+    previous_ids = episode_ids(previous)
+    current_ids = episode_ids(current)
+    new_ids = current_ids - previous_ids if selected_episodes is None else selected_episodes
+    date = _date_label(current)
+    lines = [f"📡 <b>Consensus Radar｜{html.escape(date)}</b>"]
+    score = overview.get("directionScore")
+    label = overview.get("directionLabel")
+    score_text = f"{int(score):+d}" if isinstance(score, (int, float)) else "資料不足"
+    direction = html.escape(str(label)) if label else "資料不足"
+    lines.append(f"🧭 方向 <b>{score_text} {direction}</b>")
     top = overview.get("topTargets", [])[:3]
     targets = "・".join(
         f"{html.escape(str(item.get('symbol', '—')))} {_stance_icon(str(item.get('direction', 'neutral')))}"
         for item in top
-    ) or "尚無重點標的"
-    creators = {c.get("creator"): c for c in current.get("creators", [])}
-    lines = [f"📡 <b>Consensus Radar｜{html.escape(_date_label(current))}</b>", ""]
-    score = overview.get("directionScore", 0)
-    score_text = f"{int(score):+d}" if isinstance(score, (int, float)) else str(score)
-    lines += [f"🧭 方向 <b>{score_text} {html.escape(str(overview.get('directionLabel', '中性')))}</b>｜🏆 {targets}", ""]
+    )
+    lines[-1] += f"｜🏆 {targets or '尚無重點標的'}"
+    lines.append("")
     for key in CREATOR_ORDER:
         creator = creators.get(key)
         if not creator:
-            lines.append(f"{CREATOR_LABELS[key]}：本次沒有可用摘要")
             continue
-        text = str(creator.get("oneLiner") or "本次沒有可用摘要")
+        brief = str(creator.get("telegramBrief") or creator.get("oneLiner") or "").strip()
+        brief = " ".join(brief.split())
+        if not brief:
+            brief = "目前沒有可核對的最新摘要。"
         latest = str(creator.get("latestDate") or "")
-        current_dates = [e.get("date") for e in current.get("episodes", []) if e.get("creator") == key]
-        previous_dates = [e.get("date") for e in previous.get("episodes", []) if e.get("creator") == key]
-        newest = max(current_dates, default=latest)
-        changed = newest and newest not in previous_dates
-        date_prefix = f"（{newest[5:7]}/{newest[8:10]}）" if newest and not changed else ""
-        lines.append(f"{CREATOR_LABELS[key]}{date_prefix}：{html.escape(text)}")
-    prev_score = previous.get("overview", {}).get("directionScore")
-    delta = score - prev_score if isinstance(score, (int, float)) and isinstance(prev_score, (int, float)) else None
-    delta_text = f"{int(prev_score):+d}→{int(score):+d}" if delta is not None else f"目前 {score_text}"
-    new_episodes = sorted(episode_ids(current) - episode_ids(previous))
-    titles = []
-    lookup = {f"{e.get('creator')}:{e.get('ep')}:{e.get('date')}": e for e in current.get("episodes", [])}
-    for identity in new_episodes:
-        e = lookup[identity]
-        label = next((c.get("name") or e.get("creator") for c in current.get("creators", []) if c.get("creator") == e.get("creator")), e.get("creator"))
-        titles.append(f"{label} {e.get('date')}")
-    change_note = "新增 " + "、".join(titles) if titles else "內容觀點更新"
-    lines += ["", f"🔄 方向 {delta_text}；{html.escape(change_note)}"]
-    disagreements = overview.get("disagreements") or []
-    disagreement_text = "無明顯分歧" if not disagreements else "、".join(
-        str(x.get("symbol", x.get("name", "標的"))) for x in disagreements[:3]
-    )
+        has_new = any(e.get("creator") == key and episode_ids({"episodes": [e]}).issubset(new_ids)
+                      for e in eps)
+        prefix = ""
+        if latest and not has_new:
+            prefix = f"（{latest[5:7]}/{latest[8:10]}）"
+        lines.append(f"{CREATOR_LABELS[key]}{prefix}：{html.escape(brief)}")
+    delta = None
+    old_score = previous.get("overview", {}).get("directionScore")
+    if isinstance(score, (int, float)) and isinstance(old_score, (int, float)):
+        delta = f"{int(old_score):+d}→{int(score):+d}"
+    new_eps = [e for e in eps if episode_ids({"episodes": [e]}).issubset(new_ids)]
+    changes = []
+    if delta:
+        changes.append(f"方向 {delta}")
+    if new_eps:
+        labels = []
+        for e in new_eps[:2]:
+            name = next((c.get("name") for c in current.get("creators", [])
+                         if c.get("creator") == e.get("creator")), e.get("creator", "新節目"))
+            labels.append(f"{name} {e.get('label') or e.get('date')}")
+        changes.append("新增 " + "、".join(labels))
+    if changes:
+        lines += ["", "🔄 " + "；".join(changes)]
+    conflicts = disagreements(current)
+    conflict_text = "、".join(f"{symbol}｜{desc}" for symbol, desc in conflicts[:2]) if conflicts else "無明顯分歧"
+    lines.append(f"⚖️ 分歧：{html.escape(conflict_text)}")
     strongest, weakest = _sector_pair(current)
-    lines += [
-        f"⚖️ 分歧：{html.escape(disagreement_text)}",
-        f"📊 族群：{html.escape(strongest)} 💪、{html.escape(weakest)} 📉",
-    ]
+    lines.append(f"📊 族群：{html.escape(strongest)} 💪・{html.escape(weakest)} 📉")
+    source_eps = new_eps or eps[:3]
     sources = []
-    for identity in new_episodes:
-        e = lookup[identity]
-        url = e.get("sourceUrl")
-        if url:
-            label = next((c.get("name") for c in current.get("creators", []) if c.get("creator") == e.get("creator")), e.get("creator"))
-            sources.append(f'<a href="{html.escape(str(url), quote=True)}">{html.escape(str(label))} {html.escape(str(e.get("date")))}</a>')
-    if not sources:
-        sources = [html.escape(str(e.get("sourceUrl"))) for e in current.get("episodes", [])[:3] if e.get("sourceUrl")]
-    lines += ["", "📚 來源：" + ("、".join(sources) or "詳見網站"), f'🔗 <a href="{WEBSITE_URL}">開啟 Consensus Radar</a>']
+    for e in source_eps:
+        url = str(e.get("sourceUrl") or "")
+        if url.startswith("https://"):
+            label = next((c.get("name") for c in current.get("creators", [])
+                          if c.get("creator") == e.get("creator")), e.get("creator"))
+            sources.append(f'<a href="{html.escape(url, quote=True)}">{html.escape(str(label))}</a>')
+    lines += ["", "📚 " + ("・".join(sources) if sources else "來源詳見網站")]
     return "\n".join(lines)
+
+
+def render_keyboard() -> dict[str, Any]:
+    return {"inline_keyboard": [[{
+        "text": "🎙️ Consensus Radar",
+        "web_app": {"url": WEBSITE_URL},
+    }]]}
 
 
 def changed(previous: dict[str, Any], current: dict[str, Any]) -> bool:
