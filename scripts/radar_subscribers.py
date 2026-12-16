@@ -36,6 +36,12 @@ def result(reply):
     return reply["result"]
 
 
+def _print_draft(data, reason):
+    print(reason)
+    print("可直接發布的 Telegram 摘要草稿：")
+    print(render_message({}, data, selected_episodes=set()))
+
+
 def active_chats():
     endpoint = "https://jpsohtutyaondeyvcjls.supabase.co/functions/v1/radar-active-chats"
     url = os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"]
@@ -113,8 +119,8 @@ def deliver(key, user, text, *, force_edit=False):
     return "unknown"
 
 
-def sync(state, data, save):
-    reconcile(state, active_chats())
+def sync(state, data, save, chats=None):
+    reconcile(state, active_chats() if chats is None else chats)
     save()
     ids = episode_ids(data)
     counts = {}
@@ -181,22 +187,48 @@ def sync(state, data, save):
 
 
 def main():
-    from cryptography.fernet import Fernet
+    data = json.loads(Path("data.json").read_text(encoding="utf-8"))
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    if not token or result(api("getMe"))["username"].lower() != "prstk_lab_bot":
-        raise RuntimeError("Missing token or incorrect bot")
-    info = result(api("getWebhookInfo"))
+    if not token:
+        _print_draft(data, "blocked: missing TELEGRAM_BOT_TOKEN; no Telegram message sent")
+        raise RuntimeError("Telegram Bot credential missing; draft printed")
+    try:
+        bot_info = result(api("getMe"))
+    except RuntimeError:
+        _print_draft(data, "blocked: Telegram Bot authentication failed; no Telegram message sent")
+        raise RuntimeError("Telegram Bot authentication failed; draft printed") from None
+    if str(bot_info.get("username", "")).lower() != "prstk_lab_bot":
+        _print_draft(data, "blocked: configured Bot is not PRStK Lab Bot; no Telegram message sent")
+        raise RuntimeError("Incorrect Telegram Bot; draft printed")
+    try:
+        info = result(api("getWebhookInfo"))
+    except RuntimeError:
+        _print_draft(data, "blocked: cannot verify the shared Webhook; no Telegram message sent")
+        raise RuntimeError("Shared Telegram Webhook could not be verified; draft printed") from None
     if not info.get("url"):
+        _print_draft(data, "blocked: shared Webhook is missing; no Telegram message sent")
         raise RuntimeError("Shared webhook missing; refusing to poll or publish")
     print("Bot verified, shared webhook retained; Detector path:",
           urllib.parse.urlsplit(info["url"]).path.rstrip("/") == "/api/telegram-webhook")
-    data = json.loads(Path("data.json").read_text(encoding="utf-8"))
     for _ in range(25):
-        if _verify_pages(content_version(data)):
-            break
+        try:
+            if _verify_pages(content_version(data)):
+                break
+        except Exception:
+            pass
         time.sleep(5)
     else:
-        raise RuntimeError("Waiting for matched Pages content")
+        _print_draft(data, "blocked: GitHub Pages is not serving the current revision; no Telegram message sent")
+        raise RuntimeError("Waiting for matched Pages content; draft printed")
+    try:
+        chats = active_chats()
+    except RuntimeError:
+        _print_draft(data, "blocked: active subscriber destinations cannot be verified; no Telegram message sent")
+        raise RuntimeError("Cannot verify active Telegram destinations; draft printed") from None
+    if not chats:
+        _print_draft(data, "blocked: no active Telegram subscriber destination; no Telegram messages sent")
+        return
+    from cryptography.fernet import Fernet
     cipher = Fernet(base64.urlsafe_b64encode(hashlib.sha256(("radar-v1:" + token).encode()).digest()))
     path = Path("../ledger/subscribers.enc")
     state = json.loads(cipher.decrypt(path.read_bytes())) if path.exists() else dict(users={})
@@ -212,7 +244,7 @@ def main():
             subprocess.run(["git", "-C", "../ledger", *command], check=True)
         save.previous = json.loads(raw)
     save.previous = json.loads(json.dumps(state))
-    sync(state, data, save)
+    sync(state, data, save, chats=chats)
 
 
 if __name__ == "__main__":
