@@ -20,9 +20,9 @@ from pathlib import Path
 from typing import Any
 
 try:
-    from .consensus_notification import changed, content_version, episode_ids, render_message
+    from .consensus_notification import changed, content_version, episode_ids, render_keyboard, render_message
 except ImportError:  # pragma: no cover - direct script entry point
-    from consensus_notification import changed, content_version, episode_ids, render_message
+    from consensus_notification import changed, content_version, episode_ids, render_keyboard, render_message
 
 SITE = "https://hanjhou2000716.github.io/consensus-radar/"
 LEDGER_SCHEMA = 1
@@ -124,7 +124,7 @@ def send(ledger_path: Path, notice_path: Path) -> str:
     if not version:
         raise RuntimeError("no matching SENDING ledger entry")
     key = destination_hash + ":" + version["content_version"]
-    keyboard = {"inline_keyboard": [[{"text": "📡 開啟 Consensus Radar", "url": SITE}]]}
+    keyboard = render_keyboard()
     payload = json.dumps({
         "chat_id": chat_id,
         "text": notice,
