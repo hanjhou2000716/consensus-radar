@@ -45,3 +45,13 @@ python -m unittest discover -s tests -p "test_ui_acceptance.py" -v
 - 看法整理自公開逐字稿與摘要：股癌（Gooaye Notes）、游庭皓逐字稿站、財女珍妮（TinBoker 摘要），摘要皆經改寫，來源連結見頁面節目摘要區。
 - 股價為公開市場資料，可能延遲。
 - 本專案為公開資訊整理，**非投資建議**。
+
+## V2.3 內容與 Telegram 更新
+
+- 首頁改為四個內容區塊：共識重點、族群動向、標的追蹤、節目追蹤；各區塊先以英文小標與中文大標分層，資訊卡摘要與右側展開箭頭保持一致。自選清單儲存鍵、價格欄位與既有共識計分邏輯維持相容。
+- `data.json` 的創作者資料可提供 `telegramBrief`，用於 Telegram 一眼可讀的最新觀點。原始逐字稿摘要、節目與來源網址仍保留在網站。
+- `scripts/consensus_notification.py` 是網站內容與 Telegram 共用的摘要格式：顯示當日方向、重點標的、三位創作者觀點、方向／觀點變化、分歧、族群與來源連結，並附「🎙️ Consensus Radar」網站按鈕。價格快照不會單獨觸發 Telegram 更新。
+- `scripts/radar_subscribers.py` 保留現有 Webhook 與 Supabase 訂閱流程，以加密的訂閱狀態去重。V2.3 會將可識別的既有貼文就地編輯為新格式；新集數才另發日期化摘要。只有 Telegram API 回覆成功才更新已讀節目與訊息 ID；結果不明時停止自動重送，避免重複通知。
+- `RENDERER_VERSION` 控制一次性舊貼文遷移；每位訂閱者的訊息 ID、已讀節目、摘要快照與版本都保存在既有加密交付紀錄。沒有可編輯貼文識別資料時不會偽造遷移成功。
+- `.github/workflows/publish-consensus-telegram.yml` 仍只在 `Validate Consensus Radar` 的 main 更新成功且 Pages 內容相符後執行，使用既有 `TELEGRAM_BOT_TOKEN` Secret；不修改共用 Webhook、Supabase 訂閱資料結構或價格更新流程。
+- 驗收涵蓋版面導覽、自選相容、價格欄位不觸發推播、Mini App 按鈕、來源連結、分歧與觀點變化、Telegram 編輯／新貼文去重，以及既有 PR CI。
