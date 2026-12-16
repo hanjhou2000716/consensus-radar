@@ -373,7 +373,6 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             success_page.reload(wait_until="load")
             success_page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
             success_page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
-        page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
             try:
                 success_page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
             except Exception as error:
