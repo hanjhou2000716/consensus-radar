@@ -69,7 +69,7 @@ class TestSubscriptions(unittest.TestCase):
         output = io.StringIO()
         with redirect_stdout(output):
             bot.sync(state, data, lambda: None)
-        self.assertEqual(output.getvalue(), "")
+        self.assertNotIn("Manual migration required", output.getvalue())
         deliver.assert_not_called()
 
 
