@@ -300,6 +300,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.wait_for_selector("#overview")
         page.wait_for_selector("#watchlist-section", state="attached")
         page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
+        page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
         page.wait_for_selector(f'#watchRows [aria-label^="{first_symbol}"]')
         page.locator(f'#rows [data-sym="{first_symbol}"]').click()
         page.wait_for_selector("#drawer.open")
@@ -333,6 +334,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.wait_for_selector("#overview")
         page.wait_for_selector("#watchlist-section", state="attached")
         page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
+        page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
         page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
         stored = page.evaluate("localStorage.getItem('consensus-radar_watchlist_v1')")
         self.assertEqual(json.loads(stored or "[]"), [symbol])
@@ -370,6 +372,8 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             )
             success_page.reload(wait_until="load")
             success_page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
+            success_page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
+        page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
             try:
                 success_page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
             except Exception as error:
@@ -512,6 +516,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.wait_for_selector("#highlights", timeout=15000)
         page.wait_for_selector("#watchlist-section", state="attached", timeout=15000)
         page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
+        page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
         self.assertEqual(page.locator(".quote-panel").count(), 0)
         self.assertIn("離線", page.locator("#network-status").inner_text())
         self.assertEqual(page.locator("#watchRows .row").count(), 1)
