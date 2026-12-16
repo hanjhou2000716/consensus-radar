@@ -94,6 +94,7 @@ def deliver(key, user, text, *, force_edit=False):
         if reply.get("error_code") == 400 and (
                 "message to edit not found" in reason or "message can't be edited" in reason):
             reply = api("sendMessage", **args)
+            edit = False
         elif reply.get("ok") is not True:
             return "retry" if reply.get("error_code") == 429 else (
                 "blocked" if reply.get("error_code") == 403 else "unknown")
