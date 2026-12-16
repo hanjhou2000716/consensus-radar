@@ -132,9 +132,6 @@ def sync(state, data, save):
         # A same-batch editorial correction updates its own message. New episodes
         # form a new batch and get a fresh notification.
         if not added:
-            if not user.get("message_id"):
-                counts["skipped"] = counts.get("skipped", 0) + 1
-                continue
             selected = set()
             force_edit = True
         else:
@@ -145,7 +142,16 @@ def sync(state, data, save):
             force_edit = False
         previous = user.get("snapshot", {})
         notice_text = notice(previous, data, selected)
+        if force_edit and not user.get("message_id"):
+            counts["skipped_missing_message_id"] = counts.get("skipped_missing_message_id", 0) + 1
+            if user.get("migration_blocked") != "missing_message_id":
+                print("Manual migration required: missing Telegram message_id; no message sent. Draft:")
+                print(notice_text)
+                user["migration_blocked"] = "missing_message_id"
+            continue
+        user.pop("migration_blocked", None)
         pending[key] = (notice_text, force_edit, sorted(ids))
+    save()
     for start in range(0, len(pending), 10):
         keys = list(pending)[start:start+10]
         for key in keys:
