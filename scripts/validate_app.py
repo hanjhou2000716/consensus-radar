@@ -69,6 +69,9 @@ def main() -> None:
         raise SystemExit("data.json contains duplicate card symbols")
     if not isinstance(data.get("episodes"), list):
         raise SystemExit("data.json episodes must be an array")
+    for creator in data.get("creators", []):
+        if not isinstance(creator.get("telegramBrief"), str) or not creator["telegramBrief"].strip():
+            raise SystemExit("each creator must have a concise telegramBrief")
 
     for icon in manifest.get("icons", []):
         source = Path(str(icon.get("src", "")).removeprefix("./"))
