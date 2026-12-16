@@ -43,17 +43,18 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 @media(max-width:480px){.content-section{margin-top:25px}.disclosure{border-radius:19px}.disclosure>summary{min-height:64px;padding:11px 16px;grid-template-columns:minmax(0,1fr) auto 18px;gap:7px}.card-title{font-size:.94rem}.card-meta{font-size:.69rem}.section-heading h2{font-size:1.32rem}.section-heading-meta{font-size:.68rem}.disclosure-body{padding:12px}.quick-nav{margin-bottom:21px}}
 @media(prefers-reduced-motion:reduce){.disclosure>summary::after,.disclosure-body>details>summary::after{transition:none}}
 
-.brand-header{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}
+/* Brand lockup: larger logos, evenly distributed */
+.brand-header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 18px;align-items:center}
 .brand-tools{display:contents}
 .brand-header #network-status{grid-column:1/-1;max-width:100%;text-align:right}
-.brand-lockup{font-size:clamp(13px,4.45vw,21px);gap:.55em;align-items:center}
-.brand-lockup img{height:2em;max-width:none;object-fit:contain}
-.brand-lockup .brand-prstk{width:5.35em;margin-inline:-.15em;transform:translateY(-.065em)}
-.brand-lockup .brand-dinv{width:4.83em;margin-inline:-.32em;transform:translateY(-.27em)}
-.brand-lockup .brand-cr{width:2.72em}
-.brand-lockup .brand-divider{height:1.3em}
-.brand-header .detector-return{padding:6px clamp(7px,2.3vw,15px);font-size:clamp(11px,3.2vw,14px);min-height:44px;border-radius:14px}
-@media(max-width:360px){.brand-lockup{gap:.43em}}
+.brand-lockup{display:flex;align-items:center;justify-content:space-between;width:100%;min-width:0;gap:clamp(8px,2.5vw,18px)}
+.brand-lockup img{display:block;height:auto;max-height:54px;flex:0 1 auto;min-width:0;object-fit:contain}
+.brand-lockup .brand-prstk{width:37%;margin:0;transform:none}
+.brand-lockup .brand-dinv{width:33%;margin:0;transform:none}
+.brand-lockup .brand-cr{width:19%}
+.brand-lockup .brand-divider{height:clamp(28px,8vw,40px);flex:0 0 1px}
+.brand-header .detector-return{padding:6px clamp(7px,2.3vw,15px);font-size:clamp(11px,3.2vw,14px);min-height:44px;border-radius:14px;white-space:nowrap}
+@media(max-width:680px){.brand-header{grid-template-columns:minmax(0,1fr);gap:10px}.brand-tools{display:flex;align-items:center;justify-content:flex-end;gap:8px}.brand-lockup img{max-height:48px}}
 </style>
 </head>
 <body>
