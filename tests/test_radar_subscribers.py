@@ -1,4 +1,6 @@
+import io
 import unittest
+from contextlib import redirect_stdout
 from unittest.mock import patch
 from scripts import radar_subscribers as bot
 
@@ -47,6 +49,28 @@ class TestSubscriptions(unittest.TestCase):
         self.assertEqual(deliver.call_count, 2)
         self.assertTrue(s["users"]["7"]["blocked"])
         self.assertTrue(s["users"]["8"]["seen"])
+
+
+    @patch.object(bot, "active_chats", return_value={"7": "a"})
+    @patch.object(bot, "deliver")
+    def test_missing_message_id_stops_migration_and_prints_draft(self, deliver, _lookup):
+        data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
+        state = {"users": {"7": {
+            "seen": sorted(bot.episode_ids(data)),
+            "renderer_version": "consensus-radar-v2.2",
+        }}}
+        output = io.StringIO()
+        with redirect_stdout(output):
+            bot.sync(state, data, lambda: None)
+        deliver.assert_not_called()
+        self.assertIn("missing Telegram message_id", output.getvalue())
+        self.assertIn("Consensus Radar", output.getvalue())
+        self.assertEqual(state["users"]["7"]["migration_blocked"], "missing_message_id")
+        output = io.StringIO()
+        with redirect_stdout(output):
+            bot.sync(state, data, lambda: None)
+        self.assertEqual(output.getvalue(), "")
+        deliver.assert_not_called()
 
 
     @patch.object(bot, "active_chats", return_value={"7": "a"})
