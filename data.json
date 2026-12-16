@@ -2,7 +2,7 @@
  "meta": {
   "title": "Consensus Radar",
   "subtitle": "股癌 × 游庭皓 × 財女珍妮・創作者共識追蹤",
-  "updatedAt": "2026-12-16T10:47:08+08:00",
+  "updatedAt": "2026-12-16T18:31:59+08:00",
   "priceDate": "2026-12-16",
   "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要），股價為公開市場收盤資料",
   "disclaimer": "本頁為公開資訊整理，非投資建議。",
@@ -72,13 +72,13 @@
  "creators": [
   {
    "creator": "gooaye",
-   "episodeCount": 3,
-   "latestDate": "2026-12-12",
-   "latestTitle": "回檔中談AI信念、供應鏈風險與Q&A",
+   "episodeCount": 4,
+   "latestDate": "2026-12-16",
+   "latestTitle": "巴菲特遺囑、台美股殺盤與 AI 資金輪動",
    "name": "股癌",
-   "oneLiner": "季線下反彈無力，先以偏空心態面對回檔、做好吃回檔準備，但相信 AI 是奇點起點所以不上大空單",
+   "oneLiner": "股癌認為賣壓已減輕，反彈空間略大於下跌風險，但買盤仍薄，重回前高需要新催化。他打算保留現金，以指數和大型股為主。",
    "short": "股",
-   "stanceLabel": "謹慎",
+   "stanceLabel": "審慎樂觀",
    "weight": 1,
    "weightSample": 0
   },
@@ -209,6 +209,16 @@
   }
  ],
  "episodes": [
+  {
+   "creator": "gooaye",
+   "date": "2026-12-16",
+   "ep": 723,
+   "label": "EP723",
+   "mentionCount": 8,
+   "sourceUrl": "https://gooaye-notes.com/ep/723?tab=tx",
+   "summary": "從巴菲特的財富傳承談到投資自制，股癌提醒別為追求最高報酬而忽略槓桿風險。台股破底時成交清淡，中小型股即使只有零星賣單也可能大跌。他認為短線有反彈機會，但會保留現金，限制小型股部位。AI 資金正轉向能把算力用出效益的模型、雲端與應用業者，台股這類選擇較少。他也提醒，一旦主要模型公司縮減支出，供應鏈就可能承壓。",
+   "title": "巴菲特遺囑、台美股殺盤與 AI 資金輪動"
+  },
   {
    "creator": "jenny",
    "date": "2026-12-16",
@@ -489,17 +499,17 @@
    "direction": "bullish",
    "creatorCount": 2,
    "sameDirectionCount": 1,
-   "mentionCount": 4,
-   "latestDate": "2026-12-12",
-   "latestLabel": "EP722",
+   "mentionCount": 5,
+   "latestDate": "2026-12-16",
+   "latestLabel": "EP723",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "問答鼓勵長輩定期定額 0050＋VT，說是滿不錯的選擇；想玩的部位另外規劃一小部分，不要整包亂買。",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "他認同下跌時持續買進 0050 的做法，認為指數比部分個股更有機會回到前高，也提醒並非每檔股票都能熬過景氣循環。",
      "stance": "bullish",
-     "strength": "strong"
+     "strength": "medium"
     },
     {
      "creator": "jenny",
@@ -538,6 +548,13 @@
      "label": "EP722",
      "stance": "bullish",
      "strength": "strong"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "stance": "bullish",
+     "strength": "medium"
     }
    ]
   },
@@ -556,15 +573,15 @@
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 7,
+   "mentionCount": 8,
    "latestDate": "2026-12-16",
-   "latestLabel": "12/16",
+   "latestLabel": "EP723",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "財報很好甚至超預期，股價卻盤整半年、漲了又被壓回；現在這個盤基本面分析不一定帶來報酬。",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "他把博通列為美國大型科技股的例子，討論市場流動性，未對公司業績或股價作新預測。",
      "stance": "mention",
      "strength": "medium"
     },
@@ -634,6 +651,13 @@
      "label": "12/16",
      "stance": "mention",
      "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "stance": "mention",
+     "strength": "medium"
     }
    ]
   },
@@ -1560,15 +1584,15 @@
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 7,
+   "mentionCount": 8,
    "latestDate": "2026-12-16",
-   "latestLabel": "12/16",
+   "latestLabel": "EP723",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-09",
-     "label": "EP721",
-     "note": "提到國安基金某天在台積電被大賣時承接、接走超高比例成交量，形容很扛。",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "他以台積電說明不同模型業者都需要硬體供應鏈，但近期資金更青睞能用算力創造效益的企業。",
      "stance": "mention",
      "strength": "medium"
     },
@@ -1638,6 +1662,13 @@
      "label": "12/16",
      "stance": "mention",
      "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "stance": "mention",
+     "strength": "medium"
     }
    ]
   },
@@ -1826,16 +1857,16 @@
    "direction": "divergent",
    "creatorCount": 3,
    "sameDirectionCount": 1,
-   "mentionCount": 14,
+   "mentionCount": 15,
    "latestDate": "2026-12-16",
-   "latestLabel": "12/16",
+   "latestLabel": "EP723",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "東南亞生意可能改只租不賣、自己審查終端使用者；他關心租賃掛在本體還是子公司，毛利率與估值看法都要重看。",
-     "stance": "neutral",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "他以輝達和博通為例，說明自己在大型股交易中難以看清整體籌碼，會參考小型股的承接情況，未給輝達新的買賣方向。",
+     "stance": "mention",
      "strength": "medium"
     },
     {
@@ -1953,6 +1984,13 @@
      "label": "12/16",
      "stance": "bearish",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "stance": "mention",
+     "strength": "medium"
     }
    ]
   },
@@ -2051,12 +2089,20 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 2,
+   "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 4,
+   "mentionCount": 5,
    "latestDate": "2026-12-16",
-   "latestLabel": "12/16",
+   "latestLabel": "EP723",
    "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "他指出，甲骨文對 OpenAI 的客戶集中風險已引起債市關注。這是他對市場如何評估融資風險的觀察。",
+     "stance": "neutral",
+     "strength": "medium"
+    },
     {
      "creator": "yutinghao",
      "date": "2026-12-16",
@@ -2102,6 +2148,13 @@
      "label": "12/16",
      "stance": "mention",
      "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "stance": "neutral",
+     "strength": "medium"
     }
    ]
   },
@@ -2600,12 +2653,20 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 2,
+   "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 2,
-   "latestDate": "2026-12-14",
-   "latestLabel": "12/14",
+   "mentionCount": 3,
+   "latestDate": "2026-12-16",
+   "latestLabel": "EP723",
    "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "他認同亞馬遜推廣開放模型的策略，因為日常應用重視成本。他特別說明這是對產業策略的肯定，未預測股價。",
+     "stance": "neutral",
+     "strength": "medium"
+    },
     {
      "creator": "yutinghao",
      "date": "2026-12-11",
@@ -2637,6 +2698,13 @@
      "label": "12/14",
      "stance": "neutral",
      "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "stance": "neutral",
+     "strength": "medium"
     }
    ]
   },
@@ -2653,12 +2721,20 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 1,
-   "latestDate": "2026-12-14",
-   "latestLabel": "12/14",
+   "mentionCount": 2,
+   "latestDate": "2026-12-16",
+   "latestLabel": "EP723",
    "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "台股破底時未見大量換手。賣壓雖減輕，承接也弱，他認為有反彈條件，但要迅速重回前高仍需催化。",
+     "stance": "neutral",
+     "strength": "medium"
+    },
     {
      "creator": "yutinghao",
      "date": "2026-12-14",
@@ -2673,6 +2749,13 @@
      "creator": "yutinghao",
      "date": "2026-12-14",
      "label": "12/14",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
      "stance": "neutral",
      "strength": "medium"
     }
@@ -3435,12 +3518,20 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 1,
-   "latestDate": "2026-12-10",
-   "latestLabel": "12/10",
+   "mentionCount": 2,
+   "latestDate": "2026-12-16",
+   "latestLabel": "EP723",
    "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "他把聯發科和台積電列為台灣大型股的例子，用來說明個人較難直接判讀大型股的買賣壓力。",
+     "stance": "mention",
+     "strength": "medium"
+    },
     {
      "creator": "yutinghao",
      "date": "2026-12-10",
@@ -3455,6 +3546,13 @@
      "creator": "yutinghao",
      "date": "2026-12-10",
      "label": "12/10",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
      "stance": "mention",
      "strength": "medium"
     }
