@@ -101,8 +101,8 @@ function render(){
   const targets=(o.topTargets||[]).length?(o.topTargets||[]).slice(0,5):(d.cards||[]).slice().sort((a,b)=>Math.abs(b.score100??0)-Math.abs(a.score100??0)).slice(0,5);
   const updated=(d.meta?.updatedAt||'').replace('T',' ').slice(0,16)||'—',priceDate=d.meta?.priceDate||'—';
   const scoreClass=n=>n>0?'bullish':n<0?'bearish':'neutral',signed=n=>(Number(n)>0?'+':'')+String(n??'—');
-  const creatorOrder=['yutinghao','jenny','gooaye'];
-  const creatorCards=creatorOrder.map(k=>(d.creators||[]).find(c=>c.creator===k)).filter(Boolean).map(c=>{
+  const creatorCardOrder=['yutinghao','jenny','gooaye'];
+  const creatorCards=creatorCardOrder.map(k=>(d.creators||[]).find(c=>c.creator===k)).filter(Boolean).map(c=>{
     const s=c.stance==='bullish'||String(c.stanceLabel||'').includes('偏多')?'bullish':c.stance==='bearish'||String(c.stanceLabel||'').includes('偏空')?'bearish':'neutral';
     return '<article class="creator-card"><div class="creator-date">'+esc(c.latestDate||'—')+'</div><div class="creator-name">'+esc(c.name)+' <span class="badge '+s+'">'+esc(c.stanceLabel||'中性')+'</span></div><p class="creator-summary">'+esc(c.oneLiner||'目前沒有可顯示的最新摘要')+'</p></article>';
   }).join('');
