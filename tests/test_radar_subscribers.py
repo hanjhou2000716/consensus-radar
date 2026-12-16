@@ -1,4 +1,5 @@
 import io
+import os
 import unittest
 from contextlib import redirect_stdout
 from unittest.mock import patch
@@ -71,6 +72,32 @@ class TestSubscriptions(unittest.TestCase):
             bot.sync(state, data, lambda: None)
         self.assertNotIn("Manual migration required", output.getvalue())
         deliver.assert_not_called()
+
+
+    def test_missing_bot_token_prints_draft_without_api_call(self):
+        output = io.StringIO()
+        with patch.dict(os.environ, {"TELEGRAM_BOT_TOKEN": ""}, clear=True), redirect_stdout(output):
+            with self.assertRaisesRegex(RuntimeError, "credential missing"):
+                bot.main()
+        self.assertIn("missing TELEGRAM_BOT_TOKEN", output.getvalue())
+        self.assertIn("可直接發布的 Telegram 摘要草稿", output.getvalue())
+        self.assertIn("📡 <b>Consensus Radar", output.getvalue())
+
+    def test_no_active_subscriber_destination_prints_draft_without_sending(self):
+        output = io.StringIO()
+        replies = [
+            {"ok": True, "result": {"username": "PRStK_Lab_bot"}},
+            {"ok": True, "result": {"url": "https://example.test/api/telegram-webhook"}},
+        ]
+        with patch.dict(os.environ, {"TELEGRAM_BOT_TOKEN": "test-token"}, clear=True), \
+             patch.object(bot, "_verify_pages", return_value=True), \
+             patch.object(bot, "active_chats", return_value={}), \
+             patch.object(bot, "api", side_effect=replies) as api, \
+             redirect_stdout(output):
+            bot.main()
+        self.assertEqual(api.call_count, 2)
+        self.assertIn("no active Telegram subscriber destination", output.getvalue())
+        self.assertIn("可直接發布的 Telegram 摘要草稿", output.getvalue())
 
 
     @patch.object(bot, "active_chats", return_value={"7": "a"})
