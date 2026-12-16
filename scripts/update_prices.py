@@ -19,36 +19,60 @@ INDICES = [("加權", "^TWII"), ("S&P 500", "^GSPC"), ("Nasdaq", "^IXIC"),
 
 
 def fetch(symbol):
-    url = ("https://query1.finance.yahoo.com/v8/finance/chart/"
-           f"{urllib.request.quote(symbol)}?range=5d&interval=1d")
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        j = json.load(r)
-    result = (j.get("chart") or {}).get("result") or []
-    if not result:
-        return None
-    meta = result[0].get("meta") or {}
-    price = meta.get("regularMarketPrice")
-    closes = [c for c in ((result[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or [] if c is not None]
-    prev = closes[-2] if len(closes) >= 2 else meta.get("previousClose")
-    ts = meta.get("regularMarketTime")
-    if price is None:
-        return None
-    date = None
-    if ts:
-        date = datetime.fromtimestamp(ts, timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
-    return {
-        "price": price,
-        "changePct": round((price / prev - 1) * 100, 4) if prev else None,
-        "date": date,
-    }
+    last_error = None
+    for attempt, host in enumerate(("query1", "query2", "query1")):
+        url = (f"https://{host}.finance.yahoo.com/v8/finance/chart/"
+               f"{urllib.request.quote(symbol)}?range=5d&interval=1d")
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                j = json.load(r)
+        except Exception as e:  # retry with backoff on transient failures
+            last_error = e
+            time.sleep(1.5 * (attempt + 1))
+            continue
+        result = (j.get("chart") or {}).get("result") or []
+        if not result:
+            return None  # unknown/delisted symbol: caller tries next candidate
+        meta = result[0].get("meta") or {}
+        price = meta.get("regularMarketPrice")
+        closes = [c for c in ((result[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or [] if c is not None]
+        prev = closes[-2] if len(closes) >= 2 else meta.get("previousClose")
+        ts = meta.get("regularMarketTime")
+        if price is None:
+            return None
+        date = None
+        if ts:
+            offset = meta.get("gmtoffset")
+            tz = timezone(timedelta(seconds=offset)) if offset is not None else timezone(timedelta(hours=8))
+            date = datetime.fromtimestamp(ts, tz).strftime("%Y-%m-%d")
+        return {
+            "price": price,
+            "changePct": round((price / prev - 1) * 100, 4) if prev else None,
+            "date": date,
+        }
+    raise last_error if last_error else RuntimeError(f"fetch failed: {symbol}")
 
 
-def yahoo_symbol(card):
+def fetch_candidates(candidates):
+    """Try each Yahoo symbol candidate; return first usable quote."""
+    for sym in candidates:
+        try:
+            q = fetch(sym)
+        except Exception:
+            q = None
+        if q and q.get("date"):
+            return q
+    return None
+
+
+def yahoo_candidates(card):
     sym = card["symbol"]
+    if sym.startswith("^"):
+        return [sym]  # indices (^TWII etc.) take no exchange suffix
     if card.get("market") == "tw":
-        return sym + ".TW"
-    return sym
+        return [sym + ".TW", sym + ".TWO"]  # listed, then OTC (上櫃)
+    return [sym.replace(".", "-")]  # e.g. BRK.B -> BRK-B on Yahoo
 
 
 def main():
@@ -56,10 +80,7 @@ def main():
     updated, failed = 0, []
     latest_date = data.get("meta", {}).get("priceDate")
     for card in data.get("cards", []):
-        try:
-            q = fetch(yahoo_symbol(card))
-        except Exception:
-            q = None
+        q = fetch_candidates(yahoo_candidates(card))
         previous_date = card.get("closeDate")
         if q and q.get("date") and (not previous_date or q["date"] >= previous_date):
             card["close"] = q["price"]
@@ -78,10 +99,7 @@ def main():
     quotes = []
     quote_updates = 0
     for name, sym in INDICES:
-        try:
-            q = fetch(sym)
-        except Exception:
-            q = None
+        q = fetch_candidates([sym])
         previous = previous_quotes.get(name, {"name": name, "price": None, "changePct": None, "date": None})
         previous_date = previous.get("date")
         if q and q.get("date") and (not previous_date or q["date"] >= previous_date):
