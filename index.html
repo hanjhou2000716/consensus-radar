@@ -226,17 +226,18 @@ function render(){
 let DIRPOINTS=[],DIRSTATE={market:'twii',ma5:true,ma20:true};
 const MARKETCACHE={};
 const DIRMARKETS={twii:{label:'台股加權',yahoo:'%5ETWII',stooq:'%5Etwii'},ixic:{label:'那斯達克',yahoo:'%5EIXIC',stooq:'%5Eixic'}};
+async function fetchTimeout(url,ms){const c=new AbortController();const t=setTimeout(()=>c.abort(),ms||6000);try{return await fetch(url,{signal:c.signal,cache:'no-store'});}finally{clearTimeout(t);}}
 async function fetchMarketSeries(key){
   if(MARKETCACHE[key])return MARKETCACHE[key];
   const m=DIRMARKETS[key];
   try{
-    const r=await fetch('market-history.json?t='+Date.now());
+    const r=await fetchTimeout('market-history.json?t='+Date.now(),6000);
     if(r.ok){const j=await r.json(),pts=(j.series?.[key]||[]).filter(p=>p.date&&Number.isFinite(p.close));
       if(pts.length>2){MARKETCACHE[key]=pts;return pts;}}
   }catch(e){}
   for(const host of['query1','query2']){
     try{
-      const r=await fetch('https://'+host+'.finance.yahoo.com/v8/finance/chart/'+m.yahoo+'?range=3mo&interval=1d');
+      const r=await fetchTimeout('https://'+host+'.finance.yahoo.com/v8/finance/chart/'+m.yahoo+'?range=3mo&interval=1d',6000);
       if(!r.ok)continue;
       const j=await r.json(),res=j?.chart?.result?.[0];
       const ts=res?.timestamp||[],closes=res?.indicators?.quote?.[0]?.close||[],off=(res?.meta?.gmtoffset||0)*1000;
@@ -245,7 +246,7 @@ async function fetchMarketSeries(key){
     }catch(e){}
   }
   try{
-    const r=await fetch('https://stooq.com/q/d/l/?s='+m.stooq+'&i=d');
+    const r=await fetchTimeout('https://stooq.com/q/d/l/?s='+m.stooq+'&i=d',6000);
     if(r.ok){
       const lines=(await r.text()).trim().split('\n').slice(1);
       const pts=lines.map(l=>{const c=l.split(',');return{date:c[0],close:Number(c[4])}}).filter(p=>p.date&&Number.isFinite(p.close)).slice(-90);
@@ -262,7 +263,7 @@ function pearson(xs,ys){
   for(let i=0;i<n;i++){num+=(xs[i]-mx)*(ys[i]-my);dx+=(xs[i]-mx)**2;dy+=(ys[i]-my)**2;}
   return dx&&dy?num/Math.sqrt(dx*dy):null;
 }
-async function drawDirection(){
+async function drawDirectionInner(){
   const box=$('#dirChart');if(!box)return;
   const mkt=DIRMARKETS[DIRSTATE.market];
   const legend=$('#dirMarketLegend');if(legend)legend.innerHTML='<i style="background:#244967"></i>'+mkt.label+'（右軸，區間漲跌 %，含同色虛線均線）';
@@ -278,9 +279,9 @@ async function drawDirection(){
   const t0=new Date(startStr+'T00:00:00Z').getTime(),t1=new Date(latest+'T00:00:00Z').getTime();
   const x=d=>L+(t1===t0?0.5:(new Date(d+'T00:00:00Z').getTime()-t0)/(t1-t0))*(W-L-R);
   const yScore=s=>T+(100-s)/200*(H-T-B);
-  let yMkt=null,mktNorm=[];
+  let yMkt=null,mktNorm=[],base=null;
   if(mpts.length>1){
-    const base=mpts[0].close;
+    base=mpts[0].close;
     mktNorm=mpts.map(p=>({date:p.date,close:p.close,pct:(p.close/base-1)*100}));
     let lo=Math.min(...mktNorm.map(p=>p.pct),0),hi=Math.max(...mktNorm.map(p=>p.pct),0);
     const pad=Math.max((hi-lo)*0.15,0.5);lo-=pad;hi+=pad;
@@ -345,14 +346,15 @@ async function drawDirection(){
     (total?'；相鄰記錄點同向 '+same+'/'+total+'（'+Math.round(same/total*100)+'%）':'；同向率樣本不足')+
     '。樣本還少，不下結論。';
 }
+async function drawDirection(){try{await drawDirectionInner();}catch(e){const box=$('#dirChart');if(box)box.innerHTML='<p class="empty-state">方向指數圖表載入失敗，請重新整理再試。</p>';}}
 async function initDirection(){
   let hist=[];
   try{
-    const r=await fetch('direction-history.json?t='+Date.now());
+    const r=await fetchTimeout('direction-history.json?t='+Date.now(),8000); if(!r.ok)throw new Error('direction-history '+r.status);
     if(r.ok){const j=await r.json();hist=j.points||[];}
-  }catch(e){}
+  }catch(e){hist=null;}
   const map=new Map();
-  for(const p of hist)if(p.date&&Number.isFinite(Number(p.score)))map.set(p.date,{date:p.date,score:Number(p.score)});
+  for(const p of (hist||[]))if(p.date&&Number.isFinite(Number(p.score)))map.set(p.date,{date:p.date,score:Number(p.score)});
   const o=DATA?.overview;
   if(o?.asOf&&Number.isFinite(Number(o.directionScore)))map.set(o.asOf,{date:o.asOf,score:Number(o.directionScore)});
   DIRPOINTS=[...map.values()].sort((a,b)=>a.date.localeCompare(b.date));
@@ -367,6 +369,7 @@ async function initDirection(){
     b.setAttribute('aria-pressed',String(n===5?DIRSTATE.ma5:DIRSTATE.ma20));
     drawDirection();
   });
+  if(hist===null&&!DIRPOINTS.length){const box=$('#dirChart');if(box)box.innerHTML='<p class="empty-state">方向指數歷史載入失敗，請重新整理再試。</p>';return;}
   drawDirection();
 }
 fetch('data.json?t='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
