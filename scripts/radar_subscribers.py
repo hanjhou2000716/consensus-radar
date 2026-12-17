@@ -87,31 +87,16 @@ def notice(previous, data, added):
     return render_message(previous, data, added)
 
 
-def deliver(key, user, text, *, force_edit=False):
+def deliver(key, user, text):
     args = dict(chat_id=int(key), text=text, parse_mode="HTML",
                 disable_web_page_preview=True, reply_markup=render_keyboard())
-    old = user.get("message_id")
-    edit = bool(old) and force_edit
-    if edit:
-        reply = api("editMessageText", message_id=old, **args)
-        reason = reply.get("description", "").lower()
-        if reply.get("error_code") == 400 and "message is not modified" in reason:
-            return "unchanged"
-        if reply.get("error_code") == 400 and (
-                "message to edit not found" in reason or "message can't be edited" in reason):
-            reply = api("sendMessage", **args)
-            edit = False
-        elif reply.get("ok") is not True:
-            return "retry" if reply.get("error_code") == 429 else (
-                "blocked" if reply.get("error_code") == 403 else "unknown")
-    else:
-        reply = api("sendMessage", **args)
+    reply = api("sendMessage", **args)
     receipt = reply.get("result") or {}
     if (reply.get("ok") is True and isinstance(receipt, dict)
             and receipt.get("chat", {}).get("id") == int(key)
             and type(receipt.get("message_id")) is int and receipt["message_id"] > 0):
         user["message_id"] = receipt["message_id"]
-        return "edited" if edit else "sent"
+        return "sent"
     if reply.get("error_code") == 403:
         return "blocked"
     if reply.get("error_code") == 429:
@@ -131,32 +116,18 @@ def sync(state, data, save, chats=None):
                 counts["unresolved"] = counts.get("unresolved", 0) + 1
             continue
         added = ids - set(user.get("seen", []))
-        migrate = user.get("renderer_version") != RENDERER_VERSION
-        correction = bool(user.get("snapshot")) and content_version(user["snapshot"]) != content_version(data)
-        if not added and not migrate and not correction:
-            continue
-        # A same-batch editorial correction updates its own message. New episodes
-        # form a new batch and get a fresh notification.
-        if not added:
-            selected = set()
-            force_edit = True
-        else:
-            if not user.get("seen"):
-                latest = max((e["date"] for e in data.get("episodes", [])), default="")
-                added = episode_ids({"episodes": [e for e in data.get("episodes", []) if e.get("date") == latest]})
-            selected = added
-            force_edit = False
+        version = content_version(data)
         previous = user.get("snapshot", {})
-        notice_text = notice(previous, data, selected)
-        if force_edit and not user.get("message_id"):
-            counts["skipped_missing_message_id"] = counts.get("skipped_missing_message_id", 0) + 1
-            if user.get("migration_blocked") != "missing_message_id":
-                print("Manual migration required: missing Telegram message_id; no message sent. Draft:")
-                print(notice_text)
-                user["migration_blocked"] = "missing_message_id"
+        if version in user.get("receipts", {}) or (previous and content_version(previous) == version):
             continue
-        user.pop("migration_blocked", None)
-        pending[key] = (notice_text, force_edit, sorted(ids))
+        if not added and not previous:
+            continue
+        selected = added
+        if not user.get("seen"):
+            latest = max((e["date"] for e in data.get("episodes", [])), default="")
+            selected = episode_ids({"episodes": [e for e in data.get("episodes", []) if e["date"] == latest]})
+        notice_text = notice(previous, data, selected)
+        pending[key] = (notice_text, sorted(ids))
     save()
     for start in range(0, len(pending), 10):
         keys = list(pending)[start:start+10]
@@ -165,13 +136,19 @@ def sync(state, data, save, chats=None):
         save()
         for key in keys:
             user = state["users"][key]
-            text, force_edit, all_ids = pending[key]
-            status = deliver(key, user, text, force_edit=force_edit)
+            text, all_ids = pending[key]
+            user["message_id_before_send"] = user.get("message_id")
+            status = deliver(key, user, text)
             counts[status] = counts.get(status, 0) + 1
             if status == "blocked":
                 user.pop("pending", None)
                 user["blocked"] = True
-            elif status in {"sent", "edited", "unchanged"}:
+            elif status == "sent":
+                receipts = user.setdefault("receipts", {})
+                if user.get("snapshot") and user.get("message_id_before_send"):
+                    receipts.setdefault(content_version(user["snapshot"]), user["message_id_before_send"])
+                receipts[user["pending"]] = user["message_id"]
+                user.pop("message_id_before_send", None)
                 user.pop("pending", None)
                 user.pop("new_batch_pending", None)
                 user["seen"] = all_ids
