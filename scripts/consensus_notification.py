@@ -128,6 +128,11 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
     previous_ids = episode_ids(previous)
     current_ids = episode_ids(current)
     new_ids = current_ids - previous_ids if selected_episodes is None else selected_episodes
+    new_eps = [e for e in eps if episode_ids({"episodes": [e]}) & new_ids]
+    included = {e.get("creator") for e in new_eps}
+    if not new_eps:
+        old = {c.get("creator"): c for c in previous.get("creators", [])}
+        included = {key for key, c in creators.items() if c != old.get(key)}
     date = _date_label(current)
     lines = [f"📡 <b>Consensus Radar｜{html.escape(date)}</b>"]
     score = overview.get("directionScore")
@@ -144,7 +149,7 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
     lines.append("")
     for key in CREATOR_ORDER:
         creator = creators.get(key)
-        if not creator:
+        if not creator or key not in included:
             continue
         brief = str(creator.get("telegramBrief") or creator.get("oneLiner") or "").strip()
         brief = " ".join(brief.split())
@@ -161,7 +166,6 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
     old_score = previous.get("overview", {}).get("directionScore")
     if isinstance(score, (int, float)) and isinstance(old_score, (int, float)):
         delta = f"{int(old_score):+d}→{int(score):+d}"
-    new_eps = [e for e in eps if episode_ids({"episodes": [e]}).issubset(new_ids)]
     changes = []
     if delta:
         changes.append(f"方向 {delta}")
@@ -182,7 +186,7 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
     lines.append(f"⚖️ 分歧：{html.escape(conflict_text)}")
     strongest, weakest = _sector_pair(current)
     lines.append(f"📊 族群：{html.escape(strongest)} 💪・{html.escape(weakest)} 📉")
-    source_eps = new_eps or eps[:3]
+    source_eps = new_eps or [e for e in eps if e.get("creator") in included][:3]
     sources = []
     for e in source_eps:
         url = str(e.get("sourceUrl") or "")

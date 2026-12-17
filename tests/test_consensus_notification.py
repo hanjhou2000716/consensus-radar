@@ -41,10 +41,14 @@ class ConsensusNotificationTests(unittest.TestCase):
         ]
         current["episodes"].append({"creator":"jenny","date":"2026-12-15","ep":1002,
                                     "title":"new","summary":"new","sourceUrl":"https://example.test/new?a=1&b=2"})
+        current["episodes"].append({"creator":"yutinghao","date":"2026-12-15","ep":1003,
+                                    "title":"morning","summary":"new","sourceUrl":"https://example.test/yu"})
         current["sectors"] += [{"sector":"AI 伺服器","score14":2.4},{"sector":"電力","score14":-2}]
         message = render_message(self.old, current)
         self.assertIn("+31→+23", message)
         self.assertIn("CRWV 📉", message)
+        self.assertNotIn("股癌", message)
+        self.assertNotIn("https://example.test/ep", message)
         self.assertIn("需求 &lt;強&gt;", message)
         self.assertIn("現金流 &amp; 風險", message)
         self.assertIn("AI 伺服器", message)
