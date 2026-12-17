@@ -79,6 +79,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .dir-tip{min-height:1.4em;color:var(--ink);font-size:.78rem;font-variant-numeric:tabular-nums;margin:6px 0 0}
 .dir-stats{color:var(--muted);font-size:.76rem;line-height:1.6;margin:8px 0 0}
 .dir-note{color:var(--muted);font-size:.72rem;line-height:1.6;margin:6px 0 0}
+.dir-detail{margin:10px 0 0;padding:0;border-top:1px solid var(--line)}
+.dir-detail>summary{display:flex;min-height:44px;align-items:center;gap:8px;padding:4px 2px;color:var(--muted);font-size:.82rem;font-weight:700;cursor:pointer}
+.dir-detail>summary::before{content:"▶"!important;display:inline-block!important;color:var(--muted);font-size:.68rem;transition:transform .2s ease}
+.dir-detail[open]>summary::before{transform:rotate(90deg)}
+.dir-detail>summary::after{content:none!important;display:none!important}
+@media(prefers-reduced-motion:reduce){.dir-detail>summary::before{transition:none}}
 </style>
 </head>
 <body>
@@ -181,8 +187,9 @@ function render(){
       '<div class="dir-controls"><span class="dir-group" role="group" aria-label="大盤選擇"><button type="button" data-dir-market="twii" aria-pressed="true">台股加權</button><button type="button" data-dir-market="ixic" aria-pressed="false">那斯達克</button></span>'+
       '<span class="dir-group" role="group" aria-label="均線顯示"><button type="button" data-dir-ma="5" aria-pressed="true">週線</button><button type="button" data-dir-ma="20" aria-pressed="true">月線</button></span></div>'+
       '<p class="dir-legend"><span><i style="background:#c77b43"></i>共識方向分數（左軸 −100～+100）</span><span id="dirMaLegend"></span><span id="dirMarketLegend"><i style="background:#244967"></i>台股加權（右軸，區間漲跌 %）</span></p>'+
-      '<div id="dirChart"><p class="empty-state">方向指數歷史載入中…</p></div><p class="dir-tip" id="dirTip" aria-live="polite"></p><p class="dir-stats" id="dirStats"></p>'+
-      '<p class="dir-note">方向分數自 2026-12-05 起回填（依集數日期回推）、之後每日記錄一點，每日同步自動累積；週線＝5 日移動平均、月線＝20 日移動平均，方向與大盤各一組，和股票均線一樣。樣本累積中，僅供印證參考、非投資建議。</p>'+
+      '<div id="dirChart"><p class="empty-state">方向指數歷史載入中…</p></div><p class="dir-tip" id="dirTip" aria-live="polite"></p>'+
+      '<details class="dir-detail"><summary>系統分析資料</summary><p class="dir-stats" id="dirStats"></p>'+
+      '<p class="dir-note">方向分數自 2026-12-05 起回填（依集數日期回推）、之後每日記錄一點，每日同步自動累積；週線＝5 日移動平均、月線＝20 日移動平均，方向與大盤各一組，和股票均線一樣。樣本累積中，僅供印證參考、非投資建議。</p></details>'+
       '</div></details></section>',
     '<section class="content-section" id="sectors">'+sectionHead('SECTORS','族群動向','近 14 日')+
       '<details class="disclosure" id="sector-stocks"><summary>'+cardSummary('個股族群趨勢','標準化分數')+'</summary><div class="disclosure-body"><p class="section-note">ETF／指數獨立列示。族群分數沿用原有共識計算。</p><div class="sector-list">'+sectorRows(equitySectors)+'</div></div></details>'+
