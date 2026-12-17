@@ -33,7 +33,7 @@ class TestSubscriptions(unittest.TestCase):
         api.side_effect = [{"ok":True,"result":{"message_id":3,"chat":{"id":7}}}, {}, {"error_code":403}]
         self.assertEqual(bot.deliver("7", user, "hello"), "sent")
         self.assertEqual(user["message_id"], 3)
-        self.assertEqual(api.call_args_list[1].kwargs["reply_markup"], bot.render_keyboard())
+        self.assertEqual(api.call_args_list[0].kwargs["reply_markup"], bot.render_keyboard())
         self.assertEqual(bot.deliver("7", user, "hello"), "unknown")
         self.assertEqual(bot.deliver("7", user, "hello"), "blocked")
         self.assertEqual([c.args[0] for c in api.call_args_list],
