@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Consensus Radar — 創作者共識追蹤</title>
+<title>Consensus Radar — 共識雷達</title>
 <meta name="description" content="PRStK ｜ D.inv ｜ CR，追蹤財經創作者觀點與市場共識。">
 <meta name="theme-color" content="#0d253b">
 <link rel="manifest" href="./manifest.webmanifest">
@@ -206,7 +206,7 @@ function render(){
   const sectorMembers=sector=>(d.cards||[]).filter(c=>normSector(c.sector)===normSector(sector)).slice().sort((a,b)=>(b.score100??-999)-(a.score100??-999));
   const sectorRows=list=>list.slice().sort((a,b)=>(b.score14??0)-(a.score14??0)).map(s=>{const members=sectorMembers(s.sector);const rows=members.map(c=>'<button type="button" class="row" data-sym="'+esc(c.symbol)+'" aria-label="'+esc(c.symbol+' '+c.name+'，'+(dirZh[c.direction]||'中立')+'，收盤 '+fmt(c.close)+'，漲跌 '+pct(c.changePct)+'，共識分數 '+signed(c.score100))+'"><span class="sym">'+dirArrow(c.direction)+' '+esc(c.symbol)+'</span><span class="nm">'+esc(c.name)+'・'+esc(dirZh[c.direction]||'中立')+'</span><span>'+fmt(c.close)+'</span><span class="'+cls(c.changePct)+'">'+pct(c.changePct)+'</span><span class="badge '+esc(c.direction)+'">'+signed(c.score100)+'</span></button>').join('');return '<details class="sector-item"><summary class="sector-row" aria-label="'+esc(s.sector)+'，'+esc(s.tickerCount??members.length)+' 檔，點開看對應標的"><span class="sector-name">'+esc(s.sector)+'</span><span class="sector-count">'+esc(s.tickerCount??members.length)+' 檔</span><span class="sector-score '+scoreClass(s.score100)+'">'+signed(s.score100)+'</span></summary><div class="sector-members">'+(rows||'<p class="empty-state">目前沒有對應標的資料。</p>')+'</div></details>'}).join('')||'<p class="empty-state">目前沒有可用族群資料。</p>';
   $('#app').innerHTML=[
-    '<section class="hero-panel" id="overview" aria-labelledby="app-title"><p class="hero-kicker">Consensus Radar</p><h1 id="app-title">共識雷達</h1><p class="hero-subtitle">股癌 × 游庭皓 × 財女珍妮 × 老余・創作者共識追蹤</p>',
+    '<section class="hero-panel" id="overview" aria-labelledby="app-title"><p class="hero-kicker">Consensus Radar</p><h1 id="app-title">共識雷達</h1><p class="hero-subtitle">股癌 × 游庭皓 × 財女珍妮 × 老余</p>',
     '<div class="hero-score-row"><div class="hero-score">'+signed(score)+'</div><div class="hero-score-meta"><span class="hero-score-label">共識方向指數</span><span class="direction-label '+sentiment+'">'+esc(o.directionLabel||'中性')+'</span></div></div>',
     '<div class="direction-gauge" role="img" aria-label="共識方向量表 '+esc(o.directionLabel||'中性')+'"><div class="direction-pin" style="margin-left:'+pos+'%"></div></div><div class="direction-zones"><span>強空</span><span>偏空</span><span>中性</span><span>偏多</span><span>強多</span></div>',
     '<div class="hero-summary"><p class="hero-summary-label">最近市場共識摘要</p><p>'+esc(o.headline||'暫無共識摘要')+'</p></div><div class="hero-meta"><span>資料更新 '+esc(updated)+'</span><span>股價至 '+esc(priceDate)+'</span></div></section>',
