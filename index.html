@@ -309,7 +309,6 @@ function render(){
       '<details class="disclosure" id="sector-stocks"><summary>'+cardSummary('個股族群趨勢','標準化分數')+'</summary><div class="disclosure-body"><p class="section-note">ETF／指數獨立列示。族群分數沿用原有共識計算。</p><div class="sector-list">'+sectorRows(equitySectors)+'</div></div></details>'+
       '<details class="disclosure" id="sector-indices"><summary>'+cardSummary('ETF／指數動向','獨立統計')+'</summary><div class="disclosure-body"><div class="sector-list">'+sectorRows(indexSectors)+'</div></div></details></section>',
     '<section class="content-section" id="list">'+sectionHead('TARGETS','標的追蹤')+
-      '<details class="disclosure" id="watch-card"><summary>'+cardSummary('我的自選','同步於此裝置')+'</summary><div class="disclosure-body"><div id="watchlistMount"></div></div></details>'+
       '<div id="targetTabs"></div></section>',
     '<section class="content-section" id="episodes">'+sectionHead('EPISODES','節目追蹤')+episodeGroups+
       '<details class="disclosure"><summary>'+cardSummary('規則','四位創作者')+'</summary><div class="disclosure-body"><p class="small">四位創作者：股癌、游庭皓、財女珍妮、老余。共識榜至少兩位創作者方向一致才成立；分歧榜為同時出現看多與看空。近 7／14 天看法加權：看多 +1、看空 −1、中立 0、僅提及 +0.25；同一創作者同標的以最近看法為主、舊看法衰減。方向指數 −100～+100，由共識與單人方向綜合推估。</p><p class="small">老余（老余的金融筆記）：週二 20:45【老余交易夜】直播、週四 21:00 短片；週三與週五的平日更新併入。無公開逐字稿站，依 YouTube 公開章節判讀並在摘要標明，方向判讀保守。</p><p class="small">Telegram 固定週一至週五早上 10:30 發一則整理摘要（方向、重點標的、四位創作者、變化、分歧、族群）；週三股癌新集併入週四早上，老余週二直播併入週三、週四短片併入週五，內容未變也照發當日整理。</p></div></details></section>'
@@ -329,6 +328,7 @@ function render(){
     sectors:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 4 8.5 4.2L12 12.4 3.5 8.2 12 4Z"/><path d="m4.5 12.4 7.5 3.7 7.5-3.7"/><path d="m4.5 16.4 7.5 3.7 7.5-3.7"/></svg>',
     verify:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 14 5l2.4-.4.7 2.3 2.2 1-1 2.2 1 2.2-2.2 1-.7 2.3L14 15.2l-2 1.5-2-1.5-2.4.4-.7-2.3-2.2-1 1-2.2-1-2.2 2.2-1 .7-2.3L10 5l2-1.5Z" transform="translate(0 1.6) scale(.92)"/><path d="m9 11.6 2.1 2.1 3.9-4"/></svg>',
     search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>',
+    watch:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 4 2.3 4.7 5.2.8-3.8 3.6.9 5.1-4.6-2.4-4.6 2.4.9-5.1-3.8-3.6 5.2-.8L12 4Z"/></svg>',
     filter:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M5 7h9M18 7h1M5 12h3M12 12h7M5 17h11M20 17h-1"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="17" r="2"/></svg>'};
   const creatorShort={gooaye:'股',yutinghao:'皓',jenny:'珍',laoyu:'余'};
   const tabDefs=[
@@ -336,7 +336,8 @@ function render(){
     {key:'divergent',label:'分歧榜',icon:ICONS.divergent},
     {key:'sectors',label:'族群',icon:ICONS.sectors},
     {key:'verify',label:'驗證',icon:ICONS.verify},
-    ...['gooaye','yutinghao','jenny','laoyu'].map(k=>({key:'creator:'+k,label:creatorZh[k],circle:creatorShort[k]}))];
+    ...['gooaye','yutinghao','jenny','laoyu'].map(k=>({key:'creator:'+k,label:creatorZh[k],circle:creatorShort[k]})),
+    {key:'watch',label:'自選',icon:ICONS.watch}];
   let activeTab='consensus';
   const dirLabel100=n=>n>=60?'強多':n>=20?'偏多':n>-20?'中性':n>-60?'偏空':'強空';
   const creatorDots=c=>['gooaye','yutinghao','jenny','laoyu'].map(k=>{
@@ -367,6 +368,12 @@ function render(){
     const q=$('#q').value.trim().toLowerCase(),f=$('#f').value,sort=$('#sort').value;
     const def=tabDefs.find(t=>t.key===activeTab);
     let head='',body='';
+    if(activeTab==='watch'&&!q){
+      head='<div class="list-head">'+ICONS.watch+'自選</div>';
+      $('#rows').innerHTML=head+'<div id="watchlistMount"></div>';
+      if(typeof window.renderWatchlist==='function')window.renderWatchlist();
+      return;
+    }
     if(activeTab==='sectors'&&!q){
       const list=allSectors.slice().sort((a,b)=>(b.score14??0)-(a.score14??0));
       head='<div class="list-head">'+ICONS.sectors+'族群<span class="list-count">'+list.length+' 個族群</span></div>';

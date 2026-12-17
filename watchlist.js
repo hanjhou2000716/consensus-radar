@@ -92,8 +92,8 @@
       section = document.createElement("section");
       section.className = "watch-section";
       section.id = "watchlist-section";
-      section.setAttribute("aria-labelledby", "watchlist");
-      section.innerHTML = '<div class="section-heading"><h3 id="watchlist">我的自選</h3></div><p class="watchlist-status" aria-live="polite"></p><div class="watchlist-actions"></div><div id="watchRows" class="watchlist-rows"></div>';
+      section.setAttribute("aria-label", "自選清單");
+      section.innerHTML = '<p class="watchlist-status" aria-live="polite"></p><div class="watchlist-actions"></div><div id="watchRows" class="watchlist-rows"></div>';
       const mount = document.getElementById("watchlistMount");
       if (!mount) return;
       mount.append(section);
@@ -173,6 +173,8 @@
       list.append(row);
     });
   }
+
+  window.renderWatchlist = renderWatchlist;
 
   function syncDrawerButton() {
     const panel = document.getElementById("drawerPanel");
