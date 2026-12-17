@@ -140,6 +140,40 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .trow-price .c .d{color:var(--muted)}
 .trow-plus{color:var(--muted);font-size:1.25rem;text-align:center}
 .sector-tab-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;width:100%;padding:13px 2px;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);text-align:left;cursor:pointer}
+
+.drawer-panel{padding:22px 22px max(24px,env(safe-area-inset-bottom))}
+.drawer-title{margin:0 0 10px;font-size:1.45rem;line-height:1.25}
+.drawer-title .sym{color:var(--muted);font-size:1.05rem;font-weight:700}
+.sector-pill{display:inline-block;padding:3px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:.76rem;font-weight:700}
+.drawer-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.drawer-price .px{font-size:2rem;font-weight:850;color:var(--ink);font-variant-numeric:tabular-nums}
+.drawer-price .chg{font-weight:800;font-size:1rem}
+.drawer-price .cdate{color:var(--muted);font-size:.82rem}
+#cr-watch-button{margin:10px 0 2px}
+.gauge-row{display:flex;align-items:center;gap:12px;margin:18px 0 6px}
+.gauge-label{font-size:1.05rem;font-weight:850;white-space:nowrap}
+.gauge{position:relative;flex:1;height:10px;border-radius:999px;background:linear-gradient(90deg,#5d8a72,#a9c4b2 30%,#e8d9c8 50%,#d99a76 72%,#b45a3c)}
+.gauge i{position:absolute;top:50%;width:16px;height:16px;border:3px solid var(--card);border-radius:50%;background:var(--orange);transform:translate(-50%,-50%);box-shadow:0 1px 4px rgba(29,48,68,.3)}
+.gauge-score{font-size:1.15rem;font-weight:850;font-variant-numeric:tabular-nums}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.tag-row span{padding:5px 13px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;font-weight:700;color:var(--ink)}
+.creator-dots{display:flex;gap:8px;margin:6px 0 18px}
+.cdot{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;font-size:.85rem;font-weight:800;background:var(--accent-soft);color:var(--accent)}
+.cdot.bullish{background:#b45a3c;color:#fff}.cdot.bearish{background:#4e7d63;color:#fff}.cdot.none{background:transparent;border:1px solid var(--line);color:var(--muted);opacity:.55}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.stat-grid>div{padding:14px 4px;border-bottom:1px solid var(--line)}
+.stat-grid>div:nth-child(odd){border-right:1px solid var(--line);padding-right:14px}
+.stat-grid>div:nth-child(even){padding-left:14px}
+.stat-grid .sl{color:var(--muted);font-size:.78rem;font-weight:700}
+.stat-grid .sv{margin-top:4px;font-size:1.25rem;font-weight:850;font-variant-numeric:tabular-nums}
+.stat-grid .sd{color:var(--muted);font-size:.76rem}
+.views-head{margin:20px 0 4px;font-size:.95rem;font-weight:850;color:var(--muted)}
+.drawer-panel .view{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.view .vhead{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.view .vname{font-size:1.02rem;font-weight:850}
+.view .vmeta{color:var(--muted);font-size:.8rem}
+.view p{margin:8px 0 0;line-height:1.75;font-size:.92rem}
+.view .vsrc{margin-top:6px;font-size:.85rem}
 </style>
 </head>
 <body>
@@ -176,12 +210,25 @@ let DATA=null;
 let lastDrawerTrigger=null;
 function openCard(c){
   lastDrawerTrigger=document.activeElement;
-  const views=(c.creatorViews||[]).map(v=>'<div class="view"><b>'+esc(creatorZh[v.creator]||v.creator)+'</b> <span class="badge '+esc(v.stance)+'">'+esc(stanceZh[v.stance]||v.stance)+'</span> <span class="small">'+esc(v.label)+'・'+esc(v.date)+'</span><p>'+esc(v.note)+'</p></div>').join('');
+  const order=['gooaye','yutinghao','jenny','laoyu'],dotZh={gooaye:'股',yutinghao:'皓',jenny:'珍',laoyu:'余'};
+  const byCreator={};(c.creatorViews||[]).forEach(v=>byCreator[v.creator]=v);
+  const dots=order.map(k=>{const v=byCreator[k];return '<span class="cdot '+(v?esc(v.stance):'none')+'" title="'+esc(creatorZh[k])+'">'+dotZh[k]+'</span>'}).join('');
+  const views=order.filter(k=>byCreator[k]).map(k=>{const v=byCreator[k];const ep=(DATA.episodes||[]).find(e=>e.creator===k&&e.date===v.date);
+    return '<div class="view"><span class="cdot '+esc(v.stance)+'">'+dotZh[k]+'</span><div><div class="vhead"><span class="vname">'+esc(creatorZh[k])+'</span><span class="badge '+esc(v.stance)+'">'+(v.stance==='mention'?'— 僅提及':esc(stanceZh[v.stance]||v.stance))+'</span><span class="vmeta">'+esc(v.label)+'・'+esc(String(v.date||'').slice(5).replace('-','/'))+'</span></div><p>'+esc(v.note)+'</p>'+(ep&&ep.sourceUrl?'<div class="vsrc"><a href="'+esc(ep.sourceUrl)+'" target="_blank" rel="noopener">來源</a></div>':'')+'</div></div>'}).join('');
+  const sc=Number(c.score100||0),pos=Math.max(0,Math.min(100,(sc+100)/2));
+  const dirLabel=sc>=60?'強多':sc>=20?'偏多':sc<=-60?'強空':sc<=-20?'偏空':'中性';
+  const hist=(c.history||[]).slice().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+  const firstD=hist[0]?.date,lastD=hist[hist.length-1]?.date,md=d=>d?String(d).slice(5).replace('-','/')+' 起':'—';
+  const signed2=n=>n==null?'—':(n>0?'+':'')+Number(n).toFixed(2);
   $('#drawerPanel').innerHTML='<button class="drawer-close" type="button" aria-label="關閉標的詳細資料" onclick="closeDrawer()">✕</button>'+
-    '<div class="small">'+esc(c.sector||'')+'</div><h2 class="drawer-title" id="drawer-title">'+esc(c.symbol)+' '+esc(c.name)+'</h2>'+
-    '<div class="hero-score" style="font-size:1.75rem;color:var(--ink)">'+fmt(c.close)+' <span class="'+cls(c.changePct)+'" style="font:700 .9rem system-ui">'+pct(c.changePct)+'</span></div>'+
-    '<p class="small">收盤 '+esc(c.closeDate||'—')+'・共識分數 '+(c.score100>0?'+':'')+esc(c.score100)+'・'+esc(c.creatorCount)+' 位創作者提及</p>'+
-    (views||'<p class="empty-state">尚無看法紀錄</p>');
+    '<h2 class="drawer-title" id="drawer-title" data-sym="'+esc(c.symbol)+'">'+esc(c.name)+' <span class="sym">'+esc(c.symbol)+'</span></h2>'+
+    '<span class="sector-pill">'+esc(c.sector||'')+(c.market?'・'+(c.market==='tw'?'台股':'美股'):'')+'</span>'+
+    '<div class="drawer-price"><span class="px">'+fmt(c.close)+'</span><span class="chg '+cls(c.changePct)+'">'+dirArrow(c.direction)+' '+pct(c.changePct)+'</span><span class="cdate">'+esc(String(c.closeDate||'').slice(5).replace('-','/'))+' 收盤</span></div>'+
+    '<div class="gauge-row"><span class="gauge-label">'+dirArrow(c.direction)+' '+dirLabel+'</span><div class="gauge"><i style="left:'+pos+'%"></i></div><span class="gauge-score">'+(sc>0?'+':'')+sc+'</span></div>'+
+    '<div class="tag-row"><span>'+(c.sameDirectionCount>=2?c.sameDirectionCount+' 人同向共識':'單人'+(c.direction==='bearish'?'偏空':'偏多'))+'</span><span>'+esc(c.sameDirectionCount??'—')+'/4 人同向</span><span>共提到 '+esc(c.mentionCount??'—')+' 次</span></div>'+
+    '<div class="creator-dots">'+dots+'</div>'+
+    '<div class="stat-grid"><div><div class="sl">最近提到後</div><div class="sv">—</div><div class="sd">'+md(lastD)+'</div></div><div><div class="sl">首次提到後</div><div class="sv">—</div><div class="sd">'+md(firstD)+'</div></div><div><div class="sl">近 7 天共識</div><div class="sv">'+signed2(c.consensus7)+'</div></div><div><div class="sl">近 14 天共識</div><div class="sv">'+signed2(c.consensus14)+'</div></div></div>'+
+    '<div class="views-head">四人看法</div>'+(views||'<p class="empty-state">尚無看法紀錄</p>');
   const drawer=$('#drawer');drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('#drawerPanel').focus();
 }
 function closeDrawer(){

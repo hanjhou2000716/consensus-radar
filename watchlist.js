@@ -178,13 +178,13 @@
     const panel = document.getElementById("drawerPanel");
     const title = panel && panel.querySelector("h2");
     if (!title || typeof DATA === "undefined" || !Array.isArray(DATA.cards)) return;
-    const card = DATA.cards.find((item) => title.textContent.startsWith(item.symbol + " "));
+    const card = DATA.cards.find((item) => item.symbol === title.dataset.sym) || DATA.cards.find((item) => title.textContent.startsWith(item.symbol + " "));
     if (!card) return;
     let button = panel.querySelector("#cr-watch-button");
     if (!button) {
       button = document.createElement("button");
       button.type = "button"; button.id = "cr-watch-button"; button.className = "watch-button";
-      title.insertAdjacentElement("afterend", button);
+      (panel.querySelector(".sector-pill") || title).insertAdjacentElement("afterend", button);
     }
     const canEdit = ready && (!isTelegram || Boolean(cloud && cloudReadable));
     button.textContent = symbols.has(card.symbol) ? "★ 已加入自選" : "☆ 加入自選";
