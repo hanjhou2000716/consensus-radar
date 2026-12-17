@@ -103,6 +103,43 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .disclosure-body>details.dir-detail[open]>summary::before{transform:rotate(90deg)}
 .disclosure-body>details.dir-detail>summary::after{content:none!important;display:none!important}
 @media(prefers-reduced-motion:reduce){.disclosure-body>details.dir-detail>summary::before{transition:none}}
+
+/* Muse-aligned target tabs */
+.target-tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-bottom:1px solid var(--line);margin:2px -2px 0;padding:0 2px}
+.target-tabs::-webkit-scrollbar{display:none}
+.target-tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:8px 10px;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted);font-size:.92rem;font-weight:700;cursor:pointer;white-space:nowrap}
+.target-tab svg{width:19px;height:19px;flex:0 0 auto}
+.target-tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.target-tab .tab-circle{display:inline-flex;width:24px;height:24px;align-items:center;justify-content:center;border:1.5px solid var(--line);border-radius:50%;font-size:.72rem;font-weight:800;color:var(--muted);background:var(--card)}
+.target-tab[aria-selected="true"] .tab-circle{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.target-tools{display:flex;gap:10px;margin:14px 0 6px}
+.target-search{flex:1;min-width:0;display:flex;align-items:center;gap:8px;min-height:50px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted)}
+.target-search svg{width:19px;height:19px;flex:0 0 auto}
+.target-search input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font-size:.92rem;outline:none}
+.filter-toggle{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;min-height:50px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--accent);font-size:.92rem;font-weight:800;cursor:pointer}
+.filter-toggle svg{width:18px;height:18px}
+.target-filters{display:none;gap:8px;margin:8px 0 2px}
+.target-filters.open{display:grid;grid-template-columns:1fr 1fr}
+.target-filters select{min-height:44px;padding:8px 11px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:.86rem}
+.list-head{display:flex;align-items:center;gap:10px;margin:16px 0 4px;color:var(--accent);font-size:1.05rem;font-weight:850}
+.list-head svg{width:21px;height:21px}
+.list-count{padding:2px 11px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:.76rem;font-weight:700;background:var(--card)}
+.price-updated{color:var(--muted);font-size:.86rem;margin:12px 0 0}
+.trow{display:grid;grid-template-columns:minmax(0,1fr) auto 22px;gap:4px 10px;width:100%;padding:14px 2px;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);text-align:left;cursor:pointer;align-items:center}
+.trow-name{min-width:0;font-size:1.02rem;font-weight:850;overflow-wrap:anywhere}
+.trow-name .sym{color:var(--muted);font-weight:600;font-size:.92rem;margin-left:6px}
+.trow-meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:5px}
+.creator-dot{display:inline-flex;width:27px;height:27px;align-items:center;justify-content:center;border-radius:50%;font-size:.76rem;font-weight:850;background:#e7e5df;color:#a8a49b}
+.creator-dot.bullish{background:var(--price-up);color:#fff}
+.creator-dot.bearish{background:var(--price-down);color:#fff}
+.creator-dot.neutral,.creator-dot.mention{background:var(--accent-soft);color:var(--accent)}
+.trow-dir{font-weight:850;font-size:.95rem;margin-left:4px}
+.trow-price{text-align:right;font-variant-numeric:tabular-nums}
+.trow-price .p{font-size:1.05rem;font-weight:850}
+.trow-price .c{font-size:.84rem;margin-top:3px}
+.trow-price .c .d{color:var(--muted)}
+.trow-plus{color:var(--muted);font-size:1.25rem;text-align:center}
+.sector-tab-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;width:100%;padding:13px 2px;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);text-align:left;cursor:pointer}
 </style>
 </head>
 <body>
@@ -226,7 +263,7 @@ function render(){
       '<details class="disclosure" id="sector-indices"><summary>'+cardSummary('ETF／指數動向','獨立統計')+'</summary><div class="disclosure-body"><div class="sector-list">'+sectorRows(indexSectors)+'</div></div></details></section>',
     '<section class="content-section" id="list">'+sectionHead('TARGETS','標的追蹤')+
       '<details class="disclosure" id="watch-card"><summary>'+cardSummary('我的自選','同步於此裝置')+'</summary><div class="disclosure-body"><div id="watchlistMount"></div></div></details>'+
-      '<details class="disclosure" id="all-targets"><summary>'+cardSummary('全部標的',stocks.length+' 檔標的')+'</summary><div class="disclosure-body"><div class="controls"><input id="q" type="search" aria-label="搜尋股票代號或名稱" placeholder="搜尋代號或名稱"><select id="f" aria-label="依共識方向篩選"><option value="">全部方向</option><option value="bullish">看多</option><option value="bearish">看空</option><option value="neutral">中立</option><option value="divergent">分歧</option></select><select id="sort" aria-label="標的排序"><option value="score">依分數</option><option value="recent">依最新提及</option><option value="change">依漲跌幅</option></select></div><div id="rows" class="stock-list" aria-live="polite"></div></div></details></section>',
+      '<div id="targetTabs"></div></section>',
     '<section class="content-section" id="episodes">'+sectionHead('EPISODES','節目追蹤')+episodeGroups+
       '<details class="disclosure"><summary>'+cardSummary('規則','四位創作者')+'</summary><div class="disclosure-body"><p class="small">四位創作者：股癌、游庭皓、財女珍妮、老余。共識榜至少兩位創作者方向一致才成立；分歧榜為同時出現看多與看空。近 7／14 天看法加權：看多 +1、看空 −1、中立 0、僅提及 +0.25；同一創作者同標的以最近看法為主、舊看法衰減。方向指數 −100～+100，由共識與單人方向綜合推估。</p><p class="small">老余（老余的金融筆記）：週二 20:45【老余交易夜】直播、週四 21:00 短片；週三與週五的平日更新併入。無公開逐字稿站，依 YouTube 公開章節判讀並在摘要標明，方向判讀保守。</p><p class="small">Telegram 固定週一至週五早上 10:30 發一則整理摘要（方向、重點標的、四位創作者、變化、分歧、族群）；週三股癌新集併入週四早上，老余週二直播併入週三、週四短片併入週五，內容未變也照發當日整理。</p></div></details></section>'
   ].join('');
@@ -239,19 +276,91 @@ function render(){
     target.scrollIntoView({behavior:'smooth',block:'start'});
     history.replaceState(null,'',link.getAttribute('href'));
   }));
+  const ICONS={
+    consensus:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5S13.9 16 14.5 19"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.6c2.3.2 3.6 1.6 4 4"/></svg>',
+    divergent:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8 20h8M12 6H5m7 0h7"/><path d="M5 6l-2.2 5a3.4 3.4 0 0 0 4.4 0L5 6Zm14 0l-2.2 5a3.4 3.4 0 0 0 4.4 0L19 6Z"/></svg>',
+    sectors:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 4 8.5 4.2L12 12.4 3.5 8.2 12 4Z"/><path d="m4.5 12.4 7.5 3.7 7.5-3.7"/><path d="m4.5 16.4 7.5 3.7 7.5-3.7"/></svg>',
+    verify:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 14 5l2.4-.4.7 2.3 2.2 1-1 2.2 1 2.2-2.2 1-.7 2.3L14 15.2l-2 1.5-2-1.5-2.4.4-.7-2.3-2.2-1 1-2.2-1-2.2 2.2-1 .7-2.3L10 5l2-1.5Z" transform="translate(0 1.6) scale(.92)"/><path d="m9 11.6 2.1 2.1 3.9-4"/></svg>',
+    search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>',
+    filter:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M5 7h9M18 7h1M5 12h3M12 12h7M5 17h11M20 17h-1"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="17" r="2"/></svg>'};
+  const creatorShort={gooaye:'股',yutinghao:'皓',jenny:'珍',laoyu:'余'};
+  const tabDefs=[
+    {key:'consensus',label:'共識榜',icon:ICONS.consensus},
+    {key:'divergent',label:'分歧榜',icon:ICONS.divergent},
+    {key:'sectors',label:'族群',icon:ICONS.sectors},
+    {key:'verify',label:'驗證',icon:ICONS.verify},
+    ...['gooaye','yutinghao','jenny','laoyu'].map(k=>({key:'creator:'+k,label:creatorZh[k],circle:creatorShort[k]}))];
+  let activeTab='consensus';
+  const dirLabel100=n=>n>=60?'強多':n>=20?'偏多':n>-20?'中性':n>-60?'偏空':'強空';
+  const creatorDots=c=>['gooaye','yutinghao','jenny','laoyu'].map(k=>{
+    const v=(c.creatorViews||[]).find(x=>x.creator===k);
+    return '<span class="creator-dot '+(v?esc(v.stance):'')+'" title="'+esc(creatorZh[k]+(v?'：'+(stanceZh[v.stance]||v.stance):'：未提及'))+'">'+creatorShort[k]+'</span>';
+  }).join('');
+  const trow=c=>'<button type="button" class="trow" data-sym="'+esc(c.symbol)+'" aria-label="'+esc(c.name+' '+c.symbol+'，'+dirLabel100(c.score100??0)+' '+signed(c.score100)+'，價格 '+fmt(c.close)+'，漲跌 '+pct(c.changePct)+'，點看詳情')+'">'
+    +'<span><span class="trow-name">'+esc(c.name)+'<span class="sym">'+esc(c.symbol)+'</span></span>'
+    +'<span class="trow-meta">'+creatorDots(c)+'<span class="trow-dir">'+dirArrow(c.direction)+' '+dirLabel100(c.score100??0)+' '+signed(c.score100)+'</span></span></span>'
+    +'<span class="trow-price"><span class="p">'+fmt(c.close)+'</span><div class="c"><span class="'+cls(c.changePct)+'">'+pct(c.changePct)+'</span> <span class="d">'+esc((c.closeDate||'').slice(5).replace('-','/'))+'</span></div></span>'
+    +'<span class="trow-plus" aria-hidden="true">+</span></button>';
+  const tabList=key=>{
+    const cards=d.cards||[];
+    if(key==='consensus')return cards.filter(c=>{const v=c.creatorViews||[];return v.filter(x=>x.stance==='bullish').length>=2||v.filter(x=>x.stance==='bearish').length>=2});
+    if(key==='divergent')return divergent;
+    if(key.startsWith('creator:')){const k=key.slice(8);return cards.filter(c=>(c.creatorViews||[]).some(v=>v.creator===k));}
+    return cards;
+  };
+  const mount=$('#targetTabs');
+  mount.innerHTML='<p class="price-updated">股價更新於 '+esc(updated.replace('-','月').replace('-','日 ').slice(5))+'</p>'
+    +'<div class="target-tabs" role="tablist" aria-label="標的檢視">'+tabDefs.map(t=>'<button type="button" role="tab" class="target-tab" data-tab="'+t.key+'" aria-selected="'+(t.key===activeTab)+'">'+(t.circle?'<span class="tab-circle">'+t.circle+'</span>':t.icon)+t.label+'</button>').join('')+'</div>'
+    +'<div class="target-tools"><label class="target-search">'+ICONS.search+'<input id="q" type="search" aria-label="搜尋代號或名稱" placeholder="搜尋代號或名稱，如 0050"></label>'
+    +'<button type="button" class="filter-toggle" id="filterToggle" aria-expanded="false">'+ICONS.filter+'篩選 <span aria-hidden="true">+</span></button></div>'
+    +'<div class="target-filters" id="targetFilters"><select id="f" aria-label="依共識方向篩選"><option value="">全部方向</option><option value="bullish">看多</option><option value="bearish">看空</option><option value="neutral">中立</option></select>'
+    +'<select id="sort" aria-label="標的排序"><option value="score">依分數</option><option value="recent">依最新提及</option><option value="change">依漲跌幅</option></select></div>'
+    +'<div id="rows" aria-live="polite"></div>';
   const draw=()=>{
     const q=$('#q').value.trim().toLowerCase(),f=$('#f').value,sort=$('#sort').value;
-    let list=(d.cards||[]).filter(c=>{
+    const def=tabDefs.find(t=>t.key===activeTab);
+    let head='',body='';
+    if(activeTab==='sectors'&&!q){
+      const list=allSectors.slice().sort((a,b)=>(b.score14??0)-(a.score14??0));
+      head='<div class="list-head">'+ICONS.sectors+'族群<span class="list-count">'+list.length+' 個族群</span></div>';
+      body=list.map(s2=>'<button type="button" class="sector-tab-row" data-sector="'+esc(s2.sector)+'"><span class="sector-name">'+esc(s2.sector)+'</span><span class="sector-count">'+esc(s2.tickerCount??sectorMembers(s2.sector).length)+' 檔</span><span class="sector-score '+scoreClass(s2.score100)+'">'+signed(s2.score100)+'</span></button>').join('');
+      $('#rows').innerHTML=head+body;
+      document.querySelectorAll('[data-sector]').forEach(el=>el.onclick=()=>{
+        const sec=document.querySelector('#sectors');if(sec)sec.scrollIntoView({behavior:'smooth'});
+        document.querySelectorAll('.sector-item').forEach(it=>{if(it.querySelector('.sector-name')?.textContent===el.dataset.sector)it.open=true;});
+      });
+      return;
+    }
+    if(activeTab==='verify'&&!q){
+      head='<div class="list-head">'+ICONS.verify+'驗證</div>';
+      body='<p class="empty-state">方向指數每日記錄、樣本累積中，驗證圖表與統計在上方「方向指數驗證」。</p><button type="button" class="filter-toggle" id="goVerify">看方向指數驗證</button>';
+      $('#rows').innerHTML=head+body;
+      const gv=$('#goVerify');if(gv)gv.onclick=()=>document.querySelector('#direction-verify')?.scrollIntoView({behavior:'smooth'});
+      return;
+    }
+    let list=q?(d.cards||[]):tabList(activeTab);
+    list=list.filter(c=>{
       if(q&&!(String(c.symbol||'').toLowerCase().includes(q)||String(c.name||'').toLowerCase().includes(q)))return false;
-      if(f==='divergent')return divergent.includes(c);
       if(f&&c.direction!==f)return false;
       return true;
-    });
+    }).slice();
     list.sort((a,b)=>sort==='recent'?String(b.latestDate||'').localeCompare(String(a.latestDate||'')):sort==='change'?(b.changePct??-999)-(a.changePct??-999):(b.score100??0)-(a.score100??0));
-    $('#rows').innerHTML=list.map(c=>'<button type="button" class="row" data-sym="'+esc(c.symbol)+'" aria-label="'+esc(c.symbol+' '+c.name+'，收盤 '+fmt(c.close)+'，漲跌 '+pct(c.changePct)+'，共識分數 '+signed(c.score100))+'"><span class="sym">'+dirArrow(c.direction)+' '+esc(c.symbol)+'</span><span class="nm">'+esc(c.name)+'・'+esc(c.sector||'')+'</span><span>'+fmt(c.close)+'</span><span class="'+cls(c.changePct)+'">'+pct(c.changePct)+'</span><span class="badge '+esc(c.direction)+'">'+signed(c.score100)+'</span></button>').join('')||'<p class="empty-state">沒有符合的標的，請調整搜尋或篩選條件。</p>';
+    head='<div class="list-head">'+(def.circle?'<span class="tab-circle" style="display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;border:1.5px solid var(--line);border-radius:50%;font-size:.76rem">'+def.circle+'</span>':def.icon)+(q?'搜尋結果':def.label)+'<span class="list-count">'+list.length+' 檔</span></div>';
+    body=list.map(trow).join('')||'<p class="empty-state">目前沒有符合的標的。</p>';
+    $('#rows').innerHTML=head+body;
     bindRows();
   };
   const bindRows=()=>document.querySelectorAll('[data-sym]').forEach(el=>el.onclick=()=>{const c=d.cards.find(x=>x.symbol===el.dataset.sym);if(c)openCard(c)});
+  mount.querySelectorAll('.target-tab').forEach(btn=>btn.onclick=()=>{
+    activeTab=btn.dataset.tab;
+    mount.querySelectorAll('.target-tab').forEach(b=>b.setAttribute('aria-selected',String(b===btn)));
+    btn.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});
+    draw();
+  });
+  $('#filterToggle').onclick=()=>{
+    const box=$('#targetFilters'),open=box.classList.toggle('open');
+    $('#filterToggle').setAttribute('aria-expanded',String(open));
+  };
   ['q','f','sort'].forEach(id=>$('#'+id).addEventListener('input',draw));
   draw();bindRows();initDirection();
 
