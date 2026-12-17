@@ -1,0 +1,1 @@
+{"note":"共識方向指數每日記錄點。2026-12-13 起回填（12/14 取當日最後值 +30），之後每日同步 data.json 時 append 當日 overview.directionScore／asOf；頁面也會自動合併 data.json 當日點去重。","points":[{"date":"2026-12-13","score":33},{"date":"2026-12-14","score":30},{"date":"2026-12-15","score":23},{"date":"2026-12-16","score":19},{"date":"2026-12-17","score":25}]}
