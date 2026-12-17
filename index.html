@@ -54,6 +54,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .brand-lockup .brand-divider{height:1.3em}
 .brand-header .detector-return{padding:6px clamp(7px,2.3vw,15px);font-size:clamp(11px,3.2vw,14px);min-height:44px;border-radius:14px;white-space:nowrap}
 @media(max-width:360px){.brand-lockup{gap:.4em;font-size:clamp(13px,4.55vw,16.5px)}}
+
+/* Sector accordion: expand to member stocks/ETFs */
+.sector-list>details.sector-item{margin:0;padding:0}
+.sector-list>details.sector-item>summary.sector-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto 18px;align-items:center;gap:10px;min-height:44px;padding:8px 11px;cursor:pointer}
+.sector-list>details.sector-item>summary.sector-row::before{content:none!important;display:none!important}
+.sector-list>details.sector-item>summary.sector-row::after{content:"";justify-self:end;width:7px;height:7px;border-right:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(45deg) translateY(-2px);transition:transform .2s ease}
+.sector-list>details.sector-item[open]>summary.sector-row{border-color:var(--accent)}
+.sector-list>details.sector-item[open]>summary.sector-row::after{transform:rotate(225deg) translate(-1px,-1px)}
+.sector-members{display:grid;gap:6px;padding:7px 0 2px 10px}
+.sector-members .row{padding:9px 10px;font-size:.8rem}
+.sector-members .row .nm{overflow-wrap:anywhere}
+@media(max-width:680px){.sector-members{padding-left:4px}.sector-members .row{display:grid;grid-template-columns:minmax(64px,auto) minmax(0,1fr) auto;grid-template-areas:"symbol name score" "price change score";align-items:center;gap:3px 8px;min-height:58px}.sector-members .row .sym{grid-area:symbol;min-width:0;font-size:.77rem}.sector-members .row .nm{grid-area:name;font-size:.72rem;line-height:1.35}.sector-members .row>span:nth-child(3){grid-area:price;justify-self:start;font-size:.7rem;font-variant-numeric:tabular-nums;white-space:nowrap}.sector-members .row>span:nth-child(4){grid-area:change;justify-self:end;font-size:.7rem;font-variant-numeric:tabular-nums;white-space:nowrap}.sector-members .row .badge{grid-area:score;justify-self:end}}
+@media(prefers-reduced-motion:reduce){.sector-list>details.sector-item>summary.sector-row::after{transition:none}}
 </style>
 </head>
 <body>
@@ -141,7 +154,10 @@ function render(){
   }).join('');
   const sectionHead=(eyebrow,title,meta='')=>'<header class="section-heading"><div><p class="eyebrow">'+eyebrow+'</p><h2>'+title+'</h2></div>'+(meta?'<span class="section-heading-meta">'+meta+'</span>':'')+'</header>';
   const cardSummary=(title,meta='')=>'<span class="card-title">'+title+'</span>'+(meta?'<span class="card-meta">'+meta+'</span>':'');
-  const sectorRows=list=>list.slice().sort((a,b)=>(b.score14??0)-(a.score14??0)).map(s=>'<div class="sector-row"><span class="sector-name">'+esc(s.sector)+'</span><span class="sector-count">'+esc(s.tickerCount??'—')+' 檔</span><span class="sector-score '+scoreClass(s.score100)+'">'+signed(s.score100)+'</span></div>').join('')||'<p class="empty-state">目前沒有可用族群資料。</p>';
+  const normSector=v=>String(v||'').replace(/／/g,'/');
+  const dirZh={bullish:'偏多',bearish:'偏空',neutral:'中立',mention:'提及'};
+  const sectorMembers=sector=>(d.cards||[]).filter(c=>normSector(c.sector)===normSector(sector)).slice().sort((a,b)=>(b.score100??-999)-(a.score100??-999));
+  const sectorRows=list=>list.slice().sort((a,b)=>(b.score14??0)-(a.score14??0)).map(s=>{const members=sectorMembers(s.sector);const rows=members.map(c=>'<button type="button" class="row" data-sym="'+esc(c.symbol)+'" aria-label="'+esc(c.symbol+' '+c.name+'，'+(dirZh[c.direction]||'中立')+'，收盤 '+fmt(c.close)+'，漲跌 '+pct(c.changePct)+'，共識分數 '+signed(c.score100))+'"><span class="sym">'+dirArrow(c.direction)+' '+esc(c.symbol)+'</span><span class="nm">'+esc(c.name)+'・'+esc(dirZh[c.direction]||'中立')+'</span><span>'+fmt(c.close)+'</span><span class="'+cls(c.changePct)+'">'+pct(c.changePct)+'</span><span class="badge '+esc(c.direction)+'">'+signed(c.score100)+'</span></button>').join('');return '<details class="sector-item"><summary class="sector-row" aria-label="'+esc(s.sector)+'，'+esc(s.tickerCount??members.length)+' 檔，點開看對應標的"><span class="sector-name">'+esc(s.sector)+'</span><span class="sector-count">'+esc(s.tickerCount??members.length)+' 檔</span><span class="sector-score '+scoreClass(s.score100)+'">'+signed(s.score100)+'</span></summary><div class="sector-members">'+(rows||'<p class="empty-state">目前沒有對應標的資料。</p>')+'</div></details>'}).join('')||'<p class="empty-state">目前沒有可用族群資料。</p>';
   $('#app').innerHTML=[
     '<section class="hero-panel" id="overview" aria-labelledby="app-title"><p class="hero-kicker">Consensus Radar</p><h1 id="app-title">共識雷達</h1><p class="hero-subtitle">財經創作者觀點追蹤</p>',
     '<div class="hero-score-row"><div class="hero-score">'+signed(score)+'</div><div class="hero-score-meta"><span class="hero-score-label">共識方向指數</span><span class="direction-label '+sentiment+'">'+esc(o.directionLabel||'中性')+'</span></div></div>',
