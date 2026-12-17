@@ -180,11 +180,11 @@ function render(){
       '<details class="disclosure" id="highlight-targets" open><summary>'+cardSummary('重點標的','TOP 5')+'</summary><div class="disclosure-body target-grid">'+targetRows+'</div></details>'+
       '<details class="disclosure" id="creators" open><summary>'+cardSummary('三位創作者看法','更新至 '+esc((d.meta?.updatedAt||'').slice(5,10).replace('-','/')))+'</summary><div class="disclosure-body creator-grid">'+(creatorCards||'<p class="empty-state">目前沒有創作者摘要。</p>')+'</div></details>'+
       '<details class="disclosure" id="direction-verify" open><summary>'+cardSummary('方向指數驗證','每日記錄・樣本累積中')+'</summary><div class="disclosure-body">'+
-      '<div class="dir-controls"><span class="dir-group" role="group" aria-label="大盤選擇"><button type="button" data-dir-market="twii" aria-pressed="true">台股加權</button><button type="button" data-dir-market="dji" aria-pressed="false">道瓊</button></span>'+
-      '<span class="dir-group" role="group" aria-label="區間選擇"><button type="button" data-dir-range="7" aria-pressed="true">週線</button><button type="button" data-dir-range="30" aria-pressed="false">月線</button></span></div>'+
-      '<p class="dir-legend"><span><i style="background:#c77b43"></i>共識方向分數（左軸 −100～+100）</span><span id="dirMarketLegend"><i style="background:#244967"></i>台股加權（右軸，區間漲跌 %）</span></p>'+
+      '<div class="dir-controls"><span class="dir-group" role="group" aria-label="大盤選擇"><button type="button" data-dir-market="twii" aria-pressed="true">台股加權</button><button type="button" data-dir-market="ixic" aria-pressed="false">那斯達克</button></span>'+
+      '<span class="dir-group" role="group" aria-label="均線顯示"><button type="button" data-dir-ma="5" aria-pressed="true">週線</button><button type="button" data-dir-ma="20" aria-pressed="true">月線</button></span></div>'+
+      '<p class="dir-legend"><span><i style="background:#c77b43"></i>共識方向分數（左軸 −100～+100）</span><span id="dirMaLegend"></span><span id="dirMarketLegend"><i style="background:#244967"></i>台股加權（右軸，區間漲跌 %）</span></p>'+
       '<div id="dirChart"><p class="empty-state">方向指數歷史載入中…</p></div><p class="dir-tip" id="dirTip" aria-live="polite"></p><p class="dir-stats" id="dirStats"></p>'+
-      '<p class="dir-note">方向分數自 2026-12-13 起每日記錄（12/14 取當日最後值），之後每日同步自動累積；大盤為公開日線收盤、正規化為區間漲跌。樣本累積中，僅供印證參考、非投資建議。</p>'+
+      '<p class="dir-note">方向分數自 2026-12-13 起每日記錄一點（12/14 取當日最後值），之後每日同步自動累積；週線＝5 日移動平均、月線＝20 日移動平均，方向與大盤各一組，和股票均線一樣。樣本累積中，僅供印證參考、非投資建議。</p>'+
       '</div></details></section>',
     '<section class="content-section" id="sectors">'+sectionHead('SECTORS','族群動向','近 14 日')+
       '<details class="disclosure" id="sector-stocks"><summary>'+cardSummary('個股族群趨勢','標準化分數')+'</summary><div class="disclosure-body"><p class="section-note">ETF／指數獨立列示。族群分數沿用原有共識計算。</p><div class="sector-list">'+sectorRows(equitySectors)+'</div></div></details>'+
@@ -223,12 +223,17 @@ function render(){
   if(typeof window.refreshNetworkStatus==='function')window.refreshNetworkStatus();
 }
 /* Direction index verification: daily points vs market */
-let DIRPOINTS=[],DIRSTATE={market:'twii',range:7};
+let DIRPOINTS=[],DIRSTATE={market:'twii',ma5:true,ma20:true};
 const MARKETCACHE={};
-const DIRMARKETS={twii:{label:'台股加權',yahoo:'%5ETWII',stooq:'%5Etwii'},dji:{label:'道瓊',yahoo:'%5EDJI',stooq:'%5Edji'}};
+const DIRMARKETS={twii:{label:'台股加權',yahoo:'%5ETWII',stooq:'%5Etwii'},ixic:{label:'那斯達克',yahoo:'%5EIXIC',stooq:'%5Eixic'}};
 async function fetchMarketSeries(key){
   if(MARKETCACHE[key])return MARKETCACHE[key];
   const m=DIRMARKETS[key];
+  try{
+    const r=await fetch('market-history.json?t='+Date.now());
+    if(r.ok){const j=await r.json(),pts=(j.series?.[key]||[]).filter(p=>p.date&&Number.isFinite(p.close));
+      if(pts.length>2){MARKETCACHE[key]=pts;return pts;}}
+  }catch(e){}
   for(const host of['query1','query2']){
     try{
       const r=await fetch('https://'+host+'.finance.yahoo.com/v8/finance/chart/'+m.yahoo+'?range=3mo&interval=1d');
@@ -249,6 +254,7 @@ async function fetchMarketSeries(key){
   }catch(e){}
   MARKETCACHE[key]=null;return null;
 }
+function movingAvg(vals,n){return vals.map((v,i)=>{if(i<n-1)return null;let sum=0;for(let k=i-n+1;k<=i;k++)sum+=vals[k];return sum/n;});}
 function pearson(xs,ys){
   const n=xs.length;if(n<3)return null;
   const mx=xs.reduce((a,b)=>a+b,0)/n,my=ys.reduce((a,b)=>a+b,0)/n;
@@ -259,12 +265,13 @@ function pearson(xs,ys){
 async function drawDirection(){
   const box=$('#dirChart');if(!box)return;
   const mkt=DIRMARKETS[DIRSTATE.market];
-  const legend=$('#dirMarketLegend');if(legend)legend.innerHTML='<i style="background:#244967"></i>'+mkt.label+'（右軸，區間漲跌 %）';
+  const legend=$('#dirMarketLegend');if(legend)legend.innerHTML='<i style="background:#244967"></i>'+mkt.label+'（右軸，區間漲跌 %，含同色虛線均線）';
+  const maLegend=$('#dirMaLegend');
+  if(maLegend)maLegend.innerHTML='<span><i style="background:repeating-linear-gradient(90deg,#e0a458 0 5px,transparent 5px 9px)"></i>週線（5日均）</span> <span><i style="background:repeating-linear-gradient(90deg,#8a5a2b 0 5px,transparent 5px 9px)"></i>'+(DIRPOINTS.length>=20?'月線（20日均）':'月線累積中（'+DIRPOINTS.length+'/20）')+'</span>';
   if(!DIRPOINTS.length){box.innerHTML='<p class="empty-state">尚無方向指數歷史點。</p>';return;}
   const latest=DIRPOINTS[DIRPOINTS.length-1].date;
-  const start=new Date(latest+'T00:00:00Z');start.setUTCDate(start.getUTCDate()-(DIRSTATE.range-1));
-  const startStr=start.toISOString().slice(0,10);
-  const pts=DIRPOINTS.filter(p=>p.date>=startStr);
+  const pts=DIRPOINTS;
+  const startStr=pts[0].date;
   const series=await fetchMarketSeries(DIRSTATE.market);
   const mpts=series?series.filter(p=>p.date>=startStr&&p.date<=latest):[];
   const W=640,H=300,L=38,R=48,T=14,B=30;
@@ -290,7 +297,23 @@ async function drawDirection(){
     for(const v of[mktLo,(mktLo+mktHi)/2,mktHi]){
       svg+='<text x="'+(W-R+5)+'" y="'+(yMkt(v)+4)+'" font-size="11" fill="#244967">'+(v>0?'+':'')+v.toFixed(1)+'%</text>';
     }
+    const fullPct=series.map(p=>(p.close/base-1)*100);
+    const idx0=series.findIndex(p=>p.date===mpts[0].date);
+    for(const [n,on,col] of [[5,DIRSTATE.ma5,'#7d9db5'],[20,DIRSTATE.ma20,'#b3c6d4']]){
+      if(!on)continue;
+      const ma=movingAvg(fullPct,n);
+      const line=mpts.map((p,i)=>ma[idx0+i]==null?null:x(p.date).toFixed(1)+','+yMkt(ma[idx0+i]).toFixed(1)).filter(Boolean);
+      if(line.length>1)svg+='<polyline fill="none" stroke="'+col+'" stroke-width="1.8" stroke-dasharray="5 4" stroke-linejoin="round" points="'+line.join(' ')+'"/>';
+      else if(line.length===1){const c=line[0].split(',');svg+='<circle cx="'+c[0]+'" cy="'+c[1]+'" r="3.5" fill="'+col+'"/>';}
+    }
     svg+='<polyline fill="none" stroke="#244967" stroke-width="2.5" stroke-linejoin="round" points="'+mktNorm.map(p=>x(p.date).toFixed(1)+','+yMkt(p.pct).toFixed(1)).join(' ')+'"/>';
+  }
+  for(const [n,on,col] of [[5,DIRSTATE.ma5,'#e0a458'],[20,DIRSTATE.ma20,'#8a5a2b']]){
+    if(!on)continue;
+    const ma=movingAvg(pts.map(p=>p.score),n);
+    const line=pts.map((p,i)=>ma[i]==null?null:x(p.date).toFixed(1)+','+yScore(ma[i]).toFixed(1)).filter(Boolean);
+    if(line.length>1)svg+='<polyline fill="none" stroke="'+col+'" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" points="'+line.join(' ')+'"/>';
+    else if(line.length===1){const c=line[0].split(',');svg+='<circle cx="'+c[0]+'" cy="'+c[1]+'" r="4" fill="'+col+'" stroke="#fff" stroke-width="1.5"><title>'+(n===5?'週線（5日均）':'月線（20日均）')+' '+ma[ma.length-1].toFixed(1)+'</title></circle>';}
   }
   if(pts.length>1)svg+='<polyline fill="none" stroke="#c77b43" stroke-width="2.5" stroke-linejoin="round" points="'+pts.map(p=>x(p.date).toFixed(1)+','+yScore(p.score).toFixed(1)).join(' ')+'"/>';
   const mktOn=date=>{if(!series)return null;let best=null;for(const p of series){if(p.date<=date)best=p;else break;}return best;};
@@ -299,7 +322,8 @@ async function drawDirection(){
     const tip=p.date.slice(5).replace('-','/')+' 方向 '+(p.score>0?'+':'')+p.score+(mp?'｜'+mkt.label+' '+fmt(mp.close,0)+'（'+mp.date.slice(5).replace('-','/')+'）':'');
     svg+='<circle cx="'+x(p.date).toFixed(1)+'" cy="'+yScore(p.score).toFixed(1)+'" r="5" fill="#c77b43" stroke="#fff" stroke-width="2" data-dir-tip="'+esc(tip)+'" tabindex="0"><title>'+esc(tip)+'</title></circle>';
   }
-  const tickDates=[...new Set([startStr,...pts.map(p=>p.date),latest])];
+  let tickDates=[...new Set(pts.map(p=>p.date))];
+  if(tickDates.length>8){const step=Math.ceil(tickDates.length/8);tickDates=tickDates.filter((d,i)=>i%step===0||i===tickDates.length-1);}
   for(const d of tickDates)svg+='<text x="'+x(d).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" fill="#69737c">'+d.slice(5).replace('-','/')+'</text>';
   svg+='</svg>';
   box.innerHTML=svg+(series?'':'<p class="dir-note">'+mkt.label+'歷史暫時抓不到，先顯示方向分數線；稍後重新整理會再試。</p>');
@@ -337,9 +361,10 @@ async function initDirection(){
     document.querySelectorAll('[data-dir-market]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
     drawDirection();
   });
-  document.querySelectorAll('[data-dir-range]').forEach(b=>b.onclick=()=>{
-    DIRSTATE.range=Number(b.dataset.dirRange);
-    document.querySelectorAll('[data-dir-range]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  document.querySelectorAll('[data-dir-ma]').forEach(b=>b.onclick=()=>{
+    const n=Number(b.dataset.dirMa);
+    if(n===5)DIRSTATE.ma5=!DIRSTATE.ma5;else DIRSTATE.ma20=!DIRSTATE.ma20;
+    b.setAttribute('aria-pressed',String(n===5?DIRSTATE.ma5:DIRSTATE.ma20));
     drawDirection();
   });
   drawDirection();
