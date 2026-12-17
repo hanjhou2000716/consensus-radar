@@ -119,9 +119,72 @@ def stance_changes(previous: dict[str, Any], current: dict[str, Any]) -> list[st
     return [text for _, text in changes[:2]]
 
 
+_STANCE_ZH = {"bullish": "看多", "bearish": "看空", "neutral": "中立", "mention": "僅提及"}
+_STRENGTH_ZH = {"strong": "強", "medium": "中", "weak": "弱"}
+_CREATOR_SHORT = {"yutinghao": "游庭皓", "jenny": "財女珍妮", "gooaye": "股癌", "laoyu": "老余"}
+
+
+def _latest_views(card: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    latest: dict[str, dict[str, Any]] = {}
+    for view in card.get("creatorViews", []):
+        creator = str(view.get("creator", ""))
+        old = latest.get(creator)
+        if old is None or str(view.get("date", "")) >= str(old.get("date", "")):
+            latest[creator] = view
+    return latest
+
+
+def _creator_symbols(data: dict[str, Any], key: str) -> str:
+    """Top directional symbols for one creator, e.g. AVGO 看多・中、CRWV 看空・強."""
+    ranked = []
+    for card in data.get("cards", []):
+        view = _latest_views(card).get(key)
+        if not view or view.get("stance") not in {"bullish", "bearish"}:
+            continue
+        weight = {"strong": 3, "medium": 2, "weak": 1}.get(str(view.get("strength")), 0)
+        ranked.append((weight, str(view.get("date", "")), str(card.get("symbol", "")),
+                       f"{card.get('symbol')} {_STANCE_ZH[view['stance']]}・{_STRENGTH_ZH.get(str(view.get('strength')), '中')}"))
+    ranked.sort(reverse=True)
+    return "、".join(item[3] for item in ranked[:3])
+
+
+def _consensus_board(data: dict[str, Any]) -> str:
+    rows = []
+    for card in data.get("cards", []):
+        if (card.get("sameDirectionCount") or 0) < 2 or card.get("direction") not in {"bullish", "bearish"}:
+            continue
+        names = [_CREATOR_SHORT.get(k, k) for k in CREATOR_ORDER
+                 if _latest_views(card).get(k, {}).get("stance") == card.get("direction")]
+        score = card.get("score100")
+        score_text = f"{int(score):+d}" if isinstance(score, (int, float)) else "—"
+        label = "強多" if card["direction"] == "bullish" and isinstance(score, (int, float)) and score >= 50 else \
+            "偏多" if card["direction"] == "bullish" else \
+            "強空" if isinstance(score, (int, float)) and score <= -50 else "偏空"
+        rows.append((abs(score) if isinstance(score, (int, float)) else 0,
+                     f"{card.get('symbol')} {label} {score_text}（{'＋'.join(names)}同向{_STANCE_ZH[card['direction']]}）"))
+    rows.sort(reverse=True)
+    return "；".join(text for _, text in rows[:3]) or "目前無至少兩人同向的共識標的"
+
+
+def _tomorrow_watch(data: dict[str, Any]) -> str:
+    from datetime import date as _date
+    raw = str(data.get("overview", {}).get("asOf") or "")[:10]
+    try:
+        weekday = _date.fromisoformat(raw).weekday()
+    except ValueError:
+        return "游庭皓、財女珍妮平日節目"
+    return {
+        0: "老余週二晚直播、游庭皓與財女珍妮平日節目",
+        1: "老余直播併入明日、股癌週三新集",
+        2: "股癌新集併入明日、老余週四短片",
+        3: "老余短片併入明日、股癌週六新集",
+        4: "股癌週六新集併入週一",
+    }.get(weekday, "股癌週六新集併入週一")
+
+
 def render_message(previous: dict[str, Any], current: dict[str, Any],
                    selected_episodes: set[str] | None = None, daily: bool = False) -> str:
-    """Render one short, source-linked Consensus Radar digest."""
+    """Render the full Consensus Radar digest (user-approved 2026-12-17)."""
     overview = current.get("overview", {})
     creators = {c.get("creator"): c for c in current.get("creators", [])}
     eps = current.get("episodes", [])
@@ -131,67 +194,64 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
     new_eps = [e for e in eps if episode_ids({"episodes": [e]}) & new_ids]
     included = {e.get("creator") for e in new_eps}
     if daily:
-        # Fixed weekday digest always carries all four creator briefs.
         included = {key for key in CREATOR_ORDER if key in creators}
     elif not new_eps:
         old = {c.get("creator"): c for c in previous.get("creators", [])}
         included = {key for key, c in creators.items() if c != old.get(key)}
     date = _date_label(current)
-    lines = [f"📡 <b>Consensus Radar｜{html.escape(date)}</b>"]
+    lines = [f"📡 <b>Consensus Radar｜{html.escape(date)} 10:30</b>"]
     score = overview.get("directionScore")
     label = overview.get("directionLabel")
     score_text = f"{int(score):+d}" if isinstance(score, (int, float)) else "資料不足"
     direction = html.escape(str(label)) if label else "資料不足"
-    lines.append(f"🧭 方向 <b>{score_text} {direction}</b>")
+    prev_overview = previous.get("overview", {})
+    old_score = prev_overview.get("directionScore")
+    yesterday = ""
+    if (isinstance(score, (int, float)) and isinstance(old_score, (int, float))
+            and prev_overview.get("asOf") != overview.get("asOf")):
+        yesterday = f"（昨 {int(old_score):+d}）"
+    lines.append(f"🧭 方向 <b>{score_text} {direction}</b>{yesterday}")
     top = overview.get("topTargets", [])[:3]
-    targets = "・".join(
-        f"{html.escape(str(item.get('symbol', '—')))} {_stance_icon(str(item.get('direction', 'neutral')))}"
-        for item in top
-    )
-    lines[-1] += f"｜🏆 {targets or '尚無重點標的'}"
-    lines.append("")
+    targets = "、".join(html.escape(str(item.get("symbol", "—"))) for item in top)
+    lines.append(f"🏆 重點：{targets or '尚無重點標的'}")
     for key in CREATOR_ORDER:
         creator = creators.get(key)
         if not creator or key not in included:
             continue
-        brief = str(creator.get("telegramBrief") or creator.get("oneLiner") or "").strip()
-        brief = " ".join(brief.split())
+        brief = " ".join(str(creator.get("telegramBrief") or creator.get("oneLiner") or "").split())
         if not brief:
             brief = "目前沒有可核對的最新摘要。"
+        stance = str(creator.get("stanceLabel") or "").strip()
         latest = str(creator.get("latestDate") or "")
         has_new = any(e.get("creator") == key and episode_ids({"episodes": [e]}).issubset(new_ids)
                       for e in eps)
-        prefix = ""
-        if latest and not has_new:
-            prefix = f"（{latest[5:7]}/{latest[8:10]}）"
-        lines.append(f"{CREATOR_LABELS[key]}{prefix}：{html.escape(brief)}")
-    delta = None
-    old_score = previous.get("overview", {}).get("directionScore")
-    if isinstance(score, (int, float)) and isinstance(old_score, (int, float)):
-        delta = f"{int(old_score):+d}→{int(score):+d}"
+        prefix = f"（{latest[5:7]}/{latest[8:10]}）" if latest and not has_new and not daily else ""
+        symbols = _creator_symbols(current, key)
+        lines.append("")
+        lines.append(f"{CREATOR_LABELS[key]}{prefix}：{html.escape(stance + '。' if stance else '')}{html.escape(brief)}")
+        if symbols:
+            lines.append(f"　標的：{html.escape(symbols)}")
     changes = []
-    if delta:
-        changes.append(f"方向 {delta}")
-    if new_eps:
-        labels = []
-        for e in new_eps[:2]:
-            name = next((c.get("name") for c in current.get("creators", [])
-                         if c.get("creator") == e.get("creator")), e.get("creator", "新節目"))
-            labels.append(f"{name} {e.get('label') or e.get('date')}")
-        changes.append("新增 " + "、".join(labels))
+    if yesterday:
+        changes.append(f"方向 {int(old_score):+d}→{int(score):+d}")
     stance_updates = stance_changes(previous, current)
     if stance_updates:
-        changes.append("觀點 " + "、".join(stance_updates))
-    if changes:
-        lines += ["", "🔄 " + "；".join(changes)]
+        changes.append("、".join(stance_updates))
+    lines += ["", "🔄 方向變化：" + html.escape("；".join(changes) if changes else "無明顯變化")]
+    lines.append(f"🎯 共識榜：{html.escape(_consensus_board(current))}")
     conflicts = disagreements(current)
     conflict_text = "、".join(f"{symbol}｜{desc}" for symbol, desc in conflicts[:2]) if conflicts else "無明顯分歧"
     lines.append(f"⚖️ 分歧：{html.escape(conflict_text)}")
     strongest, weakest = _sector_pair(current)
-    lines.append(f"📊 族群：{html.escape(strongest)} 💪・{html.escape(weakest)} 📉")
+    lines.append(f"📊 族群：{html.escape(strongest)}最強 💪｜{html.escape(weakest)}最弱 📉")
+    lines.append(f"📌 明日看：{html.escape(_tomorrow_watch(current))}")
     source_eps = new_eps or [e for e in eps if e.get("creator") in included][:3]
     sources = []
+    seen_creators = set()
     for e in source_eps:
+        if e.get("creator") in seen_creators:
+            continue
+        seen_creators.add(e.get("creator"))
         url = str(e.get("sourceUrl") or "")
         if url.startswith("https://"):
             label = next((c.get("name") for c in current.get("creators", [])
