@@ -98,3 +98,20 @@ class TestSubscriptions(unittest.TestCase):
         self.assertEqual(api.call_count, 1)
         self.assertEqual(api.call_args.args[0], "sendMessage")
         self.assertEqual(user["receipts"][bot.content_version(data)], 100)
+
+    @patch.object(bot, "active_chats", return_value={"7": "a"})
+    @patch.object(bot, "api", return_value={"ok":True,"result":{"message_id":101,"chat":{"id":7}}})
+    def test_daily_digest_sends_once_per_date_even_if_unchanged(self, api, _lookup):
+        data = bot.json.loads(bot.Path("data.json").read_text())
+        user = dict(seen=sorted(bot.episode_ids(data)), snapshot=data, message_id=99,
+                    receipts={bot.content_version(data): 99})
+        state = {"users": {"7": user}}
+        bot.sync(state, data, lambda: None, daily_date="2026-12-18")
+        bot.sync(state, data, lambda: None, daily_date="2026-12-18")
+        self.assertEqual(api.call_count, 1)
+        self.assertEqual(user["receipts"]["daily:2026-12-18"], 101)
+        text = api.call_args.kwargs["text"]
+        for label in ("游庭皓", "財女珍妮", "股癌", "老余"):
+            self.assertIn(label, text)
+        bot.sync(state, data, lambda: None, daily_date="2026-12-21")
+        self.assertEqual(api.call_count, 2)

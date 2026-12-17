@@ -1,4 +1,9 @@
-"""Private Telegram subscriptions. Only encrypted state leaves the runner."""
+"""Private Telegram subscriptions. Only encrypted state leaves the runner.
+
+Fixed schedule: Mon-Fri 10:30 Asia/Taipei daily digest (--daily). The daily
+ledger key is the Taipei date, so content-unchanged days still send that
+day's digest exactly once per subscriber; same-day reruns are deduplicated.
+"""
 import base64
 import hashlib
 import html
@@ -6,10 +11,13 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 from .consensus_notification import content_version, episode_ids, render_keyboard, render_message
 from .publish_consensus_telegram import _verify_pages
@@ -83,8 +91,8 @@ def reconcile(state, chats):
 RENDERER_VERSION = "consensus-radar-v2.3"
 
 
-def notice(previous, data, added):
-    return render_message(previous, data, added)
+def notice(previous, data, added, daily=False):
+    return render_message(previous, data, added, daily=daily)
 
 
 def deliver(key, user, text):
@@ -104,7 +112,7 @@ def deliver(key, user, text):
     return "unknown"
 
 
-def sync(state, data, save, chats=None):
+def sync(state, data, save, chats=None, daily_date=None):
     reconcile(state, active_chats() if chats is None else chats)
     save()
     ids = episode_ids(data)
@@ -118,21 +126,26 @@ def sync(state, data, save, chats=None):
         added = ids - set(user.get("seen", []))
         version = content_version(data)
         previous = user.get("snapshot", {})
-        if version in user.get("receipts", {}) or (previous and content_version(previous) == version):
+        daily_key = f"daily:{daily_date}" if daily_date else None
+        if daily_key:
+            if daily_key in user.get("receipts", {}):
+                continue
+        elif version in user.get("receipts", {}) or (previous and content_version(previous) == version):
             continue
-        if not added and not previous:
+        if not daily_key and not added and not previous:
             continue
         selected = added
         if not user.get("seen"):
             latest = max((e["date"] for e in data.get("episodes", [])), default="")
             selected = episode_ids({"episodes": [e for e in data.get("episodes", []) if e["date"] == latest]})
-        notice_text = notice(previous, data, selected)
+        notice_text = notice(previous, data, selected, daily=bool(daily_key))
         pending[key] = (notice_text, sorted(ids))
     save()
     for start in range(0, len(pending), 10):
         keys = list(pending)[start:start+10]
         for key in keys:
-            state["users"][key]["pending"] = content_version(data)
+            state["users"][key]["pending"] = (f"daily:{daily_date}" if daily_date
+                                              else content_version(data))
         save()
         for key in keys:
             user = state["users"][key]
@@ -163,7 +176,14 @@ def sync(state, data, save, chats=None):
         raise RuntimeError("Some deliveries need retry or receipt review")
 
 
-def main():
+def main(argv=None):
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--daily", action="store_true",
+                        help="fixed Mon-Fri 10:30 Asia/Taipei digest; send once per Taipei date")
+    args = parser.parse_args([] if argv is None else argv)
+    daily_date = (datetime.now(ZoneInfo("Asia/Taipei")).date().isoformat()
+                  if args.daily else None)
     data = json.loads(Path("data.json").read_text(encoding="utf-8"))
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not token:
@@ -221,8 +241,8 @@ def main():
             subprocess.run(["git", "-C", "../ledger", *command], check=True)
         save.previous = json.loads(raw)
     save.previous = json.loads(json.dumps(state))
-    sync(state, data, save, chats=chats)
+    sync(state, data, save, chats=chats, daily_date=daily_date)
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])

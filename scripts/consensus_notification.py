@@ -120,7 +120,7 @@ def stance_changes(previous: dict[str, Any], current: dict[str, Any]) -> list[st
 
 
 def render_message(previous: dict[str, Any], current: dict[str, Any],
-                   selected_episodes: set[str] | None = None) -> str:
+                   selected_episodes: set[str] | None = None, daily: bool = False) -> str:
     """Render one short, source-linked Consensus Radar digest."""
     overview = current.get("overview", {})
     creators = {c.get("creator"): c for c in current.get("creators", [])}
@@ -130,7 +130,10 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
     new_ids = current_ids - previous_ids if selected_episodes is None else selected_episodes
     new_eps = [e for e in eps if episode_ids({"episodes": [e]}) & new_ids]
     included = {e.get("creator") for e in new_eps}
-    if not new_eps:
+    if daily:
+        # Fixed weekday digest always carries all four creator briefs.
+        included = {key for key in CREATOR_ORDER if key in creators}
+    elif not new_eps:
         old = {c.get("creator"): c for c in previous.get("creators", [])}
         included = {key for key, c in creators.items() if c != old.get(key)}
     date = _date_label(current)
