@@ -184,7 +184,7 @@ function render(){
       '<span class="dir-group" role="group" aria-label="均線顯示"><button type="button" data-dir-ma="5" aria-pressed="true">週線</button><button type="button" data-dir-ma="20" aria-pressed="true">月線</button></span></div>'+
       '<p class="dir-legend"><span><i style="background:#c77b43"></i>共識方向分數（左軸 −100～+100）</span><span id="dirMaLegend"></span><span id="dirMarketLegend"><i style="background:#244967"></i>台股加權（右軸，區間漲跌 %）</span></p>'+
       '<div id="dirChart"><p class="empty-state">方向指數歷史載入中…</p></div><p class="dir-tip" id="dirTip" aria-live="polite"></p><p class="dir-stats" id="dirStats"></p>'+
-      '<p class="dir-note">方向分數自 2026-12-13 起每日記錄一點（12/14 取當日最後值），之後每日同步自動累積；週線＝5 日移動平均、月線＝20 日移動平均，方向與大盤各一組，和股票均線一樣。樣本累積中，僅供印證參考、非投資建議。</p>'+
+      '<p class="dir-note">方向分數自 2026-12-05 起回填（依集數日期回推）、之後每日記錄一點，每日同步自動累積；週線＝5 日移動平均、月線＝20 日移動平均，方向與大盤各一組，和股票均線一樣。樣本累積中，僅供印證參考、非投資建議。</p>'+
       '</div></details></section>',
     '<section class="content-section" id="sectors">'+sectionHead('SECTORS','族群動向','近 14 日')+
       '<details class="disclosure" id="sector-stocks"><summary>'+cardSummary('個股族群趨勢','標準化分數')+'</summary><div class="disclosure-body"><p class="section-note">ETF／指數獨立列示。族群分數沿用原有共識計算。</p><div class="sector-list">'+sectorRows(equitySectors)+'</div></div></details>'+
