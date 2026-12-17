@@ -334,8 +334,6 @@ function render(){
   const tabDefs=[
     {key:'consensus',label:'共識榜',icon:ICONS.consensus},
     {key:'divergent',label:'分歧榜',icon:ICONS.divergent},
-    {key:'sectors',label:'族群',icon:ICONS.sectors},
-    {key:'verify',label:'驗證',icon:ICONS.verify},
     ...['gooaye','yutinghao','jenny','laoyu'].map(k=>({key:'creator:'+k,label:creatorZh[k],circle:creatorShort[k]})),
     {key:'watch',label:'自選',icon:ICONS.watch}];
   let activeTab='consensus';
