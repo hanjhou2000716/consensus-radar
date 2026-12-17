@@ -30,20 +30,19 @@ class TestSubscriptions(unittest.TestCase):
     @patch.object(bot, "api")
     def test_receipts(self, api):
         user = dict(message_id=2)
-        api.side_effect = [{"error_code":400,"description":"message to edit not found"},
-                           {"ok":True,"result":{"message_id":3,"chat":{"id":7}}}, {}, {"error_code":403}]
-        self.assertEqual(bot.deliver("7", user, "hello", force_edit=True), "sent")
+        api.side_effect = [{"ok":True,"result":{"message_id":3,"chat":{"id":7}}}, {}, {"error_code":403}]
+        self.assertEqual(bot.deliver("7", user, "hello"), "sent")
         self.assertEqual(user["message_id"], 3)
         self.assertEqual(api.call_args_list[1].kwargs["reply_markup"], bot.render_keyboard())
-        self.assertEqual(bot.deliver("7", user, "hello", force_edit=True), "unknown")
-        self.assertEqual(bot.deliver("7", user, "hello", force_edit=True), "blocked")
+        self.assertEqual(bot.deliver("7", user, "hello"), "unknown")
+        self.assertEqual(bot.deliver("7", user, "hello"), "blocked")
         self.assertEqual([c.args[0] for c in api.call_args_list],
-                         ["editMessageText","sendMessage","editMessageText","editMessageText"])
+                         ["sendMessage"] * 3)
 
     @patch.object(bot, "active_chats", return_value={"7":"a","8":"b"})
     @patch.object(bot, "deliver", side_effect=["blocked","sent"])
     def test_isolated_and_deduplicated(self, deliver, api):
-        s = dict(offset=0, answers={}, users={"7":{"seen":[]}, "8":{"seen":[]}})
+        s = dict(offset=0, answers={}, users={"7":{"seen":[]}, "8":{"seen":[],"message_id":17}})
         data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
         for _ in range(2):
             bot.sync(s, data, lambda: None)
@@ -54,25 +53,11 @@ class TestSubscriptions(unittest.TestCase):
 
     @patch.object(bot, "active_chats", return_value={"7": "a"})
     @patch.object(bot, "deliver")
-    def test_missing_message_id_stops_migration_and_prints_draft(self, deliver, _lookup):
-        data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
-        state = {"users": {"7": {
-            "seen": sorted(bot.episode_ids(data)),
-            "renderer_version": "consensus-radar-v2.2",
-        }}}
-        output = io.StringIO()
-        with redirect_stdout(output):
-            bot.sync(state, data, lambda: None)
+    def test_no_replay_without_snapshot(self, deliver, _lookup):
+        data = bot.json.loads(bot.Path("data.json").read_text())
+        state = {"users": {"7": {"seen": sorted(bot.episode_ids(data))}}}
+        bot.sync(state, data, lambda: None)
         deliver.assert_not_called()
-        self.assertIn("missing Telegram message_id", output.getvalue())
-        self.assertIn("Consensus Radar", output.getvalue())
-        self.assertEqual(state["users"]["7"]["migration_blocked"], "missing_message_id")
-        output = io.StringIO()
-        with redirect_stdout(output):
-            bot.sync(state, data, lambda: None)
-        self.assertNotIn("Manual migration required", output.getvalue())
-        deliver.assert_not_called()
-
 
     def test_missing_bot_token_prints_draft_without_api_call(self):
         output = io.StringIO()
@@ -101,16 +86,15 @@ class TestSubscriptions(unittest.TestCase):
 
 
     @patch.object(bot, "active_chats", return_value={"7": "a"})
-    @patch.object(bot, "deliver", return_value="edited")
-    def test_v23_migrates_existing_message_once(self, deliver, _lookup):
-        state = {"users": {"7": {
-            "seen": sorted(bot.episode_ids(bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8")))),
-            "message_id": 99, "renderer_version": "consensus-radar-v2.2",
-        }}}
-        data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
-        bot.sync(state, data, lambda: None)
-        self.assertEqual(deliver.call_count, 1)
-        self.assertTrue(deliver.call_args.kwargs["force_edit"])
-        self.assertEqual(state["users"]["7"]["renderer_version"], bot.RENDERER_VERSION)
-        bot.sync(state, data, lambda: None)
-        self.assertEqual(deliver.call_count, 1)
+    @patch.object(bot, "api", return_value={"ok":True,"result":{"message_id":100,"chat":{"id":7}}})
+    def test_correction_appends_once(self, api, _lookup):
+        data = bot.json.loads(bot.Path("data.json").read_text())
+        previous = bot.json.loads(bot.json.dumps(data))
+        previous["creators"][0]["telegramBrief"] = "舊版"
+        user = dict(seen=sorted(bot.episode_ids(data)), snapshot=previous, message_id=99)
+        state = {"users":{"7":user}}
+        for current in (previous, data, data, previous):
+            bot.sync(state, current, lambda: None)
+        self.assertEqual(api.call_count, 1)
+        self.assertEqual(api.call_args.args[0], "sendMessage")
+        self.assertEqual(user["receipts"][bot.content_version(data)], 100)
