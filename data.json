@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Consensus Radar",
-  "subtitle": "股癌 × 游庭皓 × 財女珍妮・創作者共識追蹤",
-  "updatedAt": "2026-12-17T10:47:10+08:00",
+  "subtitle": "股癌 × 游庭皓 × 財女珍妮 × 老余・創作者共識追蹤",
+  "updatedAt": "2026-12-17T20:11:00+08:00",
   "priceDate": "2026-12-17",
-  "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要），股價為公開市場收盤資料",
+  "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要、老余的金融筆記 YouTube 公開章節），股價為公開市場收盤資料",
   "disclaimer": "本頁為公開資訊整理，非投資建議。",
   "pricesUpdatedAt": "2026-12-17T09:47:11+08:00"
  },
@@ -76,12 +76,12 @@
    "latestDate": "2026-12-16",
    "latestTitle": "股癌 EP723｜巴菲特遺囑、台美股殺盤與AI資金輪動",
    "name": "股癌",
-   "telegramBrief": "台股中小型股買賣都薄，保留現金，以指數和大型股為核心。",
    "oneLiner": "由巴菲特遺囑談財富傳承與風險自制，並觀察台股破底量縮、中小型股流動性乾涸，買盤雖薄但賣壓也逐漸縮小",
    "short": "股",
    "stanceLabel": "謹慎",
    "weight": 1,
-   "weightSample": 0
+   "weightSample": 0,
+   "telegramBrief": "台股中小型股買賣都薄，保留現金，以指數和大型股為核心。"
   },
   {
    "creator": "yutinghao",
@@ -89,12 +89,12 @@
    "latestDate": "2026-12-17",
    "latestTitle": "2026/12/17(四)反彈來襲 大空頭貝瑞翻多 美股迎來轉折?年底行情還有救?【早晨財經速解讀】",
    "name": "游庭皓",
-   "telegramBrief": "費半強彈近 6%，續航要看晶片管制、供電與資安壓力，反彈不追高。",
    "oneLiner": "費半單日大漲近6%，貝瑞出清輝達賣權、轉買長天期買權對沖熊市反彈，市場討論年底作帳行情能否延續",
    "short": "皓",
    "stanceLabel": "謹慎",
    "weight": 1,
-   "weightSample": 0
+   "weightSample": 0,
+   "telegramBrief": "費半強彈近 6%，續航要看晶片管制、供電與資安壓力，反彈不追高。"
   },
   {
    "creator": "jenny",
@@ -102,12 +102,25 @@
    "latestDate": "2026-12-17",
    "latestTitle": "2026/12/17(四) 美光大漲，光通回歸，台股大奇蹟日，反彈是假的嗎？ #MU #STM #AAPL #AMZN",
    "name": "財女珍妮",
-   "telegramBrief": "AI 需求擴及客製晶片、光通訊與記憶體，關注美光低功耗記憶體與意法半導體訂單。",
    "oneLiner": "美股在零售數據與晶片關稅緩解預期下強彈、費半大漲，AI 需求由通用 GPU 擴散至客製化晶片、光通訊與記憶體；美光與蘋果協議實為低功耗記憶體而非 HBM，意法半導體則靠 AWS 光通訊大單重新被評價，台股上演大奇蹟日反彈",
    "short": "珍",
    "stanceLabel": "偏多",
    "weight": 1,
-   "weightSample": 0
+   "weightSample": 0,
+   "telegramBrief": "AI 需求擴及客製晶片、光通訊與記憶體，關注美光低功耗記憶體與意法半導體訂單。"
+  },
+  {
+   "creator": "laoyu",
+   "episodeCount": 3,
+   "latestDate": "2026-12-15",
+   "latestTitle": "今晚我們一起驗證「翻亞當」神奇的出場法！【老余交易夜】",
+   "name": "老余",
+   "oneLiner": "主題是翻亞當出場：盤整後創新高才翻、到滿足區八九成就出，對面的滿足區等標準圖再進",
+   "short": "余",
+   "stanceLabel": "謹慎",
+   "weight": 1,
+   "weightSample": 0,
+   "telegramBrief": "翻亞當到滿足區八九成就出；台指期週線測支撐，不追也不接刀。"
   }
  ],
  "sectors": [
@@ -118,7 +131,7 @@
    "score7": 2.49,
    "sector": "ETF/指數",
    "tickerCount": 15,
-   "trend": "new"
+   "trend": "down"
   },
   {
    "prevScore7": -0.13,
@@ -126,8 +139,8 @@
    "score14": 2.28,
    "score7": 3.94,
    "sector": "AI 晶片",
-   "tickerCount": 5,
-   "trend": "new"
+   "tickerCount": 6,
+   "trend": "up"
   },
   {
    "prevScore7": 0.91,
@@ -136,7 +149,7 @@
    "score7": 2.59,
    "sector": "AI 伺服器/組裝",
    "tickerCount": 11,
-   "trend": "new"
+   "trend": "up"
   },
   {
    "prevScore7": 2.73,
@@ -145,7 +158,7 @@
    "score7": 0.91,
    "sector": "資安",
    "tickerCount": 10,
-   "trend": "new"
+   "trend": "down"
   },
   {
    "prevScore7": 0,
@@ -153,8 +166,17 @@
    "score14": 1,
    "score7": 1,
    "sector": "光通訊",
-   "tickerCount": 3,
-   "trend": "new"
+   "tickerCount": 4,
+   "trend": "up"
+  },
+  {
+   "prevScore7": 0,
+   "score100": 13,
+   "score14": 0.66,
+   "score7": 1.04,
+   "sector": "半導體製造/設備",
+   "tickerCount": 5,
+   "trend": "up"
   },
   {
    "prevScore7": 0,
@@ -162,17 +184,8 @@
    "score14": 0.25,
    "score7": 0.6,
    "sector": "其他",
-   "tickerCount": 4,
-   "trend": "new"
-  },
-  {
-   "prevScore7": 0,
-   "score100": 3,
-   "score14": 0.17,
-   "score7": 0.55,
-   "sector": "半導體製造/設備",
-   "tickerCount": 4,
-   "trend": "new"
+   "tickerCount": 6,
+   "trend": "up"
   },
   {
    "prevScore7": 1,
@@ -180,8 +193,8 @@
    "score14": 0.15,
    "score7": 0,
    "sector": "記憶體/儲存",
-   "tickerCount": 2,
-   "trend": "new"
+   "tickerCount": 4,
+   "trend": "down"
   },
   {
    "prevScore7": 1.82,
@@ -190,7 +203,7 @@
    "score7": -0.75,
    "sector": "軟體/AI 應用",
    "tickerCount": 10,
-   "trend": "new"
+   "trend": "down"
   },
   {
    "prevScore7": -1,
@@ -198,8 +211,8 @@
    "score14": -1.04,
    "score7": -0.54,
    "sector": "傳產/金融/消費",
-   "tickerCount": 11,
-   "trend": "new"
+   "tickerCount": 14,
+   "trend": "up"
   },
   {
    "prevScore7": 0,
@@ -207,8 +220,8 @@
    "score14": -1.22,
    "score7": -1.22,
    "sector": "電力/散熱",
-   "tickerCount": 2,
-   "trend": "new"
+   "tickerCount": 4,
+   "trend": "down"
   }
  ],
  "episodes": [
@@ -281,6 +294,16 @@
    "sourceUrl": "https://tinboker.com/episode/e55a9f33_5f77335a19fc2221",
    "summary": "聯準會RMP購債僅為維持銀行流動性、非全面寬鬆，市場震盪下宜分批投入並聚焦現金流穩健的大型股；甲骨文AI雲端需求強，但自由現金流與客戶集中度風險仍是硬傷。",
    "title": "2026/12/15(二) FED重啟購債，放水了為何還在跌？甲骨文(ORCL)財報"
+  },
+  {
+   "creator": "laoyu",
+   "date": "2026-12-15",
+   "ep": 20261215,
+   "label": "12/15",
+   "mentionCount": 14,
+   "sourceUrl": "https://www.youtube.com/watch?v=povBS8VEB1o",
+   "summary": "主題是翻亞當出場：盤整後創新高才翻、到滿足區八九成就出，對面的滿足區等標準圖再進。台指期週線測支撐，不追也不接刀；NQ 等 12 月結算波動後再建長線部位。（依公開章節判讀）",
+   "title": "今晚我們一起驗證「翻亞當」神奇的出場法！【老余交易夜】"
   },
   {
    "creator": "yutinghao",
@@ -383,6 +406,16 @@
    "title": "從半馬近況談AI供應鏈風險與資安題材"
   },
   {
+   "creator": "laoyu",
+   "date": "2026-12-08",
+   "ep": 20261208,
+   "label": "12/08",
+   "mentionCount": 7,
+   "sourceUrl": "https://www.youtube.com/watch?v=ocQ5yfBN4ok",
+   "summary": "主題是大刻度邊界的等待：越大刻度的破底翻效用越好，台指期週線日線在邊界原地停頓就是跌不下去的跡象；先選球再揮棒，打擊區不放在最低價，位階不對的破底翻直接忽略。（依公開章節判讀）",
+   "title": "到了大刻度邊界，我到底要等什麼？「跌不下去的跡象」是什麼？【老余交易夜】"
+  },
+  {
    "creator": "gooaye",
    "date": "2026-12-05",
    "ep": 720,
@@ -391,6 +424,16 @@
    "sourceUrl": "https://gooaye-notes.com/ep/720?tab=tx",
    "summary": "資金從舊 AI 硬體往衛星與軟體資安移動，他留一成五到兩成現金、看多資安預算方向，但提醒軟體股沒有估值支撐時殺起來比硬體更兇。Q&A 重申一般人用 0050 這類核心 ETF 就好，不愛主題型、主動式與槓桿型 ETF。",
    "title": "遊戲投資、資金轉向軟體資安與Q&A"
+  },
+  {
+   "creator": "laoyu",
+   "date": "2026-12-01",
+   "ep": 20261201,
+   "label": "12/01",
+   "mentionCount": 9,
+   "sourceUrl": "https://www.youtube.com/watch?v=MyKoC2ac-mA",
+   "summary": "新書上市日直播，主題是交易心理：帳號反覆爆掉要先撈交易紀錄找問題，捨不得出場是交易計畫沒先寫好；股災時用恐懼貪婪指數配合閒置資金分批吃。盤面位置與慣性都沒對時就等它晃，不硬做。（依公開章節判讀）",
+   "title": "帳號一直爆掉怎麼辦？賺到錢卻捨不得出場？【老余交易夜】"
   }
  ],
  "cards": [
@@ -400,8 +443,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 晶片",
-   "close": 360.68,
-   "changePct": 3.608,
+   "close": 360.6799926757813,
+   "changePct": 3.07,
    "closeDate": "2026-12-16",
    "consensus7": 1.7,
    "consensus14": 1.9,
@@ -517,8 +560,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 47.16,
-   "changePct": 19.2415,
+   "close": 47.15999984741211,
+   "changePct": 14.35,
    "closeDate": "2026-12-16",
    "consensus7": -1.52,
    "consensus14": -1.52,
@@ -585,8 +628,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "ETF/指數",
-   "close": 89.15,
-   "changePct": 4.8824,
+   "close": 89.95,
+   "changePct": 3.99,
    "closeDate": "2026-12-17",
    "consensus7": 1.14,
    "consensus14": 1.26,
@@ -659,8 +702,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 348.51,
-   "changePct": 11.8669,
+   "close": 348.510009765625,
+   "changePct": 1.45,
    "closeDate": "2026-12-16",
    "consensus7": 0.91,
    "consensus14": 1.04,
@@ -742,8 +785,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 250.29,
-   "changePct": -1.1805,
+   "close": 250.2899932861328,
+   "changePct": -0.23,
    "closeDate": "2026-12-16",
    "consensus7": 0.91,
    "consensus14": 0.91,
@@ -824,8 +867,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 144.14,
-   "changePct": -0.3526,
+   "close": 144.13999938964844,
+   "changePct": 0.86,
    "closeDate": "2026-12-16",
    "consensus7": 0.79,
    "consensus14": 0.79,
@@ -862,8 +905,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 147.21,
-   "changePct": 0.1769,
+   "close": 147.2100067138672,
+   "changePct": -1.37,
    "closeDate": "2026-12-16",
    "consensus7": 0.6,
    "consensus14": 0.75,
@@ -922,8 +965,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 141.5,
-   "changePct": -1.049,
+   "close": 144,
+   "changePct": 0.7,
    "closeDate": "2026-12-17",
    "consensus7": 0.74,
    "consensus14": 0.74,
@@ -975,8 +1018,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 1605.0,
-   "changePct": 6.6445,
+   "close": 1565,
+   "changePct": 3.99,
    "closeDate": "2026-12-17",
    "consensus7": 0.74,
    "consensus14": 0.74,
@@ -1028,8 +1071,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 93.4,
-   "changePct": 10.6635,
+   "close": 93.4000015258789,
+   "changePct": 9.15,
    "closeDate": "2026-12-16",
    "consensus7": -0.74,
    "consensus14": -0.74,
@@ -1066,8 +1109,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 275.5,
-   "changePct": 4.3561,
+   "close": 270.5,
+   "changePct": 2.46,
    "closeDate": "2026-12-17",
    "consensus7": 0.22,
    "consensus14": 0.68,
@@ -1141,8 +1184,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "電力/散熱",
-   "close": 544.63,
-   "changePct": 2.3356,
+   "close": 544.6300048828125,
+   "changePct": 3.05,
    "closeDate": "2026-12-16",
    "consensus7": -0.61,
    "consensus14": -0.61,
@@ -1194,8 +1237,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "電力/散熱",
-   "close": 181.13,
-   "changePct": 6.1848,
+   "close": 181.1300048828125,
+   "changePct": 7.67,
    "closeDate": "2026-12-16",
    "consensus7": -0.61,
    "consensus14": -0.61,
@@ -1232,8 +1275,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 677.91,
-   "changePct": 2.8476,
+   "close": 677.9099731445312,
+   "changePct": 3.07,
    "closeDate": "2026-12-16",
    "consensus7": 0.6,
    "consensus14": 0.6,
@@ -1321,8 +1364,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 201.28,
-   "changePct": -1.7811,
+   "close": 201.27999877929688,
+   "changePct": 1.59,
    "closeDate": "2026-12-16",
    "consensus7": -0.55,
    "consensus14": -0.55,
@@ -1330,7 +1373,7 @@
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
-   "mentionCount": 1,
+   "mentionCount": 2,
    "latestDate": "2026-12-11",
    "latestLabel": "12/11",
    "creatorViews": [
@@ -1344,6 +1387,13 @@
     }
    ],
    "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-01",
+     "label": "12/01",
+     "stance": "mention",
+     "strength": "medium"
+    },
     {
      "creator": "jenny",
      "date": "2026-12-11",
@@ -1359,8 +1409,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "傳產/金融/消費",
-   "close": 172.5,
-   "changePct": -0.5764,
+   "close": 171,
+   "changePct": -1.44,
    "closeDate": "2026-12-17",
    "consensus7": -0.54,
    "consensus14": -0.54,
@@ -1397,8 +1447,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 363.56,
-   "changePct": 0.273,
+   "close": 363.55999755859375,
+   "changePct": -0.72,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": -0.5,
@@ -1406,7 +1456,7 @@
    "direction": "bearish",
    "creatorCount": 2,
    "sameDirectionCount": 1,
-   "mentionCount": 2,
+   "mentionCount": 3,
    "latestDate": "2026-12-16",
    "latestLabel": "EP723",
    "creatorViews": [
@@ -1429,6 +1479,13 @@
    ],
    "history": [
     {
+     "creator": "laoyu",
+     "date": "2026-12-01",
+     "label": "12/01",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
      "creator": "jenny",
      "date": "2026-12-10",
      "label": "12/10",
@@ -1450,8 +1507,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "傳產/金融/消費",
-   "close": 19.15,
-   "changePct": 0.5249,
+   "close": 18.85,
+   "changePct": -1.05,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": -0.5,
@@ -1483,13 +1540,58 @@
    ]
   },
   {
+   "symbol": "2303",
+   "name": "聯電",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "半導體製造/設備",
+   "close": 86.1,
+   "changePct": 4.24,
+   "closeDate": "2026-12-17",
+   "consensus7": 0.49,
+   "consensus14": 0.49,
+   "score100": 24,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 2,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "聯電繼續吃，章節明示續抱／續吃部位。",
+     "stance": "bullish",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "bullish",
+     "strength": "weak"
+    }
+   ]
+  },
+  {
    "symbol": "AMD",
    "name": "AMD",
    "market": "us",
    "currency": "USD",
    "sector": "AI 晶片",
-   "close": 454.45,
-   "changePct": 11.2485,
+   "close": 454.4500122070313,
+   "changePct": 9.3,
    "closeDate": "2026-12-16",
    "consensus7": 0.6,
    "consensus14": 0.46,
@@ -1577,8 +1679,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 55.21,
-   "changePct": 3.9932,
+   "close": 55.209999084472656,
+   "changePct": 1.32,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0.45,
@@ -1615,8 +1717,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 108.51,
-   "changePct": 3.333,
+   "close": 108.51000213623048,
+   "changePct": 1.63,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0.45,
@@ -1653,8 +1755,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 120.15,
-   "changePct": 0.9579,
+   "close": 120.1500015258789,
+   "changePct": 1.44,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0.45,
@@ -1691,8 +1793,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 139.01,
-   "changePct": 3.5611,
+   "close": 139.00999450683594,
+   "changePct": 1.57,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0.45,
@@ -1729,8 +1831,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 267.77,
-   "changePct": -1.1006,
+   "close": 267.7699890136719,
+   "changePct": 0.8,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0.45,
@@ -1767,8 +1869,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 262.15,
-   "changePct": 3.3266,
+   "close": 262.1499938964844,
+   "changePct": 1.42,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0.45,
@@ -1805,8 +1907,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 伺服器/組裝",
-   "close": 322.7,
-   "changePct": 8.0674,
+   "close": 322.70001220703125,
+   "changePct": 8.18,
    "closeDate": "2026-12-16",
    "consensus7": -0.37,
    "consensus14": -0.37,
@@ -1873,8 +1975,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 422.29,
-   "changePct": -1.3779,
+   "close": 422.2900085449219,
+   "changePct": 0,
    "closeDate": "2026-12-16",
    "consensus7": 0.17,
    "consensus14": 0.3,
@@ -1882,7 +1984,7 @@
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 5,
+   "mentionCount": 6,
    "latestDate": "2026-12-17",
    "latestLabel": "12/17",
    "creatorViews": [
@@ -1904,6 +2006,13 @@
     }
    ],
    "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-01",
+     "label": "12/01",
+     "stance": "mention",
+     "strength": "medium"
+    },
     {
      "creator": "yutinghao",
      "date": "2026-12-09",
@@ -1947,8 +2056,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 215.5,
-   "changePct": 1.6509,
+   "close": 216,
+   "changePct": 1.89,
    "closeDate": "2026-12-17",
    "consensus7": 0.22,
    "consensus14": 0.22,
@@ -2007,8 +2116,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "半導體製造/設備",
-   "close": 2080.0,
-   "changePct": 2.9703,
+   "close": 2090,
+   "changePct": 3.47,
    "closeDate": "2026-12-17",
    "consensus7": 0.17,
    "consensus14": 0.17,
@@ -2117,16 +2226,16 @@
    "market": "us",
    "currency": "USD",
    "sector": "記憶體/儲存",
-   "close": 801.79,
-   "changePct": 8.4013,
+   "close": 801.7899780273438,
+   "changePct": 7.87,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0.15,
    "score100": 7,
    "direction": "neutral",
-   "creatorCount": 2,
+   "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 9,
+   "mentionCount": 10,
    "latestDate": "2026-12-17",
    "latestLabel": "12/17",
    "creatorViews": [
@@ -2145,9 +2254,24 @@
      "note": "領漲記憶體族群，但與蘋果協議並非 AI 用 HBM、2028 年才量產，短期獲利貢獻有限。技術面又面臨頸線壓力，後續仍須看 HBM 需求能否推動成長，結論保留。",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "note": "美光與 SOXX 邊界很多人用，拿來談邊界的共識性，未給方向。",
+     "stance": "mention",
+     "strength": "medium"
     }
    ],
    "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "stance": "mention",
+     "strength": "medium"
+    },
     {
      "creator": "yutinghao",
      "date": "2026-12-09",
@@ -2219,16 +2343,16 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 晶片",
-   "close": 123.28,
-   "changePct": -0.275,
+   "close": 123.27999877929688,
+   "changePct": 3.41,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": -0.08,
    "score100": -4,
    "direction": "neutral",
-   "creatorCount": 3,
+   "creatorCount": 4,
    "sameDirectionCount": 0,
-   "mentionCount": 17,
+   "mentionCount": 18,
    "latestDate": "2026-12-17",
    "latestLabel": "12/17",
    "creatorViews": [
@@ -2255,6 +2379,14 @@
      "note": "受惠晶片管制緩解預期上漲，但通用 GPU 需求可能被客製化晶片分食，內部調查與出口管制問題未完全落幕。真正關鍵在未來產品能否帶動毛利率與營收，方向未定。",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "note": "輝達跳空不連續，提醒開啟盤前 K 棒一起看，未給方向。",
+     "stance": "mention",
+     "strength": "medium"
     }
    ],
    "history": [
@@ -2262,6 +2394,13 @@
      "creator": "gooaye",
      "date": "2026-12-05",
      "label": "EP720",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
      "stance": "mention",
      "strength": "medium"
     },
@@ -2385,8 +2524,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 266.0,
-   "changePct": -0.2213,
+   "close": 266,
+   "changePct": 1.31,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -2488,8 +2627,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 237.5,
-   "changePct": 7.2235,
+   "close": 239,
+   "changePct": 7.9,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -2570,8 +2709,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 326.57,
-   "changePct": -1.8337,
+   "close": 326.57000732421875,
+   "changePct": -0.34,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -2659,16 +2798,16 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 伺服器/組裝",
-   "close": 23.04,
-   "changePct": 8.6792,
+   "close": 23.040000915527344,
+   "changePct": 9.25,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 2,
+   "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 3,
+   "mentionCount": 4,
    "latestDate": "2026-12-17",
    "latestLabel": "12/17",
    "creatorViews": [
@@ -2686,6 +2825,14 @@
      "label": "12/14",
      "note": "共同創辦人等遭美國司法部起訴涉走私 GPU，公司本身未被起訴，但與輝達及相關客戶關係密切，新制可能波及，態度謹慎未給明確方向。",
      "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "SMCI、CN50 問答段落，未給明確方向。",
+     "stance": "mention",
      "strength": "medium"
     }
    ],
@@ -2705,6 +2852,13 @@
      "strength": "medium"
     },
     {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
      "creator": "yutinghao",
      "date": "2026-12-17",
      "label": "12/17",
@@ -2719,8 +2873,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 112.42,
-   "changePct": 14.0162,
+   "close": 112.41999816894533,
+   "changePct": 3.79,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -2884,8 +3038,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 晶片",
-   "close": 3615.0,
-   "changePct": 2.9915,
+   "close": 3610,
+   "changePct": 2.85,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -2936,17 +3090,17 @@
    "name": "英特爾",
    "market": "us",
    "currency": "USD",
-   "sector": "半導體製造/設備",
-   "close": 53.65,
-   "changePct": 3.4516,
+   "sector": "AI 晶片",
+   "close": 53.650001525878906,
+   "changePct": 4.54,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 1,
+   "mentionCount": 2,
    "latestDate": "2026-12-16",
    "latestLabel": "12/16",
    "creatorViews": [
@@ -2957,9 +3111,24 @@
      "note": "本集僅以其過去股價淨值比低於 1 的情形，類比極端估值時可能出現的價值機會。未對英特爾本身給出方向判斷。",
      "stance": "mention",
      "strength": "weak"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "同段問答，未給明確方向。",
+     "stance": "mention",
+     "strength": "medium"
     }
    ],
    "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    },
     {
      "creator": "jenny",
      "date": "2026-12-16",
@@ -2975,8 +3144,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "半導體製造/設備",
-   "close": 140.91,
-   "changePct": 4.1463,
+   "close": 140.91000366210938,
+   "changePct": 6.18,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3013,8 +3182,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 1013.51,
-   "changePct": -2.2237,
+   "close": 1013.510009765625,
+   "changePct": 0.17,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3068,13 +3237,88 @@
    ]
   },
   {
+   "symbol": "2357",
+   "name": "華碩",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 伺服器/組裝",
+   "close": 759,
+   "changePct": 2.99,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 3,
+   "sameDirectionCount": 0,
+   "mentionCount": 4,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "note": "再次被列入可能踩線客戶的猜測名單。節目強調身分未定，投資人情緒先行緊張。",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "note": "海外與區域雲端客戶曝險較一線 CSP 供應商高，較易受出口管制與調查牽連，態度謹慎。",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "華碩週線段落，未給明確方向。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-09",
+     "label": "12/09",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
    "symbol": "SPY",
    "name": "SPDR 標普500 ETF",
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 696.15,
-   "changePct": -0.1835,
+   "close": 696.1500244140625,
+   "changePct": 1.1,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3118,8 +3362,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 119.43,
-   "changePct": -2.5856,
+   "close": 119.43000030517578,
+   "changePct": -0.77,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3158,13 +3402,119 @@
    ]
   },
   {
+   "symbol": "MCD",
+   "name": "麥當勞",
+   "market": "us",
+   "currency": "USD",
+   "sector": "傳產/金融/消費",
+   "close": 279,
+   "changePct": -1.31,
+   "closeDate": "2026-12-16",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 0,
+   "mentionCount": 2,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "note": "僅作為市場反身性與光環效應的舉例提及，未給方向看法。",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "麥當勞週線亞當圖例子，未給方向。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2377",
+   "name": "微星",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 伺服器/組裝",
+   "close": 125,
+   "changePct": 4.17,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 0,
+   "mentionCount": 2,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "note": "海外與區域雲端客戶曝險較高，較易受管制與調查影響，態度謹慎未給明確方向。",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "微星兩個尖尖的圖形被點名，未給方向。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
    "symbol": "3706",
    "name": "神達",
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 63.2,
-   "changePct": 3.9474,
+   "close": 64,
+   "changePct": 5.26,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -3196,62 +3546,306 @@
    ]
   },
   {
-   "symbol": "2357",
-   "name": "華碩",
+   "symbol": "1519",
+   "name": "華城",
    "market": "tw",
    "currency": "TWD",
-   "sector": "AI 伺服器/組裝",
-   "close": 755.0,
-   "changePct": 2.4423,
+   "sector": "電力/散熱",
+   "close": 584,
+   "changePct": 9.98,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 2,
+   "creatorCount": 1,
    "sameDirectionCount": 0,
-   "mentionCount": 3,
-   "latestDate": "2026-12-14",
-   "latestLabel": "12/14",
+   "mentionCount": 1,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
    "creatorViews": [
     {
-     "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "再次被列入可能踩線客戶的猜測名單。節目強調身分未定，投資人情緒先行緊張。",
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "華城 450 劇本段落，談預先寫好的進出場劇本，未給明確方向。",
      "stance": "mention",
      "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "note": "海外與區域雲端客戶曝險較一線 CSP 供應商高，較易受出口管制與調查牽連，態度謹慎。",
-     "stance": "neutral",
-     "strength": "weak"
     }
    ],
    "history": [
     {
-     "creator": "yutinghao",
-     "date": "2026-12-09",
-     "label": "12/09",
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
      "stance": "mention",
      "strength": "medium"
-    },
+    }
+   ]
+  },
+  {
+   "symbol": "WOLF",
+   "name": "Wolfspeed",
+   "market": "us",
+   "currency": "USD",
+   "sector": "半導體製造/設備",
+   "close": 21.63999938964844,
+   "changePct": 6.08,
+   "closeDate": "2026-12-16",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
     {
-     "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "WOLF 圖形尖尖的，他一向不愛尖尖的圖形，未給方向。",
      "stance": "mention",
      "strength": "medium"
-    },
+    }
+   ],
+   "history": [
     {
-     "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2615",
+   "name": "萬海",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "傳產/金融/消費",
+   "close": 99.4,
+   "changePct": 6.88,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "萬海翻亞當只翻最近一段，慣性不同就無關，未給方向。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "SNDK",
+   "name": "SanDisk",
+   "market": "us",
+   "currency": "USD",
+   "sector": "記憶體/儲存",
+   "close": 92.01000213623048,
+   "changePct": 11.87,
+   "closeDate": "2026-12-16",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "SanDisk 四小時圖用 AI 找滿足區的例子，未給方向。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "3081",
+   "name": "聯亞",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "光通訊",
+   "close": 1560,
+   "changePct": 9.86,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "聯亞、Intel、統一證問答段落，未給明確方向。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2855",
+   "name": "統一證",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "傳產/金融/消費",
+   "close": 48.45,
+   "changePct": 2,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "同段問答，未給明確方向。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2609",
+   "name": "陽明",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "傳產/金融/消費",
+   "close": 58.7,
+   "changePct": 5.39,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "陽明卡卡，位置不乾淨先等。",
      "stance": "neutral",
-     "strength": "weak"
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2368",
+   "name": "金像電",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "其他",
+   "close": 718,
+   "changePct": 9.95,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-15",
+   "latestLabel": "12/15",
+   "creatorViews": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "金像電翻亞當到了，接近滿足區，先以出場規劃看待。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "neutral",
+     "strength": "medium"
     }
    ]
   },
@@ -3261,8 +3855,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "ETF/指數",
-   "close": 38056.83,
-   "changePct": 5.4146,
+   "close": 38267.23046875,
+   "changePct": 3.8,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -3299,8 +3893,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 6974.08,
-   "changePct": 1.1695,
+   "close": 6974.080078125,
+   "changePct": 1.17,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3337,8 +3931,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 9369.93,
-   "changePct": 5.9924,
+   "close": 9369.9296875,
+   "changePct": 5.99,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3375,8 +3969,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 23448.498,
-   "changePct": 1.4804,
+   "close": 23448.5,
+   "changePct": 1.48,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3413,8 +4007,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 47916.42,
-   "changePct": 0.4253,
+   "close": 47916.421875,
+   "changePct": 0.43,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3451,8 +4045,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 208.96,
-   "changePct": -0.6041,
+   "close": 208.9600067138672,
+   "changePct": 0.73,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3489,8 +4083,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 1331.11,
-   "changePct": -2.3648,
+   "close": 1331.1099853515625,
+   "changePct": -1.21,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3527,8 +4121,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 558.17,
-   "changePct": -0.5718,
+   "close": 558.1699829101562,
+   "changePct": 0.71,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3565,8 +4159,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 418.96,
-   "changePct": -2.2697,
+   "close": 418.9599914550781,
+   "changePct": 0.46,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3603,8 +4197,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 642.64,
-   "changePct": -2.1336,
+   "close": 642.6400146484375,
+   "changePct": 0.43,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3636,51 +4230,13 @@
    ]
   },
   {
-   "symbol": "MCD",
-   "name": "麥當勞",
-   "market": "us",
-   "currency": "USD",
-   "sector": "傳產/金融/消費",
-   "close": 279.0,
-   "changePct": -2.9633,
-   "closeDate": "2026-12-16",
-   "consensus7": 0,
-   "consensus14": 0,
-   "score100": 0,
-   "direction": "neutral",
-   "creatorCount": 1,
-   "sameDirectionCount": 0,
-   "mentionCount": 1,
-   "latestDate": "2026-12-14",
-   "latestLabel": "12/14",
-   "creatorViews": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "note": "僅作為市場反身性與光環效應的舉例提及，未給方向看法。",
-     "stance": "mention",
-     "strength": "weak"
-    }
-   ],
-   "history": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "stance": "mention",
-     "strength": "weak"
-    }
-   ]
-  },
-  {
    "symbol": "KO",
    "name": "可口可樂",
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 93.14,
-   "changePct": -0.3104,
+   "close": 93.13999938964844,
+   "changePct": -0.2,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3717,8 +4273,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "光通訊",
-   "close": 258.98,
-   "changePct": 2.7209,
+   "close": 258.9800109863281,
+   "changePct": 3.1,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3755,8 +4311,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 95.12,
-   "changePct": -1.583,
+   "close": 95.12000274658205,
+   "changePct": 2.79,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3788,51 +4344,13 @@
    ]
   },
   {
-   "symbol": "2377",
-   "name": "微星",
-   "market": "tw",
-   "currency": "TWD",
-   "sector": "AI 伺服器/組裝",
-   "close": 122.5,
-   "changePct": 2.0833,
-   "closeDate": "2026-12-17",
-   "consensus7": 0,
-   "consensus14": 0,
-   "score100": 0,
-   "direction": "neutral",
-   "creatorCount": 1,
-   "sameDirectionCount": 0,
-   "mentionCount": 1,
-   "latestDate": "2026-12-14",
-   "latestLabel": "12/14",
-   "creatorViews": [
-    {
-     "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "note": "海外與區域雲端客戶曝險較高，較易受管制與調查影響，態度謹慎未給明確方向。",
-     "stance": "neutral",
-     "strength": "weak"
-    }
-   ],
-   "history": [
-    {
-     "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "stance": "neutral",
-     "strength": "weak"
-    }
-   ]
-  },
-  {
    "symbol": "MRVL",
    "name": "邁威爾 Marvell",
    "market": "us",
    "currency": "USD",
    "sector": "AI 晶片",
-   "close": 159.15,
-   "changePct": 7.891,
+   "close": 159.14999389648438,
+   "changePct": 6.7,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3869,8 +4387,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "光通訊",
-   "close": 630.44,
-   "changePct": 9.6322,
+   "close": 630.4400024414062,
+   "changePct": 7.72,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -3907,8 +4425,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "半導體製造/設備",
-   "close": 4010.0,
-   "changePct": 6.2252,
+   "close": 4010,
+   "changePct": 6.23,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -3945,8 +4463,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "ETF/指數",
-   "close": 200.05,
-   "changePct": 4.5193,
+   "close": 202.15,
+   "changePct": 4.07,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -3983,16 +4501,16 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 136.84,
-   "changePct": 5.7823,
+   "close": 136.83999633789062,
+   "changePct": 6.57,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 1,
+   "mentionCount": 2,
    "latestDate": "2026-12-10",
    "latestLabel": "12/10",
    "creatorViews": [
@@ -4003,9 +4521,24 @@
      "note": "被建議為不想在個股間擇時者的分散布局工具。參與半導體趨勢的同時降低單一個股風險。",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "note": "同段談邊界，未給方向。",
+     "stance": "mention",
+     "strength": "medium"
     }
    ],
    "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "stance": "mention",
+     "strength": "medium"
+    },
     {
      "creator": "jenny",
      "date": "2026-12-10",
@@ -4021,8 +4554,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 432.29,
-   "changePct": 4.1964,
+   "close": 432.2900085449219,
+   "changePct": 5.54,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -4059,8 +4592,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 468.0,
-   "changePct": 1.5184,
+   "close": 507,
+   "changePct": 9.98,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -4097,8 +4630,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 69.0,
-   "changePct": 6.3174,
+   "close": 71.3,
+   "changePct": 9.86,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -4135,8 +4668,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 147.5,
-   "changePct": 0.3401,
+   "close": 155.5,
+   "changePct": 5.78,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -4173,8 +4706,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 120.0,
-   "changePct": 0.8403,
+   "close": 128,
+   "changePct": 7.56,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -4211,8 +4744,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 64.8,
-   "changePct": 4.5161,
+   "close": 66.8,
+   "changePct": 7.74,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -4249,8 +4782,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 24.6,
-   "changePct": 1.0267,
+   "close": 24.8,
+   "changePct": 1.85,
    "closeDate": "2026-12-17",
    "consensus7": 0,
    "consensus14": 0,
@@ -4287,8 +4820,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 235.13,
-   "changePct": 3.4266,
+   "close": 235.1300048828125,
+   "changePct": 1.46,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -4325,8 +4858,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 292.01,
-   "changePct": -0.7073,
+   "close": 292.010009765625,
+   "changePct": 0.55,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -4363,8 +4896,8 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 455.27,
-   "changePct": 5.8447,
+   "close": 455.2699890136719,
+   "changePct": 3.56,
    "closeDate": "2026-12-16",
    "consensus7": 0,
    "consensus14": 0,
@@ -4391,6 +4924,294 @@
      "date": "2026-12-09",
      "label": "12/09",
      "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2327",
+   "name": "國巨",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "其他",
+   "close": 351,
+   "changePct": 4.31,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-08",
+   "latestLabel": "12/08",
+   "creatorViews": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "note": "國巨 358、340 出現長下影線，是跌不下去的跡象之一，但仍要等邊界確認。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2308",
+   "name": "台達電",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "電力/散熱",
+   "close": 1035,
+   "changePct": 6.59,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-08",
+   "latestLabel": "12/08",
+   "creatorViews": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "note": "台達電尾盤拉上、穿越線位置被拿來當標準圖例子，方向等確認不追。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2408",
+   "name": "南亞科",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "記憶體/儲存",
+   "close": 317.5,
+   "changePct": 5.83,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-08",
+   "latestLabel": "12/08",
+   "creatorViews": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "note": "南亞科與月底月初效應段落，未給明確方向。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-08",
+     "label": "12/08",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2002",
+   "name": "中鋼",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "傳產/金融/消費",
+   "close": 17.1,
+   "changePct": 0.88,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 0,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-01",
+   "latestLabel": "12/01",
+   "creatorViews": [],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-01",
+     "label": "12/01",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "2345",
+   "name": "智邦",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "光通訊",
+   "close": 1830,
+   "changePct": 7.65,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 0,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-01",
+   "latestLabel": "12/01",
+   "creatorViews": [],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-01",
+     "label": "12/01",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "MSTR",
+   "name": "Strategy (MicroStrategy)",
+   "market": "us",
+   "currency": "USD",
+   "sector": "其他",
+   "close": 53.630001068115234,
+   "changePct": -5.51,
+   "closeDate": "2026-12-16",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 0,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-01",
+   "latestLabel": "12/01",
+   "creatorViews": [],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-01",
+     "label": "12/01",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "1477",
+   "name": "聚陽",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "傳產/金融/消費",
+   "close": 297.5,
+   "changePct": 7.79,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 0,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-01",
+   "latestLabel": "12/01",
+   "creatorViews": [],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-01",
+     "label": "12/01",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "1476",
+   "name": "儒鴻",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "傳產/金融/消費",
+   "close": 396.5,
+   "changePct": 2.59,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 0,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-01",
+   "latestLabel": "12/01",
+   "creatorViews": [],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-01",
+     "label": "12/01",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "symbol": "3715",
+   "name": "定穎投控",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "其他",
+   "close": 170,
+   "changePct": 6.58,
+   "closeDate": "2026-12-17",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 0,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-01",
+   "latestLabel": "12/01",
+   "creatorViews": [],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-01",
+     "label": "12/01",
+     "stance": "mention",
      "strength": "medium"
     }
    ]

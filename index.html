@@ -129,7 +129,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const stanceZh={bullish:'看多',bearish:'看空',neutral:'中立',mention:'提及'};
-const creatorZh={gooaye:'股癌',yutinghao:'游庭皓',jenny:'財女珍妮'};
+const creatorZh={gooaye:'股癌',yutinghao:'游庭皓',jenny:'財女珍妮',laoyu:'老余'};
 const dirArrow=d=>d==='bullish'?'▲':d==='bearish'?'▼':'●';
 const fmt=(n,d=2)=>n==null?'—':Number(n).toLocaleString('zh-TW',{minimumFractionDigits:d,maximumFractionDigits:d});
 const pct=n=>n==null?'—':(n>0?'+':'')+Number(n).toFixed(2)+'%';
@@ -160,7 +160,7 @@ function render(){
   const targets=(o.topTargets||[]).length?(o.topTargets||[]).slice(0,5):(d.cards||[]).slice().sort((a,b)=>Math.abs(b.score100??0)-Math.abs(a.score100??0)).slice(0,5);
   const updated=(d.meta?.updatedAt||'').replace('T',' ').slice(0,16)||'—',priceDate=d.meta?.priceDate||'—';
   const scoreClass=n=>n>0?'bullish':n<0?'bearish':'neutral',signed=n=>(Number(n)>0?'+':'')+String(n??'—');
-  const creatorCardOrder=['yutinghao','jenny','gooaye'];
+  const creatorCardOrder=['yutinghao','jenny','gooaye','laoyu'];
   const creatorCards=creatorCardOrder.map(k=>(d.creators||[]).find(c=>c.creator===k)).filter(Boolean).map(c=>{
     const s=c.stance==='bullish'||String(c.stanceLabel||'').includes('偏多')?'bullish':c.stance==='bearish'||String(c.stanceLabel||'').includes('偏空')?'bearish':'neutral';
     const eps=(d.episodes||[]).filter(e=>e.creator===c.creator).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
@@ -179,7 +179,7 @@ function render(){
     return '<details class="creator-card"><summary aria-label="'+esc(c.name+'，點看當集詳細資訊')+'"><div class="creator-date">'+esc(c.latestDate||'—')+'</div><div class="creator-name">'+esc(c.name)+' <span class="badge '+s+'">'+esc(c.stanceLabel||'中性')+'</span></div><p class="creator-summary">'+esc(c.oneLiner||'目前沒有可顯示的最新摘要')+'</p><span class="creator-more">點看當集詳細 ▾</span></summary>'+detail+'</details>';
   }).join('');
   const targetRows=targets.map(t=>{
-    const card=(d.cards||[]).find(c=>c.symbol===t.symbol),names=(card?.creatorViews||[]).map(v=>creatorZh[v.creator]||v.creator).filter(Boolean).slice(0,3);
+    const card=(d.cards||[]).find(c=>c.symbol===t.symbol),names=(card?.creatorViews||[]).map(v=>creatorZh[v.creator]||v.creator).filter(Boolean).slice(0,4);
     const direction=t.direction||card?.direction||'neutral',score100=t.score100??card?.score100;
     return '<button type="button" class="focus-target" data-sym="'+esc(t.symbol)+'" aria-label="'+esc(t.symbol+' '+t.name+'，共識分數 '+signed(score100))+'"><span class="focus-target-top"><span class="focus-target-name">'+dirArrow(direction)+' '+esc(t.symbol)+' '+esc(t.name)+'</span><span class="badge '+esc(direction)+'">'+signed(score100)+'</span></span><span class="focus-target-sector">'+esc(t.sector||card?.sector||'')+'</span><span class="focus-target-sources">'+(names.length?'近期觀點：'+esc(names.join('、')):'重點追蹤標的')+'</span></button>';
   }).join('')||'<p class="empty-state">目前沒有重點標的。</p>';
@@ -187,7 +187,7 @@ function render(){
   const allSectors=[...(d.sectors||[])];
   const equitySectors=allSectors.filter(s=>!['ETF/指數','ETF／指數'].includes(s.sector));
   const indexSectors=allSectors.filter(s=>['ETF/指數','ETF／指數'].includes(s.sector));
-  const creatorOrder=['yutinghao','jenny','gooaye'];
+  const creatorOrder=['yutinghao','jenny','gooaye','laoyu'];
   const creators=creatorOrder.map(k=>(d.creators||[]).find(c=>c.creator===k)).filter(Boolean);
   const episodeGroups=creatorOrder.map(k=>{
     const creator=(d.creators||[]).find(c=>c.creator===k);
@@ -206,7 +206,7 @@ function render(){
   const sectorMembers=sector=>(d.cards||[]).filter(c=>normSector(c.sector)===normSector(sector)).slice().sort((a,b)=>(b.score100??-999)-(a.score100??-999));
   const sectorRows=list=>list.slice().sort((a,b)=>(b.score14??0)-(a.score14??0)).map(s=>{const members=sectorMembers(s.sector);const rows=members.map(c=>'<button type="button" class="row" data-sym="'+esc(c.symbol)+'" aria-label="'+esc(c.symbol+' '+c.name+'，'+(dirZh[c.direction]||'中立')+'，收盤 '+fmt(c.close)+'，漲跌 '+pct(c.changePct)+'，共識分數 '+signed(c.score100))+'"><span class="sym">'+dirArrow(c.direction)+' '+esc(c.symbol)+'</span><span class="nm">'+esc(c.name)+'・'+esc(dirZh[c.direction]||'中立')+'</span><span>'+fmt(c.close)+'</span><span class="'+cls(c.changePct)+'">'+pct(c.changePct)+'</span><span class="badge '+esc(c.direction)+'">'+signed(c.score100)+'</span></button>').join('');return '<details class="sector-item"><summary class="sector-row" aria-label="'+esc(s.sector)+'，'+esc(s.tickerCount??members.length)+' 檔，點開看對應標的"><span class="sector-name">'+esc(s.sector)+'</span><span class="sector-count">'+esc(s.tickerCount??members.length)+' 檔</span><span class="sector-score '+scoreClass(s.score100)+'">'+signed(s.score100)+'</span></summary><div class="sector-members">'+(rows||'<p class="empty-state">目前沒有對應標的資料。</p>')+'</div></details>'}).join('')||'<p class="empty-state">目前沒有可用族群資料。</p>';
   $('#app').innerHTML=[
-    '<section class="hero-panel" id="overview" aria-labelledby="app-title"><p class="hero-kicker">Consensus Radar</p><h1 id="app-title">共識雷達</h1><p class="hero-subtitle">財經創作者觀點追蹤</p>',
+    '<section class="hero-panel" id="overview" aria-labelledby="app-title"><p class="hero-kicker">Consensus Radar</p><h1 id="app-title">共識雷達</h1><p class="hero-subtitle">股癌 × 游庭皓 × 財女珍妮 × 老余・創作者共識追蹤</p>',
     '<div class="hero-score-row"><div class="hero-score">'+signed(score)+'</div><div class="hero-score-meta"><span class="hero-score-label">共識方向指數</span><span class="direction-label '+sentiment+'">'+esc(o.directionLabel||'中性')+'</span></div></div>',
     '<div class="direction-gauge" role="img" aria-label="共識方向量表 '+esc(o.directionLabel||'中性')+'"><div class="direction-pin" style="margin-left:'+pos+'%"></div></div><div class="direction-zones"><span>強空</span><span>偏空</span><span>中性</span><span>偏多</span><span>強多</span></div>',
     '<div class="hero-summary"><p class="hero-summary-label">最近市場共識摘要</p><p>'+esc(o.headline||'暫無共識摘要')+'</p></div><div class="hero-meta"><span>資料更新 '+esc(updated)+'</span><span>股價至 '+esc(priceDate)+'</span></div></section>',
@@ -229,7 +229,7 @@ function render(){
       '<details class="disclosure" id="watch-card"><summary>'+cardSummary('我的自選','同步於此裝置')+'</summary><div class="disclosure-body"><div id="watchlistMount"></div></div></details>'+
       '<details class="disclosure" id="all-targets"><summary>'+cardSummary('全部標的',stocks.length+' 檔標的')+'</summary><div class="disclosure-body"><div class="controls"><input id="q" type="search" aria-label="搜尋股票代號或名稱" placeholder="搜尋代號或名稱"><select id="f" aria-label="依共識方向篩選"><option value="">全部方向</option><option value="bullish">看多</option><option value="bearish">看空</option><option value="neutral">中立</option><option value="divergent">分歧</option></select><select id="sort" aria-label="標的排序"><option value="score">依分數</option><option value="recent">依最新提及</option><option value="change">依漲跌幅</option></select></div><div id="rows" class="stock-list" aria-live="polite"></div></div></details></section>',
     '<section class="content-section" id="episodes">'+sectionHead('EPISODES','節目追蹤')+episodeGroups+
-      '<details class="disclosure"><summary>'+cardSummary('計分方式','資料說明')+'</summary><div class="disclosure-body"><p class="small">近 7／14 天看法加權：看多 +1、看空 −1、中立 0、僅提及 +0.25；同一創作者同標的以最近看法為主、舊看法衰減。方向指數 −100～+100，由共識與單人方向綜合推估。計分方式沿用既有演算法。</p></div></details></section>'
+      '<details class="disclosure"><summary>'+cardSummary('規則','四位創作者')+'</summary><div class="disclosure-body"><p class="small">四位創作者：股癌、游庭皓、財女珍妮、老余。共識榜至少兩位創作者方向一致才成立；分歧榜為同時出現看多與看空。近 7／14 天看法加權：看多 +1、看空 −1、中立 0、僅提及 +0.25；同一創作者同標的以最近看法為主、舊看法衰減。方向指數 −100～+100，由共識與單人方向綜合推估。</p><p class="small">老余（老余的金融筆記）：週二 20:45【老余交易夜】直播、週四 21:00 短片；週三與週五的平日更新併入。無公開逐字稿站，依 YouTube 公開章節判讀並在摘要標明，方向判讀保守。</p></div></details></section>'
   ].join('');
   document.querySelectorAll('.quick-nav a').forEach(link=>link.addEventListener('click',event=>{
     event.preventDefault();

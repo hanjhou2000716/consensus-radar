@@ -11,8 +11,8 @@ import json
 from typing import Any
 
 WEBSITE_URL = "https://hanjhou2000716.github.io/consensus-radar/"
-CREATOR_ORDER = ("yutinghao", "jenny", "gooaye")
-CREATOR_LABELS = {"yutinghao": "🦉 游庭皓", "jenny": "🦋 財女珍妮", "gooaye": "🐳 股癌"}
+CREATOR_ORDER = ("yutinghao", "jenny", "gooaye", "laoyu")
+CREATOR_LABELS = {"yutinghao": "🦉 游庭皓", "jenny": "🦋 財女珍妮", "gooaye": "🐳 股癌", "laoyu": "🐢 老余"}
 PRICE_KEYS = {"close", "changePct", "closeDate"}
 
 
