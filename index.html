@@ -26,6 +26,24 @@
 .card,.creator-card,details,.watch-section,.focus-target{border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:0 2px 8px rgba(29,48,68,.035)}.up{color:var(--price-up)}.down{color:var(--price-down)}.flat{color:var(--muted)}
 .target-grid{display:grid;grid-template-columns:1fr;gap:7px}.focus-target{display:grid;gap:4px;width:100%;min-width:0;padding:10px 11px;color:var(--ink);text-align:left;cursor:pointer}.focus-target:hover{border-color:var(--accent)}.focus-target-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.focus-target-name{min-width:0;font-size:.83rem;font-weight:800;overflow-wrap:anywhere}.focus-target-sector,.focus-target-sources{color:var(--muted);font-size:.7rem;line-height:1.4;overflow-wrap:anywhere}.row{display:flex;min-width:0;align-items:center;gap:10px;width:100%;margin:0;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:var(--card);color:var(--ink);font-size:.84rem;text-align:left;cursor:pointer}.row:hover{border-color:var(--accent)}.row .sym{min-width:54px;font-weight:800;white-space:nowrap}.row .nm{flex:1;min-width:0;color:var(--muted);font-size:.78rem}.badge{display:inline-flex;min-height:25px;flex:0 0 auto;align-items:center;justify-content:center;padding:3px 8px;border:1px solid var(--line);border-radius:999px;background:var(--card-strong);color:var(--muted);font-size:.69rem;font-weight:800;white-space:nowrap}.badge.bullish{border-color:#b3c9d6;background:var(--accent-soft);color:var(--accent)}.badge.bearish{border-color:#e6c6b1;background:var(--orange-soft);color:var(--consensus-bearish)}.badge.neutral,.badge.mention{border-color:var(--line);background:#e7e5df;color:#67665f}
 .creator-grid{display:grid;grid-template-columns:1fr;gap:7px}.creator-card{min-width:0;padding:13px}.creator-date{color:var(--muted);font-size:.68rem;font-variant-numeric:tabular-nums}.creator-name{margin:4px 0 7px;color:var(--ink);font-size:.9rem;font-weight:800}.creator-summary{margin:0;color:var(--muted);font-size:.76rem;line-height:1.55;overflow-wrap:anywhere}
+#creators .creator-card{margin:0;padding:0;overflow:hidden}
+#creators .creator-card>summary{display:block;min-height:44px;padding:13px;cursor:pointer}
+#creators .creator-card>summary::before,#creators .creator-card>summary::after{content:none!important;display:none!important}
+.creator-more{display:inline-block;margin-top:8px;color:var(--orange);font-size:.7rem;font-weight:800}
+#creators .creator-card[open] .creator-more{display:none}
+.creator-detail{padding:12px 13px 13px;border-top:1px solid var(--line)}
+.creator-detail h3{margin:0 0 6px;color:var(--ink);font-size:.84rem;line-height:1.5;overflow-wrap:anywhere}
+.creator-detail .ep-meta{margin:0 0 8px;color:var(--muted);font-size:.7rem;font-weight:700}
+.creator-detail .ep-summary{margin:0;color:var(--muted);font-size:.76rem;line-height:1.6;overflow-wrap:anywhere}
+.creator-detail .mention-head{margin:12px 0 7px;color:var(--accent);font-size:.74rem;font-weight:850}
+.mention-list{display:grid;gap:7px}
+.mention-row{display:grid;gap:4px;width:100%;min-width:0;min-height:44px;padding:9px 10px;border:1px solid var(--line);border-radius:11px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer}
+.mention-row:hover{border-color:var(--accent)}
+.mention-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.mention-top b{min-width:0;font-size:.8rem;overflow-wrap:anywhere}
+.mention-note{color:var(--muted);font-size:.73rem;line-height:1.5;overflow-wrap:anywhere}
+.creator-detail .ep-source{margin:10px 0 0;font-size:.74rem}
+
 .sector-list{display:grid;gap:7px}.sector-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:10px;min-height:44px;padding:8px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card)}.sector-name{min-width:0;color:var(--ink);font-size:.82rem;font-weight:700;overflow-wrap:anywhere}.sector-count{color:var(--muted);font-size:.72rem;white-space:nowrap}.sector-score{min-width:56px;color:var(--muted);font-size:.78rem;font-variant-numeric:tabular-nums;font-weight:800;text-align:right;white-space:nowrap}.sector-score.bullish{color:var(--accent)}.sector-score.bearish{color:var(--consensus-bearish)}
 .controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.controls input,.controls select{width:100%;min-width:0;min-height:44px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:.83rem}.controls input{grid-column:1/-1}.stock-list{display:grid;gap:7px}#rows .row{min-height:54px}.empty-state,.status-message{margin:10px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--muted);font-size:.82rem}.empty-state[role="alert"],.status-message.error{border-color:#e6c6b1;background:var(--orange-soft);color:var(--consensus-bearish)}
 .watch-section{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);scroll-margin-top:18px}.watchlist-status:empty{display:none}.watchlist-status{color:var(--muted);font-size:.76rem}.watchlist-rows{display:grid;gap:7px}.watchlist-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.watch-button,.watchlist-action{display:inline-flex;min-height:42px;align-items:center;justify-content:center;gap:6px;padding:8px 12px;border:1px solid var(--accent);border-radius:10px;background:var(--card);color:var(--accent);font-size:.8rem;font-weight:800;cursor:pointer}.watch-button[aria-pressed="true"]{border-color:var(--orange);background:var(--orange-soft);color:var(--consensus-bearish)}.watch-button:disabled,.watchlist-action:disabled{cursor:wait;opacity:.65}.watch-change{font-size:.75rem;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -145,7 +163,20 @@ function render(){
   const creatorCardOrder=['yutinghao','jenny','gooaye'];
   const creatorCards=creatorCardOrder.map(k=>(d.creators||[]).find(c=>c.creator===k)).filter(Boolean).map(c=>{
     const s=c.stance==='bullish'||String(c.stanceLabel||'').includes('偏多')?'bullish':c.stance==='bearish'||String(c.stanceLabel||'').includes('偏空')?'bearish':'neutral';
-    return '<article class="creator-card"><div class="creator-date">'+esc(c.latestDate||'—')+'</div><div class="creator-name">'+esc(c.name)+' <span class="badge '+s+'">'+esc(c.stanceLabel||'中性')+'</span></div><p class="creator-summary">'+esc(c.oneLiner||'目前沒有可顯示的最新摘要')+'</p></article>';
+    const eps=(d.episodes||[]).filter(e=>e.creator===c.creator).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+    const ep=eps.find(e=>e.date===c.latestDate)||eps[0]||{};
+    const stanceRank={bullish:0,bearish:1,neutral:2,mention:3};
+    const mentions=(d.cards||[]).flatMap(card=>(card.creatorViews||[]).filter(v=>v.creator===c.creator&&v.date===(ep.date||c.latestDate)).map(v=>({card,v})))
+      .sort((a,b)=>(stanceRank[a.v.stance]??4)-(stanceRank[b.v.stance]??4)||String(a.card.symbol).localeCompare(String(b.card.symbol)));
+    const mentionRows=mentions.map(({card,v})=>'<button type="button" class="mention-row" data-sym="'+esc(card.symbol)+'" aria-label="'+esc(card.symbol+' '+card.name+'，'+(stanceZh[v.stance]||v.stance)+'，點看標的詳細')+'"><span class="mention-top"><b>'+dirArrow(v.stance)+' '+esc(card.symbol)+' '+esc(card.name)+'</b><span class="badge '+esc(v.stance)+'">'+esc(stanceZh[v.stance]||v.stance)+'</span></span>'+(v.note?'<span class="mention-note">'+esc(v.note)+'</span>':'')+'</button>').join('');
+    const detail='<div class="creator-detail"><p class="ep-meta">當集詳細'+(ep.label?'・'+esc(ep.label):'')+(ep.date?'・'+esc(ep.date):'')+'</p>'
+      +'<h3>'+esc(ep.title||c.latestTitle||'最新一集')+'</h3>'
+      +'<p class="ep-summary">'+esc(ep.summary||c.oneLiner||'目前沒有節目摘要')+'</p>'
+      +'<p class="mention-head">本集提及標的（'+mentions.length+'）</p>'
+      +(mentionRows?'<div class="mention-list">'+mentionRows+'</div>':'<p class="empty-state">本集沒有標的紀錄。</p>')
+      +(ep.sourceUrl?'<p class="ep-source">來源：<a href="'+esc(ep.sourceUrl)+'" target="_blank" rel="noopener">公開逐字稿／摘要</a></p>':'')
+      +'</div>';
+    return '<details class="creator-card"><summary aria-label="'+esc(c.name+'，點看當集詳細資訊')+'"><div class="creator-date">'+esc(c.latestDate||'—')+'</div><div class="creator-name">'+esc(c.name)+' <span class="badge '+s+'">'+esc(c.stanceLabel||'中性')+'</span></div><p class="creator-summary">'+esc(c.oneLiner||'目前沒有可顯示的最新摘要')+'</p><span class="creator-more">點看當集詳細 ▾</span></summary>'+detail+'</details>';
   }).join('');
   const targetRows=targets.map(t=>{
     const card=(d.cards||[]).find(c=>c.symbol===t.symbol),names=(card?.creatorViews||[]).map(v=>creatorZh[v.creator]||v.creator).filter(Boolean).slice(0,3);
@@ -182,7 +213,7 @@ function render(){
     '<nav class="quick-nav" aria-label="Consensus Radar 快速導覽"><a href="#highlights">重點</a><a href="#sectors">族群</a><a href="#list">標的</a><a href="#episodes">節目</a></nav>',
     '<section class="content-section" id="highlights">'+sectionHead('HIGHLIGHTS','共識重點')+
       '<details class="disclosure" id="highlight-targets" open><summary>'+cardSummary('重點標的','TOP 5')+'</summary><div class="disclosure-body target-grid">'+targetRows+'</div></details>'+
-      '<details class="disclosure" id="creators" open><summary>'+cardSummary('三位創作者看法','更新至 '+esc((d.meta?.updatedAt||'').slice(5,10).replace('-','/')))+'</summary><div class="disclosure-body creator-grid">'+(creatorCards||'<p class="empty-state">目前沒有創作者摘要。</p>')+'</div></details>'+
+      '<details class="disclosure" id="creators" open><summary>'+cardSummary('創作者洞見','更新至 '+esc((d.meta?.updatedAt||'').slice(5,10).replace('-','/')))+'</summary><div class="disclosure-body creator-grid">'+(creatorCards||'<p class="empty-state">目前沒有創作者摘要。</p>')+'</div></details>'+
       '<details class="disclosure" id="direction-verify" open><summary>'+cardSummary('方向指數驗證','每日記錄・樣本累積中')+'</summary><div class="disclosure-body">'+
       '<div class="dir-controls"><span class="dir-group" role="group" aria-label="大盤選擇"><button type="button" data-dir-market="twii" aria-pressed="true">台股加權</button><button type="button" data-dir-market="ixic" aria-pressed="false">那斯達克</button></span>'+
       '<span class="dir-group" role="group" aria-label="均線顯示"><button type="button" data-dir-ma="5" aria-pressed="true">週線</button><button type="button" data-dir-ma="20" aria-pressed="true">月線</button></span></div>'+
