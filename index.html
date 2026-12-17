@@ -174,6 +174,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .view .vmeta{color:var(--muted);font-size:.8rem}
 .view p{margin:8px 0 0;line-height:1.75;font-size:.92rem}
 .view .vsrc{margin-top:6px;font-size:.85rem}
+.view.missing{opacity:.65}.view.missing p{color:var(--muted)}
+.conf-line{color:var(--muted);font-size:.8rem;margin:10px 0 0}
+.drawer-sec{border-top:1px solid var(--line);margin-top:8px}
+.drawer-sec summary{display:flex;align-items:center;gap:10px;padding:16px 2px;cursor:pointer;list-style:none}
+.drawer-sec summary::-webkit-details-marker{display:none}
+.drawer-sec .sec-t{font-size:1.02rem;font-weight:850}
+.drawer-sec .sec-sub{color:var(--muted);font-size:.82rem}
+.drawer-sec .sec-plus{margin-left:auto;width:36px;height:36px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;font-size:1.1rem;color:var(--muted)}
+.drawer-sec[open ] .sec-plus{transform:rotate(45deg)}
+.tl-row{display:grid;grid-template-columns:52px 40px 1fr auto;gap:10px;align-items:center;padding:10px 2px;border-top:1px dashed var(--line);font-size:.88rem}
+.tl-row .tl-d{color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums}
+.tl-row .tl-r{font-weight:800;font-variant-numeric:tabular-nums}
+.score-chart{width:100%;height:auto;display:block;margin:4px 0 8px}
 </style>
 </head>
 <body>
@@ -213,22 +226,46 @@ function openCard(c){
   const order=['gooaye','yutinghao','jenny','laoyu'],dotZh={gooaye:'股',yutinghao:'皓',jenny:'珍',laoyu:'余'};
   const byCreator={};(c.creatorViews||[]).forEach(v=>byCreator[v.creator]=v);
   const dots=order.map(k=>{const v=byCreator[k];return '<span class="cdot '+(v?esc(v.stance):'none')+'" title="'+esc(creatorZh[k])+'">'+dotZh[k]+'</span>'}).join('');
-  const views=order.filter(k=>byCreator[k]).map(k=>{const v=byCreator[k];const ep=(DATA.episodes||[]).find(e=>e.creator===k&&e.date===v.date);
-    return '<div class="view"><span class="cdot '+esc(v.stance)+'">'+dotZh[k]+'</span><div><div class="vhead"><span class="vname">'+esc(creatorZh[k])+'</span><span class="badge '+esc(v.stance)+'">'+(v.stance==='mention'?'— 僅提及':esc(stanceZh[v.stance]||v.stance))+'</span><span class="vmeta">'+esc(v.label)+'・'+esc(String(v.date||'').slice(5).replace('-','/'))+'</span></div><p>'+esc(v.note)+'</p>'+(ep&&ep.sourceUrl?'<div class="vsrc"><a href="'+esc(ep.sourceUrl)+'" target="_blank" rel="noopener">來源</a></div>':'')+'</div></div>'}).join('');
+  const views=order.map(k=>{const v=byCreator[k];
+    if(!v)return '<div class="view missing"><span class="cdot none">'+dotZh[k]+'</span><div><p>'+esc(creatorZh[k])+'：近兩週未提到</p></div></div>';
+    const ep=(DATA.episodes||[]).find(e=>e.creator===k&&e.date===v.date);
+    const stZh=v.stance==='mention'?'— 僅提及':(stanceZh[v.stance]||v.stance)+(v.strength?'・'+({strong:'強',medium:'中',weak:'弱'}[v.strength]||v.strength):'');
+    return '<div class="view"><span class="cdot '+esc(v.stance)+'">'+dotZh[k]+'</span><div><div class="vhead"><span class="vname">'+esc(creatorZh[k])+'</span><span class="badge '+esc(v.stance)+'">'+esc(stZh)+'</span><span class="vmeta">'+esc(v.label)+'・'+esc(String(v.date||'').slice(5).replace('-','/'))+'</span></div><p>'+esc(v.note)+'</p>'+(ep&&ep.sourceUrl?'<div class="vsrc"><a href="'+esc(ep.sourceUrl)+'" target="_blank" rel="noopener">來源</a></div>':'')+'</div></div>'}).join('');
   const sc=Number(c.score100||0),pos=Math.max(0,Math.min(100,(sc+100)/2));
   const dirLabel=sc>=60?'強多':sc>=20?'偏多':sc<=-60?'強空':sc<=-20?'偏空':'中性';
   const hist=(c.history||[]).slice().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
   const firstD=hist[0]?.date,lastD=hist[hist.length-1]?.date,md=d=>d?String(d).slice(5).replace('-','/')+' 起':'—';
   const signed2=n=>n==null?'—':(n>0?'+':'')+Number(n).toFixed(2);
+  const ph=(c.priceHistory||[]).slice().sort((a,b)=>String(a[0]).localeCompare(String(b[0])));
+  const basePx=d=>{let b=null;for(const [pd,px] of ph){if(pd<=d)b=px;else break}return b??(ph[0]?ph[0][1]:null)};
+  const retSince=d=>{const b=basePx(d);return (b&&c.close!=null)?(c.close/b-1)*100:null};
+  const retLatest=retSince(lastD),retFirst=retSince(firstD);
+  const retCell=r=>r==null?'—':'<span class="'+cls(r)+'">'+pct(r)+'</span>';
+  const tlRows=hist.slice().reverse().map(h=>{const r=retSince(h.date);
+    return '<div class="tl-row"><span class="tl-d">'+esc(String(h.date).slice(5).replace('-','/'))+'</span><span class="cdot '+esc(h.stance)+'" style="width:30px;height:30px;font-size:.78rem">'+dotZh[h.creator]+'</span><span>'+esc(creatorZh[h.creator]||h.creator)+' <span class="badge '+esc(h.stance)+'">'+esc(h.stance==='mention'?'僅提及':(stanceZh[h.stance]||h.stance))+'</span> <span class="vmeta">'+esc(h.label||'')+'</span></span><span class="tl-r '+cls(r)+'">'+pct(r)+'</span></div>'}).join('');
+  const chartPts=ph.filter(([pd])=>!firstD||pd>=firstD);
+  let chart='';
+  if(chartPts.length>1&&basePx(firstD)){
+    const b0=basePx(firstD),vals=chartPts.map(([pd,px])=>[(px/b0-1)*100,pd]);
+    const mn=Math.min(0,...vals.map(v=>v[0])),mx=Math.max(0,...vals.map(v=>v[0])),pad=(mx-mn)*0.15||1;
+    const X=i=>8+i*(304/(vals.length-1)),Y=v=>8+(mx+pad-v)/((mx-mn)+2*pad)*84;
+    const line=vals.map((v,i)=>X(i).toFixed(1)+','+Y(v[0]).toFixed(1)).join(' ');
+    const marks=hist.map(h=>{const i=chartPts.findIndex(([pd])=>pd>=h.date);if(i<0)return'';const col=h.stance==='bullish'?'#b45a3c':h.stance==='bearish'?'#4e7d63':'#7d97ad';
+      return '<circle cx="'+X(i).toFixed(1)+'" cy="'+Y(vals[i][0]).toFixed(1)+'" r="4" fill="'+col+'" stroke="#fff" stroke-width="1.5"><title>'+esc(h.date)+' '+esc(creatorZh[h.creator]||'')+'</title></circle>'}).join('');
+    chart='<svg class="score-chart" viewBox="0 0 320 104" role="img" aria-label="首次提到後漲跌走勢"><line x1="8" x2="312" y1="'+Y(0).toFixed(1)+'" y2="'+Y(0).toFixed(1)+'" stroke="#d8dee6" stroke-dasharray="3 3"/><polyline points="'+line+'" fill="none" stroke="#b45a3c" stroke-width="2"/>'+marks+'<text x="8" y="102" font-size="9" fill="#7d8a99">'+esc(String(firstD).slice(5).replace('-','/'))+' 首次提到</text><text x="312" y="102" font-size="9" fill="#7d8a99" text-anchor="end">'+esc(String(c.closeDate||'').slice(5).replace('-','/'))+' '+pct(retFirst)+'</text></svg>';
+  }
+  const timeline='<details class="drawer-sec"><summary><span class="sec-t">提及時間軸</span><span class="tag-row" style="margin:0"><span>'+hist.length+' 次</span></span><span class="sec-sub">最近 '+esc(String(lastD||'').slice(5).replace('-','/'))+'</span><span class="sec-plus">+</span></summary>'+(tlRows||'<p class="empty-state">尚無提及紀錄</p>')+'</details>';
+  const scoreSec='<details class="drawer-sec"><summary><span class="sec-t">分數與提到後漲跌</span><span class="sec-plus">+</span></summary><div class="sec-sub" style="padding:0 2px 8px">14 天共識 '+signed2(c.consensus14)+'・最近提到後 '+pct(retLatest)+'・首次提到後 '+pct(retFirst)+'</div>'+chart+tlRows+'</details>';
   $('#drawerPanel').innerHTML='<button class="drawer-close" type="button" aria-label="關閉標的詳細資料" onclick="closeDrawer()">✕</button>'+
     '<h2 class="drawer-title" id="drawer-title" data-sym="'+esc(c.symbol)+'">'+esc(c.name)+' <span class="sym">'+esc(c.symbol)+'</span></h2>'+
     '<span class="sector-pill">'+esc(c.sector||'')+(c.market?'・'+(c.market==='tw'?'台股':'美股'):'')+'</span>'+
     '<div class="drawer-price"><span class="px">'+fmt(c.close)+'</span><span class="chg '+cls(c.changePct)+'">'+dirArrow(c.direction)+' '+pct(c.changePct)+'</span><span class="cdate">'+esc(String(c.closeDate||'').slice(5).replace('-','/'))+' 收盤</span></div>'+
     '<div class="gauge-row"><span class="gauge-label">'+dirArrow(c.direction)+' '+dirLabel+'</span><div class="gauge"><i style="left:'+pos+'%"></i></div><span class="gauge-score">'+(sc>0?'+':'')+sc+'</span></div>'+
-    '<div class="tag-row"><span>'+(c.sameDirectionCount>=2?c.sameDirectionCount+' 人同向共識':'單人'+(c.direction==='bearish'?'偏空':'偏多'))+'</span><span>'+esc(c.sameDirectionCount??'—')+'/4 人同向</span><span>共提到 '+esc(c.mentionCount??'—')+' 次</span></div>'+
+    '<div class="tag-row"><span>'+(c.sameDirectionCount>=2?'共識'+(c.direction==='bearish'?'偏空':'偏多'):'單人'+(c.direction==='bearish'?'偏空':'偏多'))+'</span><span>'+esc(c.sameDirectionCount??'—')+'/4 人同向</span><span>共提到 '+esc(c.mentionCount??'—')+' 次</span></div>'+
     '<div class="creator-dots">'+dots+'</div>'+
-    '<div class="stat-grid"><div><div class="sl">最近提到後</div><div class="sv">—</div><div class="sd">'+md(lastD)+'</div></div><div><div class="sl">首次提到後</div><div class="sv">—</div><div class="sd">'+md(firstD)+'</div></div><div><div class="sl">近 7 天共識</div><div class="sv">'+signed2(c.consensus7)+'</div></div><div><div class="sl">近 14 天共識</div><div class="sv">'+signed2(c.consensus14)+'</div></div></div>'+
-    '<div class="views-head">四人看法</div>'+(views||'<p class="empty-state">尚無看法紀錄</p>');
+    '<div class="stat-grid"><div><div class="sl">最近提到後</div><div class="sv">'+retCell(retLatest)+'</div><div class="sd">'+md(lastD)+'</div></div><div><div class="sl">首次提到後</div><div class="sv">'+retCell(retFirst)+'</div><div class="sd">'+md(firstD)+'</div></div><div><div class="sl">近 7 天共識</div><div class="sv">'+signed2(c.consensus7)+'</div></div><div><div class="sl">近 14 天共識</div><div class="sv">'+signed2(c.consensus14)+'</div></div></div>'+
+    '<p class="conf-line">過去同強度區間訊號尚無已驗證樣本（n=0），分數信心低</p>'+
+    '<div class="views-head">四人看法</div>'+views+timeline+scoreSec;
   const drawer=$('#drawer');drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('#drawerPanel').focus();
 }
 function closeDrawer(){

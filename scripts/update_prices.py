@@ -22,7 +22,7 @@ def fetch(symbol):
     last_error = None
     for attempt, host in enumerate(("query1", "query2", "query1")):
         url = (f"https://{host}.finance.yahoo.com/v8/finance/chart/"
-               f"{urllib.request.quote(symbol)}?range=5d&interval=1d")
+               f"{urllib.request.quote(symbol)}?range=3mo&interval=1d")
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
@@ -46,10 +46,16 @@ def fetch(symbol):
             offset = meta.get("gmtoffset")
             tz = timezone(timedelta(seconds=offset)) if offset is not None else timezone(timedelta(hours=8))
             date = datetime.fromtimestamp(ts, tz).strftime("%Y-%m-%d")
+        offset = meta.get("gmtoffset")
+        tz = timezone(timedelta(seconds=offset)) if offset is not None else timezone(timedelta(hours=8))
+        raw_closes = ((result[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+        history = [[datetime.fromtimestamp(t, tz).strftime("%Y-%m-%d"), round(c, 4)]
+                   for t, c in zip(result[0].get("timestamp") or [], raw_closes) if c is not None]
         return {
             "price": price,
             "changePct": round((price / prev - 1) * 100, 4) if prev else None,
             "date": date,
+            "history": history,
         }
     raise last_error if last_error else RuntimeError(f"fetch failed: {symbol}")
 
@@ -86,6 +92,8 @@ def main():
             card["close"] = q["price"]
             card["changePct"] = q["changePct"]
             card["closeDate"] = q["date"]
+            if q.get("history"):
+                card["priceHistory"] = q["history"]
             latest_date = max(latest_date or q["date"], q["date"])
             updated += 1
         else:
