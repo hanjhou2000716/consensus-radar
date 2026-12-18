@@ -132,20 +132,18 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.goto(url or self.base_url, wait_until="load")
         page.wait_for_selector("#overview", timeout=15000)
         page.wait_for_selector("#highlights", timeout=15000)
-        page.wait_for_function("document.querySelector('#rows .row') !== null", timeout=15000)
-        page.wait_for_selector("#watchlist-section", state="attached", timeout=15000)
-        page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
-        page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
+        page.locator("[data-tab=watch]").click()
+        page.wait_for_selector("#watchlist-section")
 
     def test_brand_navigation_content_and_responsive_widths(self) -> None:
         page = self.page
         logos = page.locator(".brand-lockup img")
-        self.assertEqual(logos.count(), 3)
+        self.assertEqual(logos.count(), 2)
         self.assertEqual(
-            [logos.nth(i).get_attribute("alt") for i in range(3)],
-            ["PRStK", "D.inv", "CR"],
+            [logos.nth(i).get_attribute("alt") for i in range(2)],
+            ["PRStK", "CR"],
         )
-        self.assertTrue(all(logos.nth(i).evaluate("(img) => img.complete && img.naturalWidth > 0") for i in range(3)))
+        self.assertTrue(all(logos.nth(i).evaluate("(img) => img.complete && img.naturalWidth > 0") for i in range(2)))
         self.assertEqual(page.locator(".detector-return").get_attribute("target"), None)
         self.assertIn("prstklab-stk-detector", page.locator(".detector-return").get_attribute("href") or "")
         self.assertEqual(page.locator(".quick-nav a").count(), 4)
@@ -161,20 +159,20 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             self.assertNotIn(obsolete, page.locator("body").inner_text())
         self.assertEqual(page.locator(".quote-panel").count(), 0)
         self.assertEqual(page.locator(".stat-card, .stats-grid, #highlights-title").count(), 0)
-        self.assertEqual(page.locator(".creator-card").count(), 3)
+        self.assertEqual(page.locator(".creator-card").count(), 4)
         self.assertEqual(page.locator("#list #watchlist-section").count(), 1)
         self.assertEqual(page.locator("#network-status").evaluate("(el) => getComputedStyle(el).display"), "none")
         self.assertTrue(all(page.locator(anchor).evaluate("(el) => el.tagName === 'SECTION'") for anchor in ("#sectors", "#list", "#episodes")))
-        logo_heights = [logos.nth(i).evaluate("(img) => Math.round(img.getBoundingClientRect().height)") for i in range(3)]
+        logo_heights = [logos.nth(i).evaluate("(img) => Math.round(img.getBoundingClientRect().height)") for i in range(2)]
         self.assertLessEqual(max(logo_heights) - min(logo_heights), 3, f"brand logo heights differ: {logo_heights}")
-        page.locator("#all-targets > summary").click()
+        page.locator("[data-tab=consensus]").click()
         page.screenshot(path=str(self.artifacts / "consensus-radar-desktop-1440.png"), full_page=True)
         page.set_viewport_size({"width": 390, "height": 844})
         page.screenshot(path=str(self.artifacts / "consensus-radar-mobile-390.png"), full_page=True)
 
         self.assertEqual(page.locator(".hero-kicker").inner_text(), "Consensus Radar")
         self.assertEqual(page.locator("h1").inner_text(), "共識雷達")
-        self.assertEqual(page.locator(".hero-subtitle").inner_text(), "財經創作者觀點追蹤")
+        self.assertEqual(page.locator(".hero-subtitle").inner_text(), "股癌 × 游庭皓 × 財女珍妮 × 老余")
         self.assertEqual(page.locator("#foot").inner_text(), "@2026 PRStK Lab & D.INV | All right reserved.")
         page.locator(".detector-return").focus()
         page.keyboard.press("Tab")
@@ -212,7 +210,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             self.assertLessEqual(metrics["document"], width, f"document overflow at {width}px: {metrics}")
             self.assertLessEqual(metrics["body"], width, f"body overflow at {width}px: {metrics}")
             self.assertTrue(metrics["aligned"], f"layout failed at {width}px")
-            self.assertEqual(len(metrics["logos"]), 3)
+            self.assertEqual(len(metrics["logos"]), 2)
             self.assertEqual(len(metrics["nav"]), 4)
             self.assertTrue(
                 all(x["left"] >= 0 and x["right"] <= width + 1 for x in metrics["logos"] + metrics["nav"]),
@@ -224,7 +222,10 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 844)
         for link, panel in [("族群", "#sectors"), ("標的", "#list"), ("節目", "#episodes")]:
             page.get_by_role("link", name=link).click()
-            self.assertTrue(page.locator(panel + " details.disclosure").first.get_attribute("open") is not None, f"{link} navigation did not expand its first card")
+            if panel == "#list":
+                self.assertTrue(page.locator("#targetTabs [aria-selected=true]").is_visible())
+            else:
+                self.assertTrue(page.locator(panel + " details.disclosure").first.get_attribute("open") is not None, f"{link} navigation did not expand its first card")
         self.assertEqual(self.page_errors, [])
 
     def test_highlight_navigation_and_independent_disclosures(self):
@@ -232,7 +233,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         targets = page.locator("#highlight-targets")
         creators = page.locator("#creators")
         self.assertEqual(targets.locator("summary .card-title").inner_text(), "重點標的")
-        self.assertEqual(creators.locator("summary .card-title").inner_text(), "三位創作者看法")
+        self.assertEqual(creators.locator("> summary .card-title").inner_text(), "創作者洞見")
         self.assertTrue(targets.evaluate("e => e.open"))
         self.assertTrue(creators.evaluate("e => e.open"))
         page.locator('.quick-nav a[href="#highlights"]').click()
@@ -240,9 +241,9 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         targets.locator("summary").click()
         self.assertFalse(targets.evaluate("e => e.open"))
         self.assertTrue(creators.evaluate("e => e.open"))
-        creators.locator("summary").click()
+        creators.locator("> summary").click()
         self.assertFalse(creators.evaluate("e => e.open"))
-        creators.locator("summary").press("Enter")
+        creators.locator("> summary").press("Enter")
         self.assertTrue(creators.evaluate("e => e.open"))
         self.assertGreater(page.locator("details.disclosure > summary").count(), 8)
         self.assertTrue(page.locator("#creators > summary").evaluate(
@@ -251,36 +252,41 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
     def test_search_filter_sort_drawer_watchlist_and_episode_details(self) -> None:
         page = self.page
         first_symbol = self.data["cards"][0]["symbol"]
-        search = page.get_by_role("searchbox", name="搜尋股票代號或名稱")
+        search = page.get_by_role("searchbox", name="搜尋代號或名稱")
         search.fill(first_symbol)
-        visible = page.locator("#rows .row")
+        visible = page.locator("#rows .trow")
         self.assertGreater(visible.count(), 0)
         self.assertTrue(any(first_symbol in visible.nth(i).inner_text() for i in range(visible.count())))
         search.fill("no-such-stock")
         self.assertIn("沒有符合的標的", page.locator("#rows").inner_text())
         search.fill("")
+        page.locator("[data-tab='creator:yutinghao']").click()
+        page.locator("#filterToggle").click()
+        candidates = [c for c in self.data["cards"] if any(v["creator"] == "yutinghao" for v in c["creatorViews"])]
 
         directions = {}
-        for card in self.data["cards"]:
+        for card in candidates:
             directions[card["direction"]] = directions.get(card["direction"], 0) + 1
         common_direction = max(directions, key=directions.get)
         page.locator("#f").select_option(common_direction)
-        rows = page.locator("#rows .row")
+        rows = page.locator("#rows .trow")
         self.assertEqual(rows.count(), directions[common_direction])
-        self.assertTrue(all(rows.nth(i).locator(".badge").get_attribute("class").endswith(common_direction) for i in range(rows.count())))
+        self.assertCountEqual(rows.evaluate_all("rows => rows.map(r => r.dataset.sym)"),
+                              [c["symbol"] for c in candidates if c["direction"] == common_direction])
         page.locator("#f").select_option("")
 
         page.locator("#sort").select_option("recent")
-        recent = sorted(self.data["cards"], key=lambda card: str(card.get("latestDate") or ""), reverse=True)
-        self.assertEqual(page.locator("#rows .row").first.get_attribute("data-sym"), recent[0]["symbol"])
+        recent = sorted(candidates, key=lambda card: str(card.get("latestDate") or ""), reverse=True)
+        self.assertEqual(page.locator("#rows .trow").first.get_attribute("data-sym"), recent[0]["symbol"])
         page.locator("#sort").select_option("change")
         changed = sorted(
-            self.data["cards"],
+            candidates,
             key=lambda card: card.get("changePct") if card.get("changePct") is not None else -999,
             reverse=True,
         )
-        self.assertEqual(page.locator("#rows .row").first.get_attribute("data-sym"), changed[0]["symbol"])
+        self.assertEqual(page.locator("#rows .trow").first.get_attribute("data-sym"), changed[0]["symbol"])
 
+        search.fill(first_symbol)
         target = page.locator(f'#rows [data-sym="{first_symbol}"]')
         target.click()
         page.wait_for_selector("#drawer.open")
@@ -288,9 +294,12 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.wait_for_function(
             "() => document.querySelector('#cr-watch-button')?.getAttribute('aria-pressed') === 'true'"
         )
-        page.wait_for_selector(f'#watchRows [aria-label^="{first_symbol}"]')
         page.get_by_role("button", name="關閉標的詳細資料").click()
         self.assertEqual(page.locator("#drawer").get_attribute("aria-hidden"), "true")
+        search.fill("")
+        page.locator("[data-tab=watch]").click()
+        page.wait_for_selector(f'#watchRows [aria-label^="{first_symbol}"]')
+        search.fill(first_symbol)
 
         page.locator(f'#rows [data-sym="{first_symbol}"]').click()
         page.wait_for_selector("#drawer.open")
@@ -298,11 +307,10 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         self.assertEqual(page.locator("#drawer").get_attribute("aria-hidden"), "true")
         page.reload(wait_until="load")
         page.wait_for_selector("#overview")
-        page.wait_for_selector("#watchlist-section", state="attached")
-        page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
-        page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
+        page.locator("[data-tab=watch]").click()
+        page.wait_for_selector("#watchlist-section")
         page.wait_for_selector(f'#watchRows [aria-label^="{first_symbol}"]')
-        page.locator(f'#rows [data-sym="{first_symbol}"]').click()
+        page.locator(f'#watchRows [aria-label^="{first_symbol}"]').click()
         page.wait_for_selector("#drawer.open")
         page.get_by_role("button", name="★ 已加入自選").click()
         page.wait_for_function(
@@ -332,9 +340,8 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         )
         page.reload(wait_until="load")
         page.wait_for_selector("#overview")
-        page.wait_for_selector("#watchlist-section", state="attached")
-        page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
-        page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
+        page.locator("[data-tab=watch]").click()
+        page.wait_for_selector("#watchlist-section")
         page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
         stored = page.evaluate("localStorage.getItem('consensus-radar_watchlist_v1')")
         self.assertEqual(json.loads(stored or "[]"), [symbol])
@@ -348,9 +355,12 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
             success_page.wait_for_function(
                 "() => document.querySelector('.watchlist-status')?.textContent === '' && document.querySelector('#watchRows .empty-state')?.textContent.includes('在標的詳情加入追蹤')"
             )
+            success_page.locator("#q").fill(symbol)
             success_page.locator(f'#rows [data-sym="{symbol}"]').click()
             success_page.wait_for_selector("#drawer.open")
             success_page.get_by_role("button", name="☆ 加入自選").click()
+            success_page.keyboard.press("Escape")
+            success_page.locator("#q").fill("")
             success_page.wait_for_function(
                 "() => document.querySelector('.watchlist-status')?.textContent === '' && document.querySelector('#watchRows .row')"
             )
@@ -371,8 +381,7 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
                 arg=symbol,
             )
             success_page.reload(wait_until="load")
-            success_page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
-            success_page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
+            success_page.locator("[data-tab=watch]").click()
             try:
                 success_page.wait_for_selector(f'#watchRows [aria-label^="{symbol}"]')
             except Exception as error:
@@ -431,9 +440,12 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
                 write_page.wait_for_function(
                     "() => document.querySelector('.watchlist-status')?.textContent === '' && document.querySelector('#watchRows .empty-state')?.textContent.includes('在標的詳情加入追蹤')"
                 )
+                write_page.locator("#q").fill(symbol)
                 write_page.locator(f'#rows [data-sym="{symbol}"]').click()
                 write_page.wait_for_selector("#drawer.open")
                 write_page.get_by_role("button", name="☆ 加入自選").click()
+                write_page.keyboard.press("Escape")
+                write_page.locator("#q").fill("")
                 write_page.wait_for_function(
                     "() => document.querySelector('.watchlist-status')?.textContent.includes('上次自選同步失敗')"
                 )
@@ -513,9 +525,8 @@ class ConsensusRadarBrowserAcceptance(unittest.TestCase):
         page.reload(wait_until="domcontentloaded")
         page.wait_for_selector("#overview", timeout=15000)
         page.wait_for_selector("#highlights", timeout=15000)
-        page.wait_for_selector("#watchlist-section", state="attached", timeout=15000)
-        page.locator("#all-targets").evaluate("(el) => { el.open = true; }")
-        page.locator("#watch-card").evaluate("(el) => { el.open = true; }")
+        page.locator("[data-tab=watch]").click()
+        page.wait_for_selector("#watchlist-section")
         self.assertEqual(page.locator(".quote-panel").count(), 0)
         self.assertIn("離線", page.locator("#network-status").inner_text())
         self.assertEqual(page.locator("#watchRows .row").count(), 1)

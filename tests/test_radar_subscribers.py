@@ -115,3 +115,20 @@ class TestSubscriptions(unittest.TestCase):
             self.assertIn(label, text)
         bot.sync(state, data, lambda: None, daily_date="2026-12-21")
         self.assertEqual(api.call_count, 2)
+
+    @patch.object(bot, "api", return_value={"ok": True, "result": {"message_id": 102, "chat": {"id": 7}}})
+    def test_release_limits_stale_subscriber_to_new_sources(self, api):
+        data = bot.json.loads(bot.Path("data.json").read_text())
+        previous = bot.json.loads(bot.json.dumps(data))
+        previous["episodes"].pop(0)
+        state = {"users": {}}
+        for base in (data, previous, previous):
+            bot.sync(state, data, lambda: None, chats={"7": "a"}, release=base)
+        self.assertEqual(api.call_count, 1)
+        self.assertEqual(api.call_args.args[0], "sendMessage")
+        message = api.call_args.kwargs["text"]
+        self.assertIn(data["episodes"][0]["sourceUrl"], message)
+        self.assertEqual(message.count('<a href='), 1)
+        for c in data["creators"]:
+            self.assertEqual(c["telegramBrief"] in message, c["creator"] == data["episodes"][0]["creator"])
+        self.assertEqual(state["users"]["7"]["receipts"][bot.content_version(data)], 102)

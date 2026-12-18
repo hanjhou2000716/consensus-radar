@@ -1,6 +1,7 @@
 """Private Telegram subscriptions. Only encrypted state leaves the runner.
 
-Fixed schedule: Mon-Fri 10:30 Asia/Taipei daily digest (--daily). The daily
+Production --release compares the validated main revision to its first parent.
+Legacy CLI schedule: Mon-Fri 10:30 Asia/Taipei daily digest (--daily). The daily
 ledger key is the Taipei date, so content-unchanged days still send that
 day's digest exactly once per subscriber; same-day reruns are deduplicated.
 """
@@ -112,10 +113,25 @@ def deliver(key, user, text):
     return "unknown"
 
 
-def sync(state, data, save, chats=None, daily_date=None):
+def release_ids(previous, data):
+    latest = {}
+    for e in previous["episodes"]:
+        latest[e["creator"]] = max(latest.get(e["creator"], ""), e["date"])
+    return episode_ids({"episodes": [
+        e for e in data["episodes"] if e["date"] > latest.get(e["creator"], "")
+    ]}) - episode_ids(previous)
+
+
+def sync(state, data, save, chats=None, daily_date=None, release=None):
     reconcile(state, active_chats() if chats is None else chats)
     save()
     ids = episode_ids(data)
+    if release is not None:
+        selected = release_ids(release, data)
+        if not selected:
+            return
+        text = notice(release, data, selected)
+        print("Validated Pages release", content_version(data), sorted(selected), text, sep="\n")
     counts = {}
     pending = {}
     for key, user in state["users"].items():
@@ -133,6 +149,10 @@ def sync(state, data, save, chats=None, daily_date=None):
         elif version in user.get("receipts", {}) or (previous and content_version(previous) == version):
             continue
         if not daily_key and not added and not previous:
+            continue
+        if release is not None:
+            if selected & added:
+                pending[key] = (text, sorted(ids))
             continue
         selected = added
         if not user.get("seen"):
@@ -181,10 +201,18 @@ def main(argv=None):
     parser = argparse.ArgumentParser()
     parser.add_argument("--daily", action="store_true",
                         help="fixed Mon-Fri 10:30 Asia/Taipei digest; send once per Taipei date")
+    parser.add_argument("--release", type=Path)
     args = parser.parse_args([] if argv is None else argv)
     daily_date = (datetime.now(ZoneInfo("Asia/Taipei")).date().isoformat()
                   if args.daily else None)
     data = json.loads(Path("data.json").read_text(encoding="utf-8"))
+    release = None
+    if args.release:
+        release = json.loads(args.release.read_text(encoding="utf-8"))
+        today = datetime.now(ZoneInfo("Asia/Taipei")).date().isoformat()
+        if not release_ids(release, data) or data["meta"]["updatedAt"][:10] != today:
+            print("No fresh episode release, skipping.")
+            return
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not token:
         _print_draft(data, "blocked: missing TELEGRAM_BOT_TOKEN; no Telegram message sent")
@@ -241,7 +269,15 @@ def main(argv=None):
             subprocess.run(["git", "-C", "../ledger", *command], check=True)
         save.previous = json.loads(raw)
     save.previous = json.loads(json.dumps(state))
-    sync(state, data, save, chats=chats, daily_date=daily_date)
+    sync(state, data, save, chats=chats, daily_date=daily_date, release=release)
+    if release is not None:
+        saved = json.loads(cipher.decrypt(path.read_bytes()))
+        version = content_version(data)
+        confirmed = sum(type(u.get("receipts", {}).get(version)) is int
+                        for u in saved["users"].values())
+        print("Encrypted ledger receipt count:", confirmed, "of", len(chats),
+              "version:", version, "commit:", subprocess.check_output(
+                  ["git", "-C", "../ledger", "rev-parse", "HEAD"], text=True).strip())
 
 
 if __name__ == "__main__":

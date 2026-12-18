@@ -2,7 +2,7 @@
  "meta": {
   "title": "Consensus Radar",
   "subtitle": "股癌 × 游庭皓 × 財女珍妮 × 老余",
-  "updatedAt": "2026-12-17T20:11:00+08:00",
+  "updatedAt": "2026-12-18T10:35:00+08:00",
   "priceDate": "2026-12-17",
   "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要、老余的金融筆記 YouTube 公開章節），股價為公開市場收盤資料",
   "disclaimer": "本頁為公開資訊整理，非投資建議。",
@@ -85,29 +85,29 @@
   },
   {
    "creator": "yutinghao",
-   "episodeCount": 7,
-   "latestDate": "2026-12-17",
-   "latestTitle": "2026/12/17(四)反彈來襲 大空頭貝瑞翻多 美股迎來轉折?年底行情還有救?【早晨財經速解讀】",
+   "episodeCount": 8,
+   "latestDate": "2026-12-18",
+   "latestTitle": "2026/12/18(五)輝達狂飆12% 年底還有戲?央行全面鬆綁!房市能起死回生？【早晨財經速解讀】",
    "name": "游庭皓",
-   "oneLiner": "費半單日大漲近6%，貝瑞出清輝達賣權、轉買長天期買權對沖熊市反彈，市場討論年底作帳行情能否延續",
+   "oneLiner": "游庭皓認為，聽證會後市場對輝達營運的疑慮減輕，股價雖收復長期支撐，成交量仍不足以確認反轉。",
    "short": "皓",
    "stanceLabel": "謹慎",
    "weight": 1,
    "weightSample": 0,
-   "telegramBrief": "費半強彈近 6%，續航要看晶片管制、供電與資安壓力，反彈不追高。"
+   "telegramBrief": "輝達收復長期支撐，量能還沒跟上。房貸限制鬆綁後，銀行能否撥款仍是關鍵。"
   },
   {
    "creator": "jenny",
-   "episodeCount": 7,
-   "latestDate": "2026-12-17",
-   "latestTitle": "2026/12/17(四) 美光大漲，光通回歸，台股大奇蹟日，反彈是假的嗎？ #MU #STM #AAPL #AMZN",
+   "episodeCount": 8,
+   "latestDate": "2026-12-18",
+   "latestTitle": "2026/12/18 (五) 盧特尼克力戰群雄，費半暴漲。盤後美光財報吐回漲幅？",
    "name": "財女珍妮",
-   "oneLiner": "美股在零售數據與晶片關稅緩解預期下強彈、費半大漲，AI 需求由通用 GPU 擴散至客製化晶片、光通訊與記憶體；美光與蘋果協議實為低功耗記憶體而非 HBM，意法半導體則靠 AWS 光通訊大單重新被評價，台股上演大奇蹟日反彈",
+   "oneLiner": "財女珍妮認為，聽證會緩解了市場對輝達的擔憂，選擇權到期前的空頭回補也放大了半導體股漲幅。",
    "short": "珍",
-   "stanceLabel": "偏多",
+   "stanceLabel": "謹慎",
    "weight": 1,
    "weightSample": 0,
-   "telegramBrief": "AI 需求擴及客製晶片、光通訊與記憶體，關注美光低功耗記憶體與意法半導體訂單。"
+   "telegramBrief": "美光 HBM 訂單看到 2027 年，但營收增速放慢、毛利率持平。評估記憶體股時，低本益比也可能出現在獲利高峰。"
   },
   {
    "creator": "laoyu",
@@ -225,6 +225,26 @@
   }
  ],
  "episodes": [
+  {
+   "creator": "jenny",
+   "date": "2026-12-18",
+   "ep": 20261218,
+   "label": "12/18",
+   "mentionCount": 2,
+   "sourceUrl": "https://tinboker.com/episode/e55a9f33_fa2c44fdf4d4ba84",
+   "summary": "財女珍妮認為，聽證會緩解了市場對輝達的擔憂，選擇權到期前的空頭回補也放大了半導體股漲幅。美光 HBM 訂單能見度雖高，營收成長卻放慢，毛利率也未再上升。她提醒，景氣循環股在獲利高峰時本益比可能很低，評價時可搭配股價淨值比。",
+   "title": "2026/12/18 (五) 盧特尼克力戰群雄，費半暴漲。盤後美光財報吐回漲幅？"
+  },
+  {
+   "creator": "yutinghao",
+   "date": "2026-12-18",
+   "ep": 20261218,
+   "label": "12/18",
+   "mentionCount": 4,
+   "sourceUrl": "https://tinboker.com/episode/f595f5ab_bbb1866db633d3c3",
+   "summary": "游庭皓認為，聽證會後市場對輝達營運的疑慮減輕，股價雖收復長期支撐，成交量仍不足以確認反轉。他也指出，台灣央行升息與放寬房貸限制同時發生，銀行資金仍受 AI 企業借款需求排擠，房市能否回溫要看實際放款。",
+   "title": "2026/12/18(五)輝達狂飆12% 年底還有戲?央行全面鬆綁!房市能起死回生？【早晨財經速解讀】"
+  },
   {
    "creator": "jenny",
    "date": "2026-12-17",
@@ -4860,9 +4880,9 @@
    "direction": "bullish",
    "creatorCount": 3,
    "sameDirectionCount": 1,
-   "mentionCount": 6,
-   "latestDate": "2026-12-17",
-   "latestLabel": "12/17",
+   "mentionCount": 7,
+   "latestDate": "2026-12-18",
+   "latestLabel": "12/18",
    "creatorViews": [
     {
      "creator": "gooaye",
@@ -4874,9 +4894,9 @@
     },
     {
      "creator": "yutinghao",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "note": "同列五大雲端廠商資本支出與營收集中風險，未給明確方向。",
+     "date": "2026-12-18",
+     "label": "12/18",
+     "note": "股價仍在寬幅區間內整理，尚未走出明確趨勢。",
      "stance": "neutral",
      "strength": "weak"
     },
@@ -4929,6 +4949,13 @@
      "creator": "yutinghao",
      "date": "2026-12-17",
      "label": "12/17",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-18",
+     "label": "12/18",
      "stance": "neutral",
      "strength": "weak"
     }
@@ -9148,15 +9175,15 @@
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 6,
-   "latestDate": "2026-12-17",
-   "latestLabel": "12/17",
+   "mentionCount": 7,
+   "latestDate": "2026-12-18",
+   "latestLabel": "12/18",
    "creatorViews": [
     {
      "creator": "yutinghao",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "note": "同列五大雲端廠商資本支出集中風險，並提及微軟伺服器漏洞導致資安事件，未給方向。",
+     "date": "2026-12-18",
+     "label": "12/18",
+     "note": "股價與 200 日均線距離仍大，長期支撐有待確認。",
      "stance": "neutral",
      "strength": "weak"
     },
@@ -9209,6 +9236,13 @@
      "creator": "yutinghao",
      "date": "2026-12-17",
      "label": "12/17",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-18",
+     "label": "12/18",
      "stance": "neutral",
      "strength": "weak"
     }
@@ -10157,9 +10191,9 @@
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 10,
-   "latestDate": "2026-12-17",
-   "latestLabel": "12/17",
+   "mentionCount": 11,
+   "latestDate": "2026-12-18",
+   "latestLabel": "12/18",
    "creatorViews": [
     {
      "creator": "yutinghao",
@@ -10171,9 +10205,9 @@
     },
     {
      "creator": "jenny",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "note": "領漲記憶體族群，但與蘋果協議並非 AI 用 HBM、2028 年才量產，短期獲利貢獻有限。技術面又面臨頸線壓力，後續仍須看 HBM 需求能否推動成長，結論保留。",
+     "date": "2026-12-18",
+     "label": "12/18",
+     "note": "HBM 訂單延伸至 2027 年，但營收成長放慢、毛利率持平。需同時檢視消費電子需求和股價淨值比。",
      "stance": "neutral",
      "strength": "medium"
     },
@@ -10256,6 +10290,13 @@
      "label": "12/17",
      "stance": "mention",
      "strength": "weak"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-18",
+     "label": "12/18",
+     "stance": "neutral",
+     "strength": "medium"
     }
    ],
    "priceHistory": [
@@ -10532,9 +10573,9 @@
    "direction": "neutral",
    "creatorCount": 4,
    "sameDirectionCount": 0,
-   "mentionCount": 18,
-   "latestDate": "2026-12-17",
-   "latestLabel": "12/17",
+   "mentionCount": 20,
+   "latestDate": "2026-12-18",
+   "latestLabel": "12/18",
    "creatorViews": [
     {
      "creator": "gooaye",
@@ -10546,17 +10587,17 @@
     },
     {
      "creator": "yutinghao",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "note": "貝瑞出清賣權轉買買權只是對沖大規模熊市反彈，輝達股價約123美元、今年仍跌34%，本次腰斬僅花49個交易日。反彈能否延續仍看量能與監管壓力，未給明確方向。",
+     "date": "2026-12-18",
+     "label": "12/18",
+     "note": "股價反彈約 12%，重回 200 週均線及長期成交量加權均價之上。量能仍弱，接下來看能否守穩支撐。",
      "stance": "neutral",
      "strength": "medium"
     },
     {
      "creator": "jenny",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "note": "受惠晶片管制緩解預期上漲，但通用 GPU 需求可能被客製化晶片分食，內部調查與出口管制問題未完全落幕。真正關鍵在未來產品能否帶動毛利率與營收，方向未定。",
+     "date": "2026-12-18",
+     "label": "12/18",
+     "note": "聽證會減輕短期營運疑慮。若算力租賃與分潤比重提高，後續需追蹤設備折舊對毛利率及現金流的影響。",
      "stance": "neutral",
      "strength": "medium"
     },
@@ -10693,6 +10734,20 @@
      "creator": "yutinghao",
      "date": "2026-12-17",
      "label": "12/17",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-18",
+     "label": "12/18",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-18",
+     "label": "12/18",
      "stance": "neutral",
      "strength": "medium"
     }
@@ -10971,9 +11026,9 @@
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 8,
-   "latestDate": "2026-12-17",
-   "latestLabel": "12/17",
+   "mentionCount": 9,
+   "latestDate": "2026-12-18",
+   "latestLabel": "12/18",
    "creatorViews": [
     {
      "creator": "gooaye",
@@ -10985,9 +11040,9 @@
     },
     {
      "creator": "yutinghao",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "note": "技術面呈下降楔形、空方力量可能衰減，有利反彈成形，但僅屬型態觀察，未明確看多。",
+     "date": "2026-12-18",
+     "label": "12/18",
+     "note": "股價仍在測試長期技術支撐，需觀察能否透過盤整築底。",
      "stance": "neutral",
      "strength": "weak"
     },
@@ -11054,6 +11109,13 @@
      "creator": "yutinghao",
      "date": "2026-12-17",
      "label": "12/17",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-18",
+     "label": "12/18",
      "stance": "neutral",
      "strength": "weak"
     }
