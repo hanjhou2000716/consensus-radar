@@ -198,8 +198,13 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
     elif not new_eps:
         old = {c.get("creator"): c for c in previous.get("creators", [])}
         included = {key for key, c in creators.items() if c != old.get(key)}
-    date = _date_label(current)
-    lines = [f"📡 <b>Consensus Radar｜{html.escape(date)} 10:30</b>"]
+    as_of = _date_label(current)
+    latest = max((e.get("date", "") for e in new_eps), default="")
+    date = f"{latest[5:7]}/{latest[8:10]}" if len(latest) == 10 and not daily else as_of
+    stamp = " 10:30" if daily else ""
+    lines = [f"📡 <b>Consensus Radar｜{html.escape(date)}{stamp}</b>"]
+    if as_of != date:
+        lines.append(f"共識分數與榜單截至 {html.escape(as_of)}")
     score = overview.get("directionScore")
     label = overview.get("directionLabel")
     score_text = f"{int(score):+d}" if isinstance(score, (int, float)) else "資料不足"

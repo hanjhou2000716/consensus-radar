@@ -348,7 +348,7 @@ function render(){
     '<section class="content-section" id="list">'+sectionHead('TARGETS','標的追蹤')+
       '<div id="targetTabs"></div></section>',
     '<section class="content-section" id="episodes">'+sectionHead('EPISODES','節目追蹤')+episodeGroups+
-      '<details class="disclosure"><summary>'+cardSummary('規則','四位創作者')+'</summary><div class="disclosure-body"><p class="small">四位創作者：股癌、游庭皓、財女珍妮、老余。共識榜至少兩位創作者方向一致才成立；分歧榜為同時出現看多與看空。近 7／14 天看法加權：看多 +1、看空 −1、中立 0、僅提及 +0.25；同一創作者同標的以最近看法為主、舊看法衰減。方向指數 −100～+100，由共識與單人方向綜合推估。</p><p class="small">老余（老余的金融筆記）：週二 20:45【老余交易夜】直播、週四 21:00 短片；週三與週五的平日更新併入。無公開逐字稿站，依 YouTube 公開章節判讀並在摘要標明，方向判讀保守。</p><p class="small">Telegram 固定週一至週五早上 10:30 發一則整理摘要（方向、重點標的、四位創作者、變化、分歧、族群）；週三股癌新集併入週四早上，老余週二直播併入週三、週四短片併入週五，內容未變也照發當日整理。</p></div></details></section>'
+      '<details class="disclosure"><summary>'+cardSummary('規則','四位創作者')+'</summary><div class="disclosure-body"><p class="small">四位創作者：股癌、游庭皓、財女珍妮、老余。共識榜至少兩位創作者方向一致才成立；分歧榜為同時出現看多與看空。近 7／14 天看法加權：看多 +1、看空 −1、中立 0、僅提及 +0.25；同一創作者同標的以最近看法為主、舊看法衰減。方向指數 −100～+100，由共識與單人方向綜合推估。</p><p class="small">老余（老余的金融筆記）：週二 20:45【老余交易夜】直播、週四 21:00 短片；週三與週五的平日更新併入。無公開逐字稿站，依 YouTube 公開章節判讀並在摘要標明，方向判讀保守。</p><p class="small">Telegram 在新節目通過驗證、網站同步後發送，只列本次更新的創作者和來源。單純價格更新不推播。</p></div></details></section>'
   ].join('');
   document.querySelectorAll('.quick-nav a').forEach(link=>link.addEventListener('click',event=>{
     event.preventDefault();
