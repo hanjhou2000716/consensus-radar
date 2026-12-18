@@ -134,12 +134,12 @@ def _latest_views(card: dict[str, Any]) -> dict[str, dict[str, Any]]:
     return latest
 
 
-def _creator_symbols(data: dict[str, Any], key: str) -> str:
+def _creator_symbols(data: dict[str, Any], key: str, date: str | None = None) -> str:
     """Top directional symbols for one creator, e.g. AVGO 看多・中、CRWV 看空・強."""
     ranked = []
     for card in data.get("cards", []):
         view = _latest_views(card).get(key)
-        if not view or view.get("stance") not in {"bullish", "bearish"}:
+        if not view or (date and view.get("date") != date) or view.get("stance") not in {"bullish", "bearish"}:
             continue
         weight = {"strong": 3, "medium": 2, "weak": 1}.get(str(view.get("strength")), 0)
         ranked.append((weight, str(view.get("date", "")), str(card.get("symbol", "")),
@@ -212,7 +212,10 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
         yesterday = f"（昨 {int(old_score):+d}）"
     lines.append(f"🧭 方向 <b>{score_text} {direction}</b>{yesterday}")
     top = overview.get("topTargets", [])[:3]
-    targets = "、".join(html.escape(str(item.get("symbol", "—"))) for item in top)
+    targets = "、".join(
+        f"{html.escape(str(item.get('symbol', '—')))} {_stance_icon(str(item.get('direction', 'neutral')))}"
+        for item in top
+    )
     lines.append(f"🏆 重點：{targets or '尚無重點標的'}")
     for key in CREATOR_ORDER:
         creator = creators.get(key)
@@ -226,7 +229,7 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
         has_new = any(e.get("creator") == key and episode_ids({"episodes": [e]}).issubset(new_ids)
                       for e in eps)
         prefix = f"（{latest[5:7]}/{latest[8:10]}）" if latest and not has_new and not daily else ""
-        symbols = _creator_symbols(current, key)
+        symbols = _creator_symbols(current, key, None if daily else latest)
         lines.append("")
         lines.append(f"{CREATOR_LABELS[key]}{prefix}：{html.escape(stance + '。' if stance else '')}{html.escape(brief)}")
         if symbols:
@@ -236,15 +239,16 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
         changes.append(f"方向 {int(old_score):+d}→{int(score):+d}")
     stance_updates = stance_changes(previous, current)
     if stance_updates:
-        changes.append("、".join(stance_updates))
+        changes.append("觀點 " + "、".join(stance_updates))
     lines += ["", "🔄 方向變化：" + html.escape("；".join(changes) if changes else "無明顯變化")]
     lines.append(f"🎯 共識榜：{html.escape(_consensus_board(current))}")
     conflicts = disagreements(current)
     conflict_text = "、".join(f"{symbol}｜{desc}" for symbol, desc in conflicts[:2]) if conflicts else "無明顯分歧"
     lines.append(f"⚖️ 分歧：{html.escape(conflict_text)}")
     strongest, weakest = _sector_pair(current)
-    lines.append(f"📊 族群：{html.escape(strongest)}最強 💪｜{html.escape(weakest)}最弱 📉")
-    lines.append(f"📌 明日看：{html.escape(_tomorrow_watch(current))}")
+    lines.append(f"📊 族群：{html.escape(strongest)} 💪・{html.escape(weakest)} 📉")
+    if daily:
+        lines.append(f"📌 明日看：{html.escape(_tomorrow_watch(current))}")
     source_eps = new_eps or [e for e in eps if e.get("creator") in included][:3]
     sources = []
     seen_creators = set()
