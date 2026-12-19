@@ -148,7 +148,7 @@ def _creator_symbols(data: dict[str, Any], key: str, date: str | None = None) ->
     return "、".join(item[3] for item in ranked[:3])
 
 
-def _consensus_board(data: dict[str, Any]) -> str:
+def _consensus_board(data: dict[str, Any], *, show_names: bool = True) -> str:
     rows = []
     for card in data.get("cards", []):
         if (card.get("sameDirectionCount") or 0) < 2 or card.get("direction") not in {"bullish", "bearish"}:
@@ -160,8 +160,9 @@ def _consensus_board(data: dict[str, Any]) -> str:
         label = "強多" if card["direction"] == "bullish" and isinstance(score, (int, float)) and score >= 50 else \
             "偏多" if card["direction"] == "bullish" else \
             "強空" if isinstance(score, (int, float)) and score <= -50 else "偏空"
+        participants = "＋".join(names) if show_names else f"{card['sameDirectionCount']} 人"
         rows.append((abs(score) if isinstance(score, (int, float)) else 0,
-                     f"{card.get('symbol')} {label} {score_text}（{'＋'.join(names)}同向{_STANCE_ZH[card['direction']]}）"))
+                     f"{card.get('symbol')} {label} {score_text}（{participants}同向{_STANCE_ZH[card['direction']]}）"))
     rows.sort(reverse=True)
     return "；".join(text for _, text in rows[:3]) or "目前無至少兩人同向的共識標的"
 
@@ -246,7 +247,7 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
     if stance_updates:
         changes.append("觀點 " + "、".join(stance_updates))
     lines += ["", "🔄 方向變化：" + html.escape("；".join(changes) if changes else "無明顯變化")]
-    lines.append(f"🎯 共識榜：{html.escape(_consensus_board(current))}")
+    lines.append(f"🎯 共識榜：{html.escape(_consensus_board(current, show_names=daily or selected_episodes is None))}")
     conflicts = disagreements(current)
     conflict_text = "、".join(f"{symbol}｜{desc}" for symbol, desc in conflicts[:2]) if conflicts else "無明顯分歧"
     lines.append(f"⚖️ 分歧：{html.escape(conflict_text)}")
