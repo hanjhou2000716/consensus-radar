@@ -2,7 +2,7 @@
  "meta": {
   "title": "Consensus Radar",
   "subtitle": "股癌 × 游庭皓 × 財女珍妮 × 老余",
-  "updatedAt": "2026-12-18T10:14:52+08:00",
+  "updatedAt": "2026-12-19T18:31:57+08:00",
   "priceDate": "2026-12-18",
   "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要、老余的金融筆記 YouTube 公開章節），股價為公開市場收盤資料",
   "disclaimer": "本頁為公開資訊整理，非投資建議。",
@@ -72,16 +72,16 @@
  "creators": [
   {
    "creator": "gooaye",
-   "episodeCount": 4,
-   "latestDate": "2026-12-16",
-   "latestTitle": "股癌 EP723｜巴菲特遺囑、台美股殺盤與AI資金輪動",
+   "episodeCount": 5,
+   "latestDate": "2026-12-19",
+   "latestTitle": "股癌 EP724｜年終盤點行情，談出口管制、資安與AI應用",
    "name": "股癌",
-   "oneLiner": "由巴菲特遺囑談財富傳承與風險自制，並觀察台股破底量縮、中小型股流動性乾涸，買盤雖薄但賣壓也逐漸縮小",
+   "oneLiner": "股癌看好能把 AI 用在產品、帶來營收與獲利的企業，尤其關注美股軟體、台股遊戲與資安。",
    "short": "股",
    "stanceLabel": "謹慎",
    "weight": 1,
    "weightSample": 0,
-   "telegramBrief": "台股中小型股買賣都薄，保留現金，以指數和大型股為核心。"
+   "telegramBrief": "關注美股軟體、台股遊戲與資安，關鍵是 AI 能否帶來營收和獲利。企業整合防護工具有利資安平台，換機需求則要看舊設備能否靠軟體升級。"
   },
   {
    "creator": "yutinghao",
@@ -225,6 +225,16 @@
   }
  ],
  "episodes": [
+  {
+   "creator": "gooaye",
+   "date": "2026-12-19",
+   "ep": 724,
+   "label": "EP724",
+   "mentionCount": 11,
+   "sourceUrl": "https://gooaye-notes.com/ep/724?tab=tx",
+   "summary": "股癌看好能把 AI 用在產品、帶來營收與獲利的企業，尤其關注美股軟體、台股遊戲與資安。回顧今年的題材輪動，他提醒，硬體股大跌後是否值得關注，仍取決於原有獲利能否維持。他也認為，伺服器出口管制很難追蹤每一筆企業轉售，台廠仍有客戶審查風險。近期資安事件凸顯員工裝置管理與存取權限的重要性，整合多種防護的平台可能受惠。至於後量子密碼升級，能靠軟體更新的設備不必急著換，換機需求較可能集中在無法更新的舊設備。",
+   "title": "股癌 EP724｜年終盤點行情，談出口管制、資安與AI應用"
+  },
   {
    "creator": "yutinghao",
    "date": "2026-12-18",
@@ -1469,15 +1479,15 @@
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 11,
-   "latestDate": "2026-12-18",
-   "latestLabel": "12/18",
+   "mentionCount": 12,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "note": "與 NVIDIA、台積電等大型標的一併提及。本集未針對其訂單或股價方向提出明確看法。",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "note": "回顧美股績效時透露持有不少博通，並未交代新的買賣計畫。",
      "stance": "mention",
      "strength": "weak"
     },
@@ -1573,6 +1583,13 @@
      "creator": "jenny",
      "date": "2026-12-18",
      "label": "12/18",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
      "stance": "mention",
      "strength": "weak"
     }
@@ -1849,11 +1866,11 @@
    "consensus14": 0.94,
    "score100": 44,
    "direction": "bullish",
-   "creatorCount": 1,
+   "creatorCount": 2,
    "sameDirectionCount": 1,
-   "mentionCount": 2,
-   "latestDate": "2026-12-16",
-   "latestLabel": "12/16",
+   "mentionCount": 3,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "jenny",
@@ -1862,6 +1879,14 @@
      "note": "代理式 AI 讓 CPU 需求上升，Cloudflare 憑全球分散式運算網路拿下大型算力合約，成為軟體平台受惠代表。估值仍不便宜且資本支出需留意，但她認為適度配置有助平衡硬體股風險。",
      "stance": "bullish",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak",
+     "note": "以 Cloudflare 說明整合式資安服務與零信任存取控制的商機。"
     }
    ],
    "history": [
@@ -1878,6 +1903,13 @@
      "label": "12/16",
      "stance": "bullish",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak"
     }
    ],
    "priceHistory": [
@@ -8237,11 +8269,11 @@
    "consensus14": 0.41,
    "score100": 20,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 2,
    "sameDirectionCount": 1,
-   "mentionCount": 1,
-   "latestDate": "2026-12-09",
-   "latestLabel": "12/09",
+   "mentionCount": 2,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "jenny",
@@ -8250,6 +8282,14 @@
      "note": "被列為企業應對AI風險不可或缺的資安基礎設施商。經常性收入模式受惠剛性支出成長。",
      "stance": "bullish",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak",
+     "note": "以 Zscaler 為例，說明企業可透過零信任架構限制入侵者在內部系統間移動。"
     }
    ],
    "history": [
@@ -8259,6 +8299,13 @@
      "label": "12/09",
      "stance": "bullish",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak"
     }
    ],
    "priceHistory": [
@@ -9517,15 +9564,15 @@
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 9,
-   "latestDate": "2026-12-17",
-   "latestLabel": "12/17",
+   "mentionCount": 10,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "note": "節目以台積電為做鏟子代表，說明過去市場認為不論誰做 AI 都需要它。並在大型標的討論中提及自己也是其中股東之一，但本集未給出明確加減碼方向。",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "note": "以 2022 年台積電為例，說明股價跌幅可能遠大於獲利預估下修的幅度。評估跌深的硬體股時，要先檢查獲利是否受損。",
      "stance": "mention",
      "strength": "weak"
     },
@@ -9609,6 +9656,13 @@
      "label": "12/17",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak"
     }
    ],
    "priceHistory": [
@@ -10259,15 +10313,15 @@
    "direction": "neutral",
    "creatorCount": 4,
    "sameDirectionCount": 0,
-   "mentionCount": 20,
-   "latestDate": "2026-12-18",
-   "latestLabel": "12/18",
+   "mentionCount": 21,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "note": "在大型標的賣壓討論中被列為自己有參與的標的之一。本集重點在整體籌碼與買盤薄弱，未給出個股方向判斷。",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "note": "從聽證會談到出口限制，認為一般企業取得伺服器後，最終流向比大型雲端客戶更難追蹤。",
      "stance": "mention",
      "strength": "weak"
     },
@@ -10436,6 +10490,13 @@
      "label": "12/18",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak"
     }
    ],
    "priceHistory": [
@@ -10712,17 +10773,17 @@
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 7,
-   "latestDate": "2026-12-18",
-   "latestLabel": "12/18",
+   "mentionCount": 8,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "賣給一般企業的東西也很難追蹤最終用途，和輝達、Intel 是同一脈絡。",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "note": "以 AMD 伺服器為例，說明資安升級能否靠軟體完成，取決於設備世代與硬體支援。",
      "stance": "mention",
-     "strength": "medium"
+     "strength": "weak"
     },
     {
      "creator": "yutinghao",
@@ -10788,6 +10849,13 @@
      "creator": "jenny",
      "date": "2026-12-18",
      "label": "12/18",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
      "stance": "mention",
      "strength": "weak"
     }
@@ -11066,15 +11134,15 @@
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 9,
-   "latestDate": "2026-12-18",
-   "latestLabel": "12/18",
+   "mentionCount": 10,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "note": "與其他科技巨頭一併在大型標的資金面討論中被提及。本集未針對其 AI 布局或股價給出方向。",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "note": "談到 Google 與 Wiz 時，著重雲端監控如何發現異常行為。",
      "stance": "mention",
      "strength": "weak"
     },
@@ -11157,6 +11225,13 @@
      "date": "2026-12-18",
      "label": "12/18",
      "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
      "strength": "weak"
     }
    ],
@@ -14315,11 +14390,11 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 2,
+   "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 2,
-   "latestDate": "2026-12-16",
-   "latestLabel": "12/16",
+   "mentionCount": 3,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "jenny",
@@ -14336,6 +14411,14 @@
      "note": "同段問答，未給明確方向。",
      "stance": "mention",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak",
+     "note": "指出較新的 Intel 平台可能已有硬體支援，部分防護可透過軟體補強，未必需要換機。"
     }
    ],
    "history": [
@@ -14350,6 +14433,13 @@
      "creator": "jenny",
      "date": "2026-12-16",
      "label": "12/16",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
      "stance": "mention",
      "strength": "weak"
     }
@@ -26436,11 +26526,11 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 1,
-   "latestDate": "2026-12-09",
-   "latestLabel": "12/09",
+   "mentionCount": 2,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "jenny",
@@ -26449,6 +26539,14 @@
      "note": "平台化擴張與管理層策略受肯定，長期持有者不願放空。但股價營收比已高，現階段不適合再加碼。",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak",
+     "note": "談到企業分散使用多套防護工具的盲點時，將 CrowdStrike 列為可能受惠於整合需求的平台。"
     }
    ],
    "history": [
@@ -26458,6 +26556,13 @@
      "label": "12/09",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak"
     }
    ],
    "priceHistory": [
@@ -26732,11 +26837,11 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 1,
-   "latestDate": "2026-12-09",
-   "latestLabel": "12/09",
+   "mentionCount": 2,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "jenny",
@@ -26745,6 +26850,14 @@
      "note": "疑似網攻事件一度拖累股價，尾盤收高顯示市場消化加快。節目視其為資安支出的付費方，而非受惠方。",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak",
+     "note": "以摩根大通提前規劃後量子密碼遷移的報導，說明金融業可能加快安全升級。"
     }
    ],
    "history": [
@@ -26754,6 +26867,13 @@
      "label": "12/09",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak"
     }
    ],
    "priceHistory": [
@@ -27028,11 +27148,11 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 1,
-   "latestDate": "2026-12-09",
-   "latestLabel": "12/09",
+   "mentionCount": 2,
+   "latestDate": "2026-12-19",
+   "latestLabel": "EP724",
    "creatorViews": [
     {
      "creator": "jenny",
@@ -27041,6 +27161,14 @@
      "note": "平台化轉型成效受肯定，但股價營收比衝到約三十倍被空頭狙擊。好公司也要用合理價格買，現價風險報酬不佳。",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak",
+     "note": "列為可整合多項防護工具的資安平台之一，認為企業簡化採購的趨勢可能對這類業者有利。"
     }
    ],
    "history": [
@@ -27050,6 +27178,13 @@
      "label": "12/09",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "mention",
+     "strength": "weak"
     }
    ],
    "priceHistory": [

@@ -102,6 +102,22 @@ class ConsensusNotificationTests(unittest.TestCase):
         message = render_message(previous, current, selected_episodes=set())
         self.assertIn("觀點 A 🐳 股癌 中立→偏多", message)
 
+    def test_single_episode_board_does_not_name_other_creators(self):
+        data = {
+            "episodes": [{"creator": "gooaye", "ep": 724, "date": "2026-12-19",
+                          "sourceUrl": "https://gooaye-notes.com/ep/724?tab=tx"}],
+            "creators": [{"creator": "gooaye", "name": "股癌", "telegramBrief": "資安平台"}],
+            "cards": [{"symbol": "AMZN", "direction": "bullish", "sameDirectionCount": 2,
+                       "creatorViews": [{"creator": key, "stance": "bullish"}
+                                        for key in ("yutinghao", "jenny")]}],
+        }
+        text = render_message({}, data, {"gooaye:724:2026-12-19"})
+        self.assertIn("2 人同向看多", text)
+        self.assertIn("資安平台", text)
+        self.assertNotIn("游庭皓", text)
+        self.assertNotIn("財女珍妮", text)
+        self.assertEqual(text.count("<a href="), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
