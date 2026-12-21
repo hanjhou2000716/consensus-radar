@@ -1,6 +1,8 @@
 import io
 import os
 import unittest
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from contextlib import redirect_stdout
 from unittest.mock import patch
 from scripts import radar_subscribers as bot
@@ -132,3 +134,54 @@ class TestSubscriptions(unittest.TestCase):
         for c in data["creators"]:
             self.assertEqual(c["telegramBrief"] in message, c["creator"] == data["episodes"][0]["creator"])
         self.assertEqual(state["users"]["7"]["receipts"][bot.content_version(data)], 102)
+
+    def test_daily_gate_waits_for_1030_on_push_trigger(self):
+        data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
+        today = data["meta"]["updatedAt"][:10]
+        year, month, day = (int(part) for part in today.split("-"))
+        # Use a Monday with the same month/day shape via the data date itself;
+        # gate weekday behaviour is checked separately below.
+        early = datetime(year, month, day, 10, 18, tzinfo=ZoneInfo("Asia/Taipei"))
+        on_time = datetime(year, month, day, 10, 30, tzinfo=ZoneInfo("Asia/Taipei"))
+        if early.weekday() < 5:
+            self.assertIn("waiting", bot.daily_gate(data, early, "workflow_run"))
+            self.assertIsNone(bot.daily_gate(data, on_time, "workflow_run"))
+            self.assertIsNone(bot.daily_gate(data, on_time, "schedule"))
+            self.assertIsNone(bot.daily_gate(data, early, "workflow_dispatch"))
+        stale = bot.json.loads(bot.json.dumps(data))
+        stale["meta"]["updatedAt"] = "2000-01-03T10:16:17+08:00"
+        monday = datetime(2026, 12, 21, 10, 30, tzinfo=ZoneInfo("Asia/Taipei"))
+        self.assertIn("not updated today", bot.daily_gate(stale, monday, "schedule"))
+        saturday = datetime(2026, 12, 26, 10, 30, tzinfo=ZoneInfo("Asia/Taipei"))
+        self.assertIn("weekend", bot.daily_gate(data, saturday, "schedule"))
+
+    def test_direction_basis_falls_back_to_history(self):
+        data = {"overview": {"asOf": "2026-12-21", "directionScore": 57}}
+        same_day = {"overview": {"asOf": "2026-12-21", "directionScore": 57}}
+        points = [{"date": "2026-12-18", "score": 30},
+                  {"date": "2026-12-21", "score": 57}]
+        basis = bot.direction_basis(same_day, data, points)
+        self.assertEqual(basis["overview"], {"directionScore": 30, "asOf": "2026-12-18"})
+        parent = {"overview": {"asOf": "2026-12-18", "directionScore": 30}}
+        self.assertIs(bot.direction_basis(parent, data, points), parent)
+
+    @patch.object(bot, "api", return_value={"ok": True, "result": {"message_id": 103, "chat": {"id": 7}}})
+    def test_daily_basis_sends_complete_digest_once_after_release_notice(self, api):
+        data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
+        # Subscriber already received a same-day notice: seen/receipts/snapshot
+        # are current, but the daily key is absent, so the complete digest
+        # must still go out exactly once with all four creators.
+        user = dict(seen=sorted(bot.episode_ids(data)), snapshot=data, message_id=99,
+                    receipts={bot.content_version(data): 99})
+        state = {"users": {"7": user}}
+        basis = {"overview": {"directionScore": 30, "asOf": "2026-12-18"},
+                 "episodes": [], "cards": [], "creators": []}
+        for _ in range(2):
+            bot.sync(state, data, lambda: None, chats={"7": "a"},
+                     daily_date=data["overview"]["asOf"], basis=basis)
+        self.assertEqual(api.call_count, 1)
+        text = api.call_args.kwargs["text"]
+        for label in ("游庭皓", "財女珍妮", "股癌", "老余", "明日看", "10:30"):
+            self.assertIn(label, text)
+        self.assertEqual(text.count("Consensus Radar"), 1)
+        self.assertEqual(user["receipts"][f"daily:{data['overview']['asOf']}"], 103)

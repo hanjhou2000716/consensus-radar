@@ -1,9 +1,12 @@
 """Private Telegram subscriptions. Only encrypted state leaves the runner.
 
-Production --release compares the validated main revision to its first parent.
-Legacy CLI schedule: Mon-Fri 10:30 Asia/Taipei daily digest (--daily). The daily
-ledger key is the Taipei date, so content-unchanged days still send that
-day's digest exactly once per subscriber; same-day reruns are deduplicated.
+Production --release is the workflow entry point, but it publishes the
+complete Mon-Fri 10:30 Asia/Taipei daily digest (all four creators), not a
+new-episodes-only notice. A push-triggered (workflow_run) invocation before
+10:30 Taipei waits for the scheduled run; a later push invocation is the
+fallback if the schedule is delayed or dropped. The daily ledger key is the
+Taipei date, so the digest is sent exactly once per subscriber per day and
+same-day reruns are deduplicated.
 """
 import base64
 import hashlib
@@ -122,7 +125,49 @@ def release_ids(previous, data):
     ]}) - episode_ids(previous)
 
 
-def sync(state, data, save, chats=None, daily_date=None, release=None):
+def daily_gate(data, now, event_name):
+    """Return a skip reason for the production daily digest, or None to send.
+
+    The digest is a weekday 10:30 Asia/Taipei report built from that day's
+    episodes. Push-triggered invocations before 10:30 wait for the scheduled
+    run; later invocations (schedule, manual dispatch, or a late push) send
+    once, deduplicated by the daily ledger key in sync().
+    """
+    if now.weekday() >= 5:
+        return "weekend; no daily digest"
+    today = now.date().isoformat()
+    if str(data.get("meta", {}).get("updatedAt", ""))[:10] != today:
+        return "data.json is not updated today; no daily digest"
+    latest = max((str(e.get("date", "")) for e in data.get("episodes", [])), default="")
+    if latest != today:
+        return "no episode dated today; no daily digest"
+    if event_name == "workflow_run" and (now.hour, now.minute) < (10, 30):
+        return "before 10:30 Asia/Taipei; waiting for the scheduled daily digest"
+    return None
+
+
+def direction_basis(previous, data, history_points):
+    """Previous-day basis for the digest's direction change line.
+
+    Prefer the validated parent revision when it predates today; otherwise
+    (e.g. a same-day fix commit) fall back to the last recorded direction
+    point before today so the change line still shows yesterday's score.
+    """
+    today = str(data.get("overview", {}).get("asOf", ""))[:10]
+    if str(previous.get("overview", {}).get("asOf", ""))[:10] < today:
+        return previous
+    earlier = [p for p in history_points
+               if str(p.get("date", ""))[:10] < today
+               and isinstance(p.get("score"), (int, float))]
+    if not earlier:
+        return {}
+    point = max(earlier, key=lambda p: str(p["date"]))
+    return {"overview": {"directionScore": point["score"],
+                         "asOf": str(point["date"])[:10]},
+            "episodes": [], "cards": [], "creators": []}
+
+
+def sync(state, data, save, chats=None, daily_date=None, release=None, basis=None):
     reconcile(state, active_chats() if chats is None else chats)
     save()
     ids = episode_ids(data)
@@ -132,6 +177,10 @@ def sync(state, data, save, chats=None, daily_date=None, release=None):
             return
         text = notice(release, data, selected)
         print("Validated Pages release", content_version(data), sorted(selected), text, sep="\n")
+    daily_text = None
+    if daily_date and basis is not None:
+        daily_text = notice(basis, data, set(), daily=True)
+        print("Daily digest", daily_date, content_version(data), daily_text, sep="\n")
     counts = {}
     pending = {}
     for key, user in state["users"].items():
@@ -149,6 +198,9 @@ def sync(state, data, save, chats=None, daily_date=None, release=None):
         elif version in user.get("receipts", {}) or (previous and content_version(previous) == version):
             continue
         if not daily_key and not added and not previous:
+            continue
+        if daily_text is not None:
+            pending[key] = (daily_text, sorted(ids))
             continue
         if release is not None:
             if selected & added:
@@ -207,12 +259,21 @@ def main(argv=None):
                   if args.daily else None)
     data = json.loads(Path("data.json").read_text(encoding="utf-8"))
     release = None
+    basis = None
     if args.release:
-        release = json.loads(args.release.read_text(encoding="utf-8"))
-        today = datetime.now(ZoneInfo("Asia/Taipei")).date().isoformat()
-        if not release_ids(release, data) or data["meta"]["updatedAt"][:10] != today:
-            print("No fresh episode release, skipping.")
+        previous = json.loads(args.release.read_text(encoding="utf-8"))
+        now = datetime.now(ZoneInfo("Asia/Taipei"))
+        skip = daily_gate(data, now, os.environ.get("GITHUB_EVENT_NAME", ""))
+        if skip:
+            print("Daily digest skipped:", skip)
             return
+        try:
+            history = json.loads(Path("direction-history.json").read_text(encoding="utf-8"))
+            points = history.get("points", []) if isinstance(history, dict) else []
+        except Exception:
+            points = []
+        basis = direction_basis(previous, data, points)
+        daily_date = now.date().isoformat()
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not token:
         _print_draft(data, "blocked: missing TELEGRAM_BOT_TOKEN; no Telegram message sent")
@@ -269,14 +330,14 @@ def main(argv=None):
             subprocess.run(["git", "-C", "../ledger", *command], check=True)
         save.previous = json.loads(raw)
     save.previous = json.loads(json.dumps(state))
-    sync(state, data, save, chats=chats, daily_date=daily_date, release=release)
-    if release is not None:
+    sync(state, data, save, chats=chats, daily_date=daily_date, release=release,
+         basis=basis)
+    if daily_date:
         saved = json.loads(cipher.decrypt(path.read_bytes()))
-        version = content_version(data)
-        confirmed = sum(type(u.get("receipts", {}).get(version)) is int
+        confirmed = sum(type(u.get("receipts", {}).get(f"daily:{daily_date}")) is int
                         for u in saved["users"].values())
-        print("Encrypted ledger receipt count:", confirmed, "of", len(chats),
-              "version:", version, "commit:", subprocess.check_output(
+        print("Encrypted ledger daily receipt count:", confirmed, "of", len(chats),
+              "date:", daily_date, "commit:", subprocess.check_output(
                   ["git", "-C", "../ledger", "rev-parse", "HEAD"], text=True).strip())
 
 
