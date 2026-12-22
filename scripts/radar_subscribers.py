@@ -285,6 +285,18 @@ def sync(state, data, save, chats=None, daily_date=None, release=None, basis=Non
         raise RuntimeError("Some deliveries need retry or receipt review")
 
 
+# User decision 2026-12-22: Taiwan/US market holidays 2026-12-25 and
+# 2027-01-01 pause the Radar Telegram digest for the day (morning report
+# in the detector repo still sends). Gate every entry path, not just
+# --daily, so a schedule or release trigger cannot send on those dates.
+HOLIDAY_PAUSED_DATES = frozenset({"2026-12-25", "2027-01-01"})
+
+
+def holiday_paused(now=None):
+    local = now or datetime.now(ZoneInfo("Asia/Taipei"))
+    return local.date().isoformat() in HOLIDAY_PAUSED_DATES
+
+
 def main(argv=None):
     import argparse
     parser = argparse.ArgumentParser()
@@ -292,6 +304,9 @@ def main(argv=None):
                         help="fixed Mon-Fri 10:30 Asia/Taipei digest; send once per Taipei date")
     parser.add_argument("--release", type=Path)
     args = parser.parse_args([] if argv is None else argv)
+    if holiday_paused():
+        print("Daily digest skipped: holiday pause (2026-12-25 / 2027-01-01)")
+        return 0
     data = json.loads(Path("data.json").read_text(encoding="utf-8"))
     history_path = Path("direction-history.json")
     history = (json.loads(history_path.read_text(encoding="utf-8")).get("points", [])

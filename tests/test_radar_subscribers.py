@@ -271,3 +271,20 @@ class TestSubscriptions(unittest.TestCase):
         self.assertEqual(text.count("<a href="), len(changed))
         for c in current["creators"]:
             self.assertEqual(c["telegramBrief"] in text, c["creator"] in changed)
+
+
+class TestHolidayPause(unittest.TestCase):
+    def test_holiday_pause_dates(self):
+        tz = ZoneInfo("Asia/Taipei")
+        self.assertTrue(bot.holiday_paused(datetime(2026, 12, 25, 10, 30, tzinfo=tz)))
+        self.assertTrue(bot.holiday_paused(datetime(2027, 1, 1, 10, 30, tzinfo=tz)))
+        self.assertFalse(bot.holiday_paused(datetime(2026, 12, 24, 10, 30, tzinfo=tz)))
+        self.assertFalse(bot.holiday_paused(datetime(2026, 12, 28, 10, 30, tzinfo=tz)))
+
+    def test_main_returns_zero_without_sending_on_holiday(self):
+        tz = ZoneInfo("Asia/Taipei")
+        with patch.object(bot, "holiday_paused", return_value=True), \
+                patch.object(bot, "api") as api, redirect_stdout(io.StringIO()):
+            self.assertEqual(bot.main(["--daily"]), 0)
+            self.assertEqual(bot.main(["--release", "previous.json"]), 0)
+        api.assert_not_called()
