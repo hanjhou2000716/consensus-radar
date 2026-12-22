@@ -181,10 +181,47 @@ class TestSubscriptions(unittest.TestCase):
                      daily_date=data["overview"]["asOf"], basis=basis)
         self.assertEqual(api.call_count, 1)
         text = api.call_args.kwargs["text"]
-        for label in ("游庭皓", "財女珍妮", "股癌", "老余", "明日看", "10:30"):
+        for label in ("游庭皓", "財女珍妮", "股癌", "老余", "明日看",
+                      "共識榜", "分歧", "族群"):
             self.assertIn(label, text)
         self.assertEqual(text.count("Consensus Radar"), 1)
+        self.assertEqual(text.count("10:30"), 1)
         self.assertEqual(user["receipts"][f"daily:{data['overview']['asOf']}"], 103)
+
+    @patch.object(bot, "api", return_value={"ok": True, "result": {"message_id": 105, "chat": {"id": 7}}})
+    def test_release_plan_is_daily_full_digest_not_new_episodes_only(self, api):
+        # Production --release must plan the integrated daily digest (all
+        # four creators, 10:30 stamp, tomorrow watch), deduplicated by the
+        # daily:<date> receipt even for a subscriber who already received a
+        # same-day notice. A same-day previous revision takes yesterday's
+        # direction basis from history.
+        data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
+        today = data["meta"]["updatedAt"][:10]
+        year, month, day = (int(part) for part in today.split("-"))
+        now = datetime(year, month, day, 10, 35, tzinfo=ZoneInfo("Asia/Taipei"))
+        if now.weekday() >= 5:
+            self.skipTest("data.json date is a weekend; gate covered elsewhere")
+        history = [{"date": "2000-01-03", "score": 30},
+                   {"date": today, "score": data["overview"]["directionScore"]}]
+        skip, daily_date, basis = bot.daily_plan(data, data, history, now, "workflow_run")
+        self.assertIsNone(skip)
+        self.assertEqual(daily_date, today)
+        self.assertEqual(basis["overview"]["directionScore"], 30)
+        # Empty previous (the --daily path) also falls back to history.
+        self.assertEqual(bot.direction_basis({}, data, history)["overview"]["directionScore"], 30)
+        user = dict(seen=sorted(bot.episode_ids(data)), snapshot=data, message_id=99,
+                    receipts={bot.content_version(data): 99})
+        state = {"users": {"7": user}}
+        for _ in range(2):
+            bot.sync(state, data, lambda: None, chats={"7": "a"},
+                     daily_date=daily_date, basis=basis)
+        self.assertEqual(api.call_count, 1)
+        text = api.call_args.kwargs["text"]
+        for label in ("游庭皓", "財女珍妮", "股癌", "老余", "明日看", "共識榜"):
+            self.assertIn(label, text)
+        self.assertEqual(text.count("Consensus Radar"), 1)
+        self.assertEqual(text.count("10:30"), 1)
+        self.assertEqual(user["receipts"][f"daily:{today}"], 105)
 
     @patch.object(bot, "api", return_value={"ok": True, "result": {"message_id": 104, "chat": {"id": 7}}})
     def test_deferred_release_after_same_day_maintenance(self, api):
