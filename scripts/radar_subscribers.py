@@ -1,8 +1,10 @@
 """Private Telegram subscriptions. Only encrypted state leaves the runner.
 
-Production --release sends newly published episodes by content version.
-The weekday gate defers early updates until 10:30 Asia/Taipei. The separate
---daily CLI retains the legacy full digest.
+Production --release sends the daily full digest: one integrated message per
+weekday at/after 10:30 Asia/Taipei with all four creators (including carried
+episodes), direction versus yesterday, named consensus, conflicts, sectors
+and tomorrow's watch, deduplicated by the daily:<date> receipt. The weekday
+gate defers early updates until 10:30. The --daily CLI sends the same digest.
 """
 import base64
 import hashlib
@@ -127,7 +129,7 @@ def daily_gate(data, now, event_name):
     The digest is a weekday 10:30 Asia/Taipei report built from that day's
     episodes. Push-triggered invocations before 10:30 wait for the scheduled
     run; later invocations (schedule, manual dispatch, or a late push) send
-    once, deduplicated by content version and seen episodes in sync().
+    the daily full digest once, deduplicated by the daily:<date> receipt.
     """
     if now.weekday() >= 5:
         return "weekend; no daily digest"
@@ -150,7 +152,8 @@ def direction_basis(previous, data, history_points):
     point before today so the change line still shows yesterday's score.
     """
     today = str(data.get("overview", {}).get("asOf", ""))[:10]
-    if str(previous.get("overview", {}).get("asOf", ""))[:10] < today:
+    previous_as_of = str(previous.get("overview", {}).get("asOf", ""))[:10]
+    if previous_as_of and previous_as_of < today:
         return previous
     earlier = [p for p in history_points
                if str(p.get("date", ""))[:10] < today
@@ -161,6 +164,15 @@ def direction_basis(previous, data, history_points):
     return {"overview": {"directionScore": point["score"],
                          "asOf": str(point["date"])[:10]},
             "episodes": [], "cards": [], "creators": []}
+
+
+def daily_plan(previous, data, history_points, now, event_name=""):
+    """Plan the production --release send: daily full digest, never a
+    new-episodes-only notice. Returns (skip_reason, daily_date, basis)."""
+    skip = daily_gate(data, now, event_name)
+    if skip:
+        return skip, None, None
+    return None, now.date().isoformat(), direction_basis(previous, data, history_points)
 
 
 def sync(state, data, save, chats=None, daily_date=None, release=None, basis=None):
@@ -264,20 +276,24 @@ def main(argv=None):
                         help="fixed Mon-Fri 10:30 Asia/Taipei digest; send once per Taipei date")
     parser.add_argument("--release", type=Path)
     args = parser.parse_args([] if argv is None else argv)
-    daily_date = (datetime.now(ZoneInfo("Asia/Taipei")).date().isoformat()
-                  if args.daily else None)
     data = json.loads(Path("data.json").read_text(encoding="utf-8"))
+    history_path = Path("direction-history.json")
+    history = (json.loads(history_path.read_text(encoding="utf-8")).get("points", [])
+               if history_path.exists() else [])
     release = None
+    daily_date = None
     basis = None
     if args.release:
         previous = json.loads(args.release.read_text(encoding="utf-8"))
         now = datetime.now(ZoneInfo("Asia/Taipei"))
-        skip = daily_gate(data, now, os.environ.get("GITHUB_EVENT_NAME", ""))
+        skip, daily_date, basis = daily_plan(
+            previous, data, history, now, os.environ.get("GITHUB_EVENT_NAME", ""))
         if skip:
             print("Daily digest skipped:", skip)
             return
-        release = previous
-        daily_date = None
+    elif args.daily:
+        daily_date = datetime.now(ZoneInfo("Asia/Taipei")).date().isoformat()
+        basis = direction_basis({}, data, history)
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not token:
         _print_draft(data, "blocked: missing TELEGRAM_BOT_TOKEN; no Telegram message sent")
