@@ -168,14 +168,22 @@ class TestSubscriptions(unittest.TestCase):
     @patch.object(bot, "api", return_value={"ok": True, "result": {"message_id": 103, "chat": {"id": 7}}})
     def test_daily_basis_sends_complete_digest_once_after_release_notice(self, api):
         data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
-        # Subscriber already received a same-day notice: seen/receipts/snapshot
-        # are current, but the daily key is absent, so the complete digest
-        # must still go out exactly once with all four creators.
+        # One per day: a subscriber who already received a same-day legacy
+        # notice gets no second message; the daily receipt is backfilled.
         user = dict(seen=sorted(bot.episode_ids(data)), snapshot=data, message_id=99,
                     receipts={bot.content_version(data): 99})
         state = {"users": {"7": user}}
         basis = {"overview": {"directionScore": 30, "asOf": "2026-12-18"},
                  "episodes": [], "cards": [], "creators": []}
+        for _ in range(2):
+            bot.sync(state, data, lambda: None, chats={"7": "a"},
+                     daily_date=data["overview"]["asOf"], basis=basis)
+        self.assertEqual(api.call_count, 0)
+        self.assertEqual(user["receipts"][f"daily:{data['overview']['asOf']}"], 99)
+        # A subscriber with no same-day message gets the complete digest
+        # exactly once with all four creators.
+        user = dict(seen=[], snapshot={}, receipts={})
+        state = {"users": {"7": user}}
         for _ in range(2):
             bot.sync(state, data, lambda: None, chats={"7": "a"},
                      daily_date=data["overview"]["asOf"], basis=basis)
@@ -240,11 +248,13 @@ class TestSubscriptions(unittest.TestCase):
         previous["episodes"] = [e for e in current["episodes"] if e["date"] < today]
         user = dict(seen=sorted(bot.episode_ids(previous)), snapshot=previous, message_id=99)
         state = {"users": {"7": user}}
-        # The snapshot is dated today with a confirmed message_id, so
-        # today's one message already went out (same-day maintenance);
-        # the deferred release must not send a second one that day.
         for _ in range(2):
             bot.sync(state, current, lambda: None, chats={"7": "a", "8": "b"}, release=current)
-        api.assert_not_called()
-        self.assertEqual(user["receipts"][f"daily:{today}"], 99)
-        self.assertEqual(user["message_id"], 99)
+        api.assert_called_once()
+        self.assertEqual(api.call_args.kwargs["chat_id"], 7)
+        self.assertEqual(user["receipts"][bot.content_version(current)], 104)
+        text = api.call_args.kwargs["text"]
+        changed = {e["creator"] for e in current["episodes"] if e["date"] == today}
+        self.assertEqual(text.count("<a href="), len(changed))
+        for c in current["creators"]:
+            self.assertEqual(c["telegramBrief"] in text, c["creator"] in changed)
