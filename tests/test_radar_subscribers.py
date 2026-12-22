@@ -1,7 +1,7 @@
 import io
 import os
 import unittest
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 from contextlib import redirect_stdout
 from unittest.mock import patch
@@ -168,14 +168,22 @@ class TestSubscriptions(unittest.TestCase):
     @patch.object(bot, "api", return_value={"ok": True, "result": {"message_id": 103, "chat": {"id": 7}}})
     def test_daily_basis_sends_complete_digest_once_after_release_notice(self, api):
         data = bot.json.loads(bot.Path("data.json").read_text(encoding="utf-8"))
-        # Subscriber already received a same-day notice: seen/receipts/snapshot
-        # are current, but the daily key is absent, so the complete digest
-        # must still go out exactly once with all four creators.
+        # One per day: a subscriber who already received a same-day legacy
+        # notice gets no second message; the daily receipt is backfilled.
         user = dict(seen=sorted(bot.episode_ids(data)), snapshot=data, message_id=99,
                     receipts={bot.content_version(data): 99})
         state = {"users": {"7": user}}
         basis = {"overview": {"directionScore": 30, "asOf": "2026-12-18"},
                  "episodes": [], "cards": [], "creators": []}
+        for _ in range(2):
+            bot.sync(state, data, lambda: None, chats={"7": "a"},
+                     daily_date=data["overview"]["asOf"], basis=basis)
+        self.assertEqual(api.call_count, 0)
+        self.assertEqual(user["receipts"][f"daily:{data['overview']['asOf']}"], 99)
+        # A subscriber with no same-day message gets the complete digest
+        # exactly once with all four creators.
+        user = dict(seen=[], snapshot={}, receipts={})
+        state = {"users": {"7": user}}
         for _ in range(2):
             bot.sync(state, data, lambda: None, chats={"7": "a"},
                      daily_date=data["overview"]["asOf"], basis=basis)
@@ -209,8 +217,17 @@ class TestSubscriptions(unittest.TestCase):
         self.assertEqual(basis["overview"]["directionScore"], 30)
         # Empty previous (the --daily path) also falls back to history.
         self.assertEqual(bot.direction_basis({}, data, history)["overview"]["directionScore"], 30)
+        # Already received a same-day legacy notice: one per day, no second.
         user = dict(seen=sorted(bot.episode_ids(data)), snapshot=data, message_id=99,
                     receipts={bot.content_version(data): 99})
+        state = {"users": {"7": user}}
+        for _ in range(2):
+            bot.sync(state, data, lambda: None, chats={"7": "a"},
+                     daily_date=daily_date, basis=basis)
+        self.assertEqual(api.call_count, 0)
+        self.assertEqual(user["receipts"][f"daily:{today}"], 99)
+        # A subscriber with no same-day message gets the full digest once.
+        user = dict(seen=[], snapshot={}, receipts={})
         state = {"users": {"7": user}}
         for _ in range(2):
             bot.sync(state, data, lambda: None, chats={"7": "a"},
@@ -229,6 +246,19 @@ class TestSubscriptions(unittest.TestCase):
         previous = bot.json.loads(bot.json.dumps(current))
         today = current["meta"]["updatedAt"][:10]
         previous["episodes"] = [e for e in current["episodes"] if e["date"] < today]
+        # One per day: the snapshot is dated today with a confirmed
+        # message_id, so today's message already went out and a same-day
+        # maintenance release must not send a second one.
+        user = dict(seen=sorted(bot.episode_ids(previous)), snapshot=previous, message_id=99)
+        state = {"users": {"7": user}}
+        for _ in range(2):
+            bot.sync(state, current, lambda: None, chats={"7": "a", "8": "b"}, release=current)
+        api.assert_not_called()
+        self.assertEqual(user["receipts"][f"daily:{today}"], 99)
+        # A subscriber whose last confirmed message predates today still
+        # receives the deferred release exactly once.
+        previous["overview"]["asOf"] = (
+            datetime.fromisoformat(today) - timedelta(days=1)).date().isoformat()
         user = dict(seen=sorted(bot.episode_ids(previous)), snapshot=previous, message_id=99)
         state = {"users": {"7": user}}
         for _ in range(2):
