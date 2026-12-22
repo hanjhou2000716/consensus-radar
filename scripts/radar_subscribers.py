@@ -202,6 +202,14 @@ def sync(state, data, save, chats=None, daily_date=None, release=None, basis=Non
         if daily_key:
             if daily_key in user.get("receipts", {}):
                 continue
+            # One message per Taipei date, whatever path sent it. A same-day
+            # legacy content-version notice (snapshot dated today with a
+            # confirmed receipt) already counts as today's message; record
+            # the daily receipt and never send a second one that day.
+            snapshot_date = str(previous.get("overview", {}).get("asOf", ""))[:10]
+            if snapshot_date == daily_date and user.get("message_id"):
+                user.setdefault("receipts", {})[daily_key] = user["message_id"]
+                continue
         elif version in user.get("receipts", {}) or (previous and content_version(previous) == version):
             continue
         if not daily_key and not added and not previous:

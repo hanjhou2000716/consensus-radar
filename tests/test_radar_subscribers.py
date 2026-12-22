@@ -209,8 +209,17 @@ class TestSubscriptions(unittest.TestCase):
         self.assertEqual(basis["overview"]["directionScore"], 30)
         # Empty previous (the --daily path) also falls back to history.
         self.assertEqual(bot.direction_basis({}, data, history)["overview"]["directionScore"], 30)
+        # Already received a same-day legacy notice: one per day, no second.
         user = dict(seen=sorted(bot.episode_ids(data)), snapshot=data, message_id=99,
                     receipts={bot.content_version(data): 99})
+        state = {"users": {"7": user}}
+        for _ in range(2):
+            bot.sync(state, data, lambda: None, chats={"7": "a"},
+                     daily_date=daily_date, basis=basis)
+        self.assertEqual(api.call_count, 0)
+        self.assertEqual(user["receipts"][f"daily:{today}"], 99)
+        # A subscriber with no same-day message gets the full digest once.
+        user = dict(seen=[], snapshot={}, receipts={})
         state = {"users": {"7": user}}
         for _ in range(2):
             bot.sync(state, data, lambda: None, chats={"7": "a"},
