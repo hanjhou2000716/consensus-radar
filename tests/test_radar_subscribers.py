@@ -1,7 +1,7 @@
 import io
 import os
 import unittest
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 from contextlib import redirect_stdout
 from unittest.mock import patch
@@ -246,6 +246,19 @@ class TestSubscriptions(unittest.TestCase):
         previous = bot.json.loads(bot.json.dumps(current))
         today = current["meta"]["updatedAt"][:10]
         previous["episodes"] = [e for e in current["episodes"] if e["date"] < today]
+        # One per day: the snapshot is dated today with a confirmed
+        # message_id, so today's message already went out and a same-day
+        # maintenance release must not send a second one.
+        user = dict(seen=sorted(bot.episode_ids(previous)), snapshot=previous, message_id=99)
+        state = {"users": {"7": user}}
+        for _ in range(2):
+            bot.sync(state, current, lambda: None, chats={"7": "a", "8": "b"}, release=current)
+        api.assert_not_called()
+        self.assertEqual(user["receipts"][f"daily:{today}"], 99)
+        # A subscriber whose last confirmed message predates today still
+        # receives the deferred release exactly once.
+        previous["overview"]["asOf"] = (
+            datetime.fromisoformat(today) - timedelta(days=1)).date().isoformat()
         user = dict(seen=sorted(bot.episode_ids(previous)), snapshot=previous, message_id=99)
         state = {"users": {"7": user}}
         for _ in range(2):
