@@ -155,6 +155,21 @@ class TestSubscriptions(unittest.TestCase):
         saturday = datetime(2026, 12, 26, 10, 30, tzinfo=ZoneInfo("Asia/Taipei"))
         self.assertIn("weekend", bot.daily_gate(data, saturday, "schedule"))
 
+    def test_digest_wait_seconds(self):
+        tz = ZoneInfo("Asia/Taipei")
+        # 2026-12-23 incident shape: validated 10:27, schedule never ran.
+        self.assertEqual(
+            bot.digest_wait_seconds(datetime(2026, 12, 23, 10, 27, tzinfo=tz)), 185)
+        self.assertEqual(
+            bot.digest_wait_seconds(datetime(2026, 12, 23, 10, 20, 10, tzinfo=tz)), 595)
+        # Too early to hold the job, or already past the slot: do not wait.
+        self.assertEqual(
+            bot.digest_wait_seconds(datetime(2026, 12, 23, 10, 19, tzinfo=tz)), 0)
+        self.assertEqual(
+            bot.digest_wait_seconds(datetime(2026, 12, 23, 10, 30, 10, tzinfo=tz)), 0)
+        self.assertEqual(
+            bot.digest_wait_seconds(datetime(2026, 12, 23, 9, 0, tzinfo=tz)), 0)
+
     def test_direction_basis_falls_back_to_history(self):
         data = {"overview": {"asOf": "2026-12-21", "directionScore": 57}}
         same_day = {"overview": {"asOf": "2026-12-21", "directionScore": 57}}
