@@ -3,8 +3,11 @@
 Production --release sends the daily full digest: one integrated message per
 weekday at/after 10:30 Asia/Taipei with all four creators (including carried
 episodes), direction versus yesterday, named consensus, conflicts, sectors
-and tomorrow's watch, deduplicated by the daily:<date> receipt. The weekday
-gate defers early updates until 10:30. The --daily CLI sends the same digest.
+and tomorrow's watch, deduplicated by the daily:<date> receipt. A push-triggered run that lands
+within 10 minutes before 10:30 waits in-run until 10:30 instead of relying
+on the scheduled run, which GitHub can delay or drop (2026-12-23: data
+synced 10:26, gate deferred to the 10:30 schedule, schedule never ran).
+The --daily CLI sends the same digest.
 """
 import base64
 import hashlib
@@ -142,6 +145,21 @@ def daily_gate(data, now, event_name):
     if event_name == "workflow_run" and (now.hour, now.minute) < (10, 30):
         return "before 10:30 Asia/Taipei; waiting for the scheduled daily digest"
     return None
+
+
+MAX_DIGEST_WAIT_SECONDS = 600
+
+
+def digest_wait_seconds(now):
+    """Seconds to wait in-run until 10:30:05 Asia/Taipei, or 0 to not wait.
+
+    Only a short wait is taken (job timeout is 15 minutes); an early-morning
+    sync still defers to the scheduled run. Waiting in-run removes the
+    single point of failure where the 10:30 schedule run is dropped.
+    """
+    target = now.replace(hour=10, minute=30, second=5, microsecond=0)
+    wait = (target - now).total_seconds()
+    return wait if 0 < wait <= MAX_DIGEST_WAIT_SECONDS else 0
 
 
 def direction_basis(previous, data, history_points):
@@ -319,6 +337,16 @@ def main(argv=None):
         now = datetime.now(ZoneInfo("Asia/Taipei"))
         skip, daily_date, basis = daily_plan(
             previous, data, history, now, os.environ.get("GITHUB_EVENT_NAME", ""))
+        if skip and "before 10:30" in skip:
+            wait = digest_wait_seconds(now)
+            if wait:
+                print(f"Waiting {wait:.0f}s in-run until 10:30 Asia/Taipei "
+                      "instead of relying on the scheduled run")
+                time.sleep(wait)
+                now = datetime.now(ZoneInfo("Asia/Taipei"))
+                skip, daily_date, basis = daily_plan(
+                    previous, data, history, now,
+                    os.environ.get("GITHUB_EVENT_NAME", ""))
         if skip:
             print("Daily digest skipped:", skip)
             return
