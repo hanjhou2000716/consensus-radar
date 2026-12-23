@@ -4,7 +4,7 @@ Production --release sends the daily full digest: one integrated message per
 weekday at/after 10:30 Asia/Taipei with all four creators (including carried
 episodes), direction versus yesterday, named consensus, conflicts, sectors
 and tomorrow's watch, deduplicated by the daily:<date> receipt. A push-triggered run that lands
-within 10 minutes before 10:30 waits in-run until 10:30 instead of relying
+within 12 minutes before 10:30 waits in-run until 10:30 instead of relying
 on the scheduled run, which GitHub can delay or drop (2026-12-23: data
 synced 10:26, gate deferred to the 10:30 schedule, schedule never ran).
 The --daily CLI sends the same digest.
@@ -147,7 +147,7 @@ def daily_gate(data, now, event_name):
     return None
 
 
-MAX_DIGEST_WAIT_SECONDS = 600
+MAX_DIGEST_WAIT_SECONDS = 720
 
 
 def digest_wait_seconds(now):

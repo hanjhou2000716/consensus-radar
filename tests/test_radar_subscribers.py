@@ -162,9 +162,12 @@ class TestSubscriptions(unittest.TestCase):
             bot.digest_wait_seconds(datetime(2026, 12, 23, 10, 27, tzinfo=tz)), 185)
         self.assertEqual(
             bot.digest_wait_seconds(datetime(2026, 12, 23, 10, 20, 10, tzinfo=tz)), 595)
+        # 12-minute window: a sync validated at 10:19 still waits in-run.
+        self.assertEqual(
+            bot.digest_wait_seconds(datetime(2026, 12, 23, 10, 19, tzinfo=tz)), 665)
         # Too early to hold the job, or already past the slot: do not wait.
         self.assertEqual(
-            bot.digest_wait_seconds(datetime(2026, 12, 23, 10, 19, tzinfo=tz)), 0)
+            bot.digest_wait_seconds(datetime(2026, 12, 23, 10, 17, tzinfo=tz)), 0)
         self.assertEqual(
             bot.digest_wait_seconds(datetime(2026, 12, 23, 10, 30, 10, tzinfo=tz)), 0)
         self.assertEqual(
