@@ -2,28 +2,28 @@
  "meta": {
   "title": "Consensus Radar",
   "subtitle": "股癌 × 游庭皓 × 財女珍妮 × 老余",
-  "updatedAt": "2026-12-24T10:15:18+08:00",
-  "priceDate": "2026-12-24",
+  "updatedAt": "2026-12-28T10:16:53+08:00",
+  "priceDate": "2026-12-28",
   "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要、老余的金融筆記 YouTube 公開章節），股價為公開市場收盤資料",
   "disclaimer": "本頁為公開資訊整理，非投資建議。",
   "pricesUpdatedAt": "2026-12-28T09:00:57+08:00"
  },
  "overview": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-26",
   "direction": "bullish",
-  "directionBasis": "近 14 天 7 檔共識偏多、1 檔共識偏空、0 檔分歧（另 16 檔單人方向）；最強個股族群「資安」，最強標的 博通 Broadcom（AVGO）。驗證樣本累積中，創作者權重暫為 1.00。",
+  "directionBasis": "近 14 天 7 檔共識偏多、0 檔共識偏空、0 檔分歧（另 12 檔單人方向）；最強個股族群「資安」，最強標的 博通 Broadcom（AVGO）。驗證樣本累積中，創作者權重暫為 1.00。",
   "directionLabel": "偏多",
-  "directionScore": 24,
-  "directionStrength": 0.24,
-  "headline": "近兩週共識最強的個股族群是「資安」（分數 +7.31），標的以 博通 Broadcom（AVGO）共識分數最高（3/4 人提到）；目前沒有明顯的看法分歧標的。",
+  "directionScore": 28,
+  "directionStrength": 0.28,
+  "headline": "近兩週共識最強的個股族群是「資安」（分數 +6.02），標的以 博通 Broadcom（AVGO）共識分數最高（3/4 人提到）；目前沒有明顯的看法分歧標的。",
   "topTargets": [
    {
     "creatorCount": 3,
     "direction": "bullish",
     "name": "博通 Broadcom",
     "sameDirectionCount": 2,
-    "score": 2.24,
-    "score100": 81,
+    "score": 1.77,
+    "score100": 71,
     "sector": "AI 晶片",
     "symbol": "AVGO"
    },
@@ -32,8 +32,8 @@
     "direction": "bullish",
     "name": "CrowdStrike",
     "sameDirectionCount": 2,
-    "score": 1.35,
-    "score100": 59,
+    "score": 1.11,
+    "score100": 50,
     "sector": "資安",
     "symbol": "CRWD"
    },
@@ -42,8 +42,8 @@
     "direction": "bullish",
     "name": "Palo Alto Networks",
     "sameDirectionCount": 2,
-    "score": 1.35,
-    "score100": 59,
+    "score": 1.11,
+    "score100": 50,
     "sector": "資安",
     "symbol": "PANW"
    },
@@ -52,8 +52,8 @@
     "direction": "bullish",
     "name": "Cloudflare",
     "sameDirectionCount": 2,
-    "score": 1.19,
-    "score100": 53,
+    "score": 0.98,
+    "score100": 45,
     "sector": "資安",
     "symbol": "NET"
    },
@@ -62,8 +62,8 @@
     "direction": "bearish",
     "name": "KLA",
     "sameDirectionCount": 1,
-    "score": -1.15,
-    "score100": -52,
+    "score": -0.94,
+    "score100": -44,
     "sector": "半導體製造/設備",
     "symbol": "KLAC"
    }
@@ -72,27 +72,27 @@
  "creators": [
   {
    "creator": "gooaye",
-   "episodeCount": 6,
-   "latestDate": "2026-12-23",
-   "latestTitle": "AI權力、資安網通行情與AI工具護城河",
+   "episodeCount": 7,
+   "latestDate": "2026-12-26",
+   "latestTitle": "美中半導體管制、機器人題材與Q&A",
    "name": "股癌",
-   "oneLiner": "本集談抵制 Anthropic 的風潮與 AI 權力集中問題，認為前沿模型若出事會牽動台美股大量 AI 部位，較偏好由巨頭接手流量；盤面主流在資安、衛星與網通，但題材已擁擠、追高需謹慎，並分享 Grok 使用經驗與模型護城河思考",
+   "oneLiner": "美國新出口管制擬限制中國濕式DUV維修與耗材，等於打擊既有產能，中國可能以稀土、光通元件與PCB等上游材料反制，市場不確定性升高，操作上不宜槓桿或部位打滿",
    "short": "股",
    "stanceLabel": "謹慎",
-   "telegramBrief": "AI 權力集中與抵制 Anthropic 風潮牽動 AI 部位，偏好由巨頭承接流量；盤面主流在資安、衛星與網通，但題材已擁擠、追高需謹慎。",
+   "telegramBrief": "美國新出口管制擬限制中國濕式 DUV 維修與耗材、打擊既有產能，中國可能以稀土與光通元件反制，不確定性升高，操作不宜槓桿或部位打滿；Optimus 量產帶動機器人題材，但初期量小、預期過高有回落風險。",
    "weight": 1,
    "weightSample": 0
   },
   {
    "creator": "yutinghao",
-   "episodeCount": 10,
-   "latestDate": "2026-12-22",
-   "latestTitle": "2026/12/22(二)2027大矛盾 AI需求無限 資金卻有限?全球資安告急 AI紅利剩多少？【早晨財經速解讀】",
+   "episodeCount": 12,
+   "latestDate": "2026-12-24",
+   "latestTitle": "2026/12/24(四) 年底聖誕劫 多頭能翻身？月線連三黑 美股到底了？【早晨財經速解讀】",
    "name": "游庭皓",
-   "oneLiner": "2027 年 AI 與 Agent 算力需求仍遠未過剩，但融資成本攀升、資金有限成為新瓶頸，本波回檔屬估值與流動性修正而非衰退或泡沫破裂，復甦須等聯準會流動性重新打開；後段示範 Agent AI 並示警資安與倫理事件",
+   "oneLiner": "美中休戰延長、美股月線翻紅，但台股12月仍深跌",
    "short": "皓",
    "stanceLabel": "謹慎",
-   "telegramBrief": "2027 AI 與 Agent 算力需求仍遠未過剩，但融資成本攀升、資金有限成新瓶頸；本波回檔屬估值與流動性修正，非衰退或泡沫破裂，復甦須等聯準會流動性重新打開。",
+   "telegramBrief": "美中休戰延長、美股月線翻紅，但台股 12 月仍深跌；以盤代跌讓估值與通膨降溫、等聯準會緊縮近尾聲，長期仍看 AI 與半導體主軸，投入步調依指標決定。",
    "weight": 1,
    "weightSample": 0
   },
@@ -125,43 +125,34 @@
  ],
  "sectors": [
   {
-   "prevScore7": 0.91,
-   "score100": 90,
-   "score14": 7.31,
-   "score7": 7.2,
+   "prevScore7": 5.94,
+   "score100": 83,
+   "score14": 6.02,
+   "score7": 3.31,
    "sector": "資安",
    "tickerCount": 8,
-   "trend": "up"
+   "trend": "down"
   },
   {
-   "prevScore7": 3.94,
-   "score100": 43,
-   "score14": 2.32,
-   "score7": 2.05,
+   "prevScore7": 3.77,
+   "score100": 35,
+   "score14": 1.84,
+   "score7": 1.19,
    "sector": "AI 晶片",
    "tickerCount": 7,
    "trend": "down"
   },
   {
-   "prevScore7": 2.49,
-   "score100": 19,
-   "score14": 0.97,
-   "score7": 0,
-   "sector": "ETF/指數",
-   "tickerCount": 13,
+   "prevScore7": 2.37,
+   "score100": 22,
+   "score14": 1.11,
+   "score7": 0.36,
+   "sector": "軟體/AI 應用",
+   "tickerCount": 15,
    "trend": "down"
   },
   {
-   "prevScore7": -0.75,
-   "score100": 17,
-   "score14": 0.86,
-   "score7": 1.98,
-   "sector": "軟體/AI 應用",
-   "tickerCount": 14,
-   "trend": "up"
-  },
-  {
-   "prevScore7": 2.59,
+   "prevScore7": 2.44,
    "score100": 15,
    "score14": 0.78,
    "score7": 0,
@@ -170,61 +161,80 @@
    "trend": "down"
   },
   {
-   "prevScore7": 1,
-   "score100": 10,
-   "score14": 0.5,
+   "prevScore7": 0.82,
+   "score100": 8,
+   "score14": 0.41,
    "score7": 0,
    "sector": "光通訊",
-   "tickerCount": 4,
+   "tickerCount": 3,
    "trend": "down"
   },
   {
-   "prevScore7": -0.54,
-   "score100": -5,
-   "score14": -0.27,
+   "prevScore7": 0.74,
+   "score100": 7,
+   "score14": 0.37,
    "score7": 0,
-   "sector": "傳產/金融/消費",
-   "tickerCount": 16,
-   "trend": "up"
-  },
-  {
-   "prevScore7": 0.6,
-   "score100": -11,
-   "score14": -0.53,
-   "score7": -0.3,
-   "sector": "其他",
-   "tickerCount": 10,
+   "sector": "ETF/指數",
+   "tickerCount": 13,
    "trend": "down"
-  },
-  {
-   "prevScore7": -1.22,
-   "score100": -12,
-   "score14": -0.6,
-   "score7": 0,
-   "sector": "電力/散熱",
-   "tickerCount": 4,
-   "trend": "up"
   },
   {
    "prevScore7": 0,
-   "score100": -22,
-   "score14": -1.12,
-   "score7": -1.64,
+   "score100": 0,
+   "score14": 0,
+   "score7": 0,
+   "sector": "電力/散熱",
+   "tickerCount": 5,
+   "trend": "flat"
+  },
+  {
+   "prevScore7": -0.45,
+   "score100": -4,
+   "score14": -0.22,
+   "score7": 0,
+   "sector": "傳產/金融/消費",
+   "tickerCount": 19,
+   "trend": "up"
+  },
+  {
+   "prevScore7": 0.49,
+   "score100": -9,
+   "score14": -0.43,
+   "score7": -0.24,
+   "sector": "其他",
+   "tickerCount": 11,
+   "trend": "down"
+  },
+  {
+   "prevScore7": 0,
+   "score100": -18,
+   "score14": -0.92,
+   "score7": -1.35,
    "sector": "記憶體/儲存",
    "tickerCount": 4,
    "trend": "down"
   },
   {
-   "prevScore7": 1.04,
-   "score100": -67,
-   "score14": -4.09,
-   "score7": -6.5,
+   "prevScore7": 0.4,
+   "score100": -59,
+   "score14": -3.41,
+   "score7": -5.3,
    "sector": "半導體製造/設備",
-   "tickerCount": 10,
+   "tickerCount": 9,
    "trend": "down"
   }
  ],
  "episodes": [
+  {
+   "creator": "gooaye",
+   "date": "2026-12-26",
+   "ep": 726,
+   "label": "EP726",
+   "mentionCount": 6,
+   "sourceUrl": "https://gooaye-notes.com/ep/726?tab=tx",
+   "summary": "美國新出口管制擬限制中國濕式DUV維修與耗材，等於打擊既有產能，中國可能以稀土、光通元件與PCB等上游材料反制，市場不確定性升高，操作上不宜槓桿或部位打滿。機器人題材因Optimus傳出將更認真量產而表態，但初期數量可能僅幾千台，預期喊太高後續落差風險大。",
+   "title": "美中半導體管制、機器人題材與Q&A"
+  },
   {
    "creator": "jenny",
    "date": "2026-12-24",
@@ -236,6 +246,16 @@
    "title": "中美休戰延長，SpaceX下大單力挺輝達(NVDA)"
   },
   {
+   "creator": "yutinghao",
+   "date": "2026-12-24",
+   "ep": 20261224,
+   "label": "12/24",
+   "mentionCount": 19,
+   "sourceUrl": "https://digitalgarden-five-azure.vercel.app/yutinghao-transcripts/2026-12-24",
+   "summary": "美中休戰延長、美股月線翻紅，但台股12月仍深跌。他認為以盤代跌讓估值與通膨降溫、等聯準會緊縮來到尾聲，比急彈更健康，長期仍看AI與半導體主軸但須依指標決定投入步調。",
+   "title": "2026/12/24(四) 年底聖誕劫 多頭能翻身？月線連三黑 美股到底了？【早晨財經速解讀】"
+  },
+  {
    "creator": "jenny",
    "date": "2026-12-23",
    "ep": 20261223,
@@ -244,6 +264,16 @@
    "sourceUrl": "https://tinboker.com/episode/e55a9f33_cef7e44a6260b224",
    "summary": "晶片出口管制升級重創半導體設備股，輝達又遭降評並面臨繞過 CUDA 的新模型挑戰，資金撤出 AI 硬體轉向防禦類股。本集建議保留現金、嚴控風險，耐心等待趨勢明朗。",
    "title": "費半再崩，輝達被降評，CUDA 護城河鬆動了嗎？"
+  },
+  {
+   "creator": "yutinghao",
+   "date": "2026-12-23",
+   "ep": 20261223,
+   "label": "12/23",
+   "mentionCount": 6,
+   "sourceUrl": "https://digitalgarden-five-azure.vercel.app/yutinghao-transcripts/2026-12-23",
+   "summary": "美國晶片出口管制升級與輝達遭降評引發賣壓，OpenAI新模型ADA大幅降低算力成本，短期衝擊硬體訂單想像、長期有助生產力與需求擴散。台灣外銷訂單續創新高，但缺工已成比缺水缺電更根本的資源瓶頸。",
+   "title": "2026/12/23(三) 賣壓又來了 反彈盡頭？AI 爆發 資源大短缺 誰能破瓶頸？【早晨財經速解讀】"
   },
   {
    "creator": "gooaye",
@@ -556,9 +586,9 @@
    "close": 398.38,
    "changePct": -0.3178,
    "closeDate": "2026-12-24",
-   "consensus7": 1.74,
-   "consensus14": 2.24,
-   "score100": 81,
+   "consensus7": 0.93,
+   "consensus14": 1.77,
+   "score100": 71,
    "direction": "bullish",
    "creatorCount": 3,
    "sameDirectionCount": 2,
@@ -973,9 +1003,9 @@
    "close": 259.64,
    "changePct": 0.9997,
    "closeDate": "2026-12-24",
-   "consensus7": 1.35,
-   "consensus14": 1.35,
-   "score100": 59,
+   "consensus7": 0.61,
+   "consensus14": 1.11,
+   "score100": 50,
    "direction": "bullish",
    "creatorCount": 2,
    "sameDirectionCount": 2,
@@ -1291,9 +1321,9 @@
    "close": 500.95,
    "changePct": 0.876,
    "closeDate": "2026-12-24",
-   "consensus7": 1.35,
-   "consensus14": 1.35,
-   "score100": 59,
+   "consensus7": 0.61,
+   "consensus14": 1.11,
+   "score100": 50,
    "direction": "bullish",
    "creatorCount": 2,
    "sameDirectionCount": 2,
@@ -1609,9 +1639,9 @@
    "close": 396.92,
    "changePct": 0.392,
    "closeDate": "2026-12-24",
-   "consensus7": 1.06,
-   "consensus14": 1.19,
-   "score100": 53,
+   "consensus7": 0.37,
+   "consensus14": 0.98,
+   "score100": 45,
    "direction": "bullish",
    "creatorCount": 2,
    "sameDirectionCount": 2,
@@ -1934,9 +1964,9 @@
    "close": 138.6,
    "changePct": -1.4014,
    "closeDate": "2026-12-24",
-   "consensus7": -1.15,
-   "consensus14": -1.15,
-   "score100": -52,
+   "consensus7": -0.94,
+   "consensus14": -0.94,
+   "score100": -44,
    "direction": "bearish",
    "creatorCount": 2,
    "sameDirectionCount": 1,
@@ -2252,9 +2282,9 @@
    "close": 179.05,
    "changePct": -1.2301,
    "closeDate": "2026-12-24",
-   "consensus7": -1.15,
-   "consensus14": -1.15,
-   "score100": -52,
+   "consensus7": -0.94,
+   "consensus14": -0.94,
+   "score100": -44,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -2555,9 +2585,9 @@
    "close": 297.52,
    "changePct": -1.5226,
    "closeDate": "2026-12-24",
-   "consensus7": -1.15,
-   "consensus14": -1.15,
-   "score100": -52,
+   "consensus7": -0.94,
+   "consensus14": -0.94,
+   "score100": -44,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -2858,9 +2888,9 @@
    "close": 274.21,
    "changePct": 0.355,
    "closeDate": "2026-12-24",
-   "consensus7": 0.59,
-   "consensus14": 1.04,
-   "score100": 48,
+   "consensus7": 0.4,
+   "consensus14": 0.86,
+   "score100": 41,
    "direction": "bullish",
    "creatorCount": 3,
    "sameDirectionCount": 2,
@@ -3219,9 +3249,9 @@
    "close": 279.62,
    "changePct": 0.3373,
    "closeDate": "2026-12-24",
-   "consensus7": -0.91,
-   "consensus14": -0.91,
-   "score100": -43,
+   "consensus7": -0.74,
+   "consensus14": -0.74,
+   "score100": -35,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -3515,9 +3545,9 @@
    "close": 425.73,
    "changePct": 0.786,
    "closeDate": "2026-12-24",
-   "consensus7": -0.91,
-   "consensus14": -0.91,
-   "score100": -43,
+   "consensus7": -0.74,
+   "consensus14": -0.74,
+   "score100": -35,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -3811,15 +3841,15 @@
    "close": 292.91,
    "changePct": 1.2059,
    "closeDate": "2026-12-24",
-   "consensus7": 0.82,
-   "consensus14": 0.82,
-   "score100": 39,
+   "consensus7": 0.67,
+   "consensus14": 0.67,
+   "score100": 32,
    "direction": "bullish",
    "creatorCount": 3,
    "sameDirectionCount": 1,
-   "mentionCount": 13,
+   "mentionCount": 14,
    "latestDate": "2026-12-23",
-   "latestLabel": "EP725",
+   "latestLabel": "12/23",
    "creatorViews": [
     {
      "creator": "gooaye",
@@ -3831,9 +3861,9 @@
     },
     {
      "creator": "yutinghao",
-     "date": "2026-12-21",
-     "label": "12/21",
-     "note": "僅在市值比較中被提及，作為蘋果拉開距離的對照。沒有給出看法或方向。",
+     "date": "2026-12-23",
+     "label": "12/23",
+     "note": "以其自研AI晶片未出現同等規模走私爭議為例，說明製造地非管制關鍵。未給方向。",
      "stance": "mention",
      "strength": "weak"
     },
@@ -3936,6 +3966,13 @@
      "date": "2026-12-23",
      "label": "EP725",
      "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-23",
+     "label": "12/23",
+     "stance": "mention",
      "strength": "weak"
     }
    ],
@@ -4207,9 +4244,9 @@
    "close": 241.0,
    "changePct": -0.4132,
    "closeDate": "2026-12-24",
-   "consensus7": -0.82,
-   "consensus14": -0.82,
-   "score100": -39,
+   "consensus7": -0.67,
+   "consensus14": -0.67,
+   "score100": -32,
    "direction": "bearish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -4495,9 +4532,9 @@
    "close": 289.42,
    "changePct": 0.759,
    "closeDate": "2026-12-24",
-   "consensus7": 0.81,
-   "consensus14": 0.81,
-   "score100": 38,
+   "consensus7": 0.37,
+   "consensus14": 0.67,
+   "score100": 32,
    "direction": "bullish",
    "creatorCount": 2,
    "sameDirectionCount": 2,
@@ -4813,9 +4850,9 @@
    "close": 202.14,
    "changePct": 1.369,
    "closeDate": "2026-12-24",
-   "consensus7": 0.81,
-   "consensus14": 0.81,
-   "score100": 38,
+   "consensus7": 0.37,
+   "consensus14": 0.67,
+   "score100": 32,
    "direction": "bullish",
    "creatorCount": 2,
    "sameDirectionCount": 2,
@@ -5116,332 +5153,6 @@
    ]
   },
   {
-   "symbol": "CRWV",
-   "name": "CoreWeave",
-   "market": "us",
-   "currency": "USD",
-   "sector": "軟體/AI 應用",
-   "close": 57.05,
-   "changePct": 2.3502,
-   "closeDate": "2026-12-24",
-   "consensus7": 0,
-   "consensus14": -0.76,
-   "score100": -36,
-   "direction": "bearish",
-   "creatorCount": 3,
-   "sameDirectionCount": 2,
-   "mentionCount": 3,
-   "latestDate": "2026-12-14",
-   "latestLabel": "12/14",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "輝達原本可能養 CoreWeave 這個「親兒子」，把算力放它那邊再租給別人；東南亞租賃最終掛哪邊是觀察點。",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "避開無擔保債市、改以發股籌資換取貸款，反映新興算力商融資壓力。節目認為這類算力房東將面臨洗牌。",
-     "stance": "bearish",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "note": "新興雲端業者受輝達只租不賣衝擊最大：買 GPU 抵押借款再擴張的模式在輝達保留所有權後失去擔保品。加上算力價格下跌、利息成本高與護城河受質疑，明確建議避開這類業者。",
-     "stance": "bearish",
-     "strength": "strong"
-    }
-   ],
-   "history": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "stance": "bearish",
-     "strength": "medium"
-    },
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "stance": "bearish",
-     "strength": "strong"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-25",
-     87.59
-    ],
-    [
-     "2026-09-28",
-     85.07
-    ],
-    [
-     "2026-09-29",
-     85.93
-    ],
-    [
-     "2026-09-30",
-     87.12
-    ],
-    [
-     "2026-10-01",
-     88.57
-    ],
-    [
-     "2026-10-02",
-     89.62
-    ],
-    [
-     "2026-10-05",
-     87.39
-    ],
-    [
-     "2026-10-06",
-     91.72
-    ],
-    [
-     "2026-10-07",
-     88.45
-    ],
-    [
-     "2026-10-08",
-     81.58
-    ],
-    [
-     "2026-10-09",
-     82.08
-    ],
-    [
-     "2026-10-12",
-     80.26
-    ],
-    [
-     "2026-10-13",
-     77.81
-    ],
-    [
-     "2026-10-14",
-     65.78
-    ],
-    [
-     "2026-10-15",
-     69.69
-    ],
-    [
-     "2026-10-16",
-     61.39
-    ],
-    [
-     "2026-10-19",
-     61.12
-    ],
-    [
-     "2026-10-20",
-     62.13
-    ],
-    [
-     "2026-10-21",
-     61.82
-    ],
-    [
-     "2026-10-22",
-     55.6
-    ],
-    [
-     "2026-10-23",
-     54.235
-    ],
-    [
-     "2026-10-26",
-     55.19
-    ],
-    [
-     "2026-10-27",
-     59.57
-    ],
-    [
-     "2026-10-28",
-     63.93
-    ],
-    [
-     "2026-10-29",
-     60.74
-    ],
-    [
-     "2026-10-30",
-     54.87
-    ],
-    [
-     "2026-11-02",
-     50.15
-    ],
-    [
-     "2026-11-03",
-     53.74
-    ],
-    [
-     "2026-11-04",
-     48.42
-    ],
-    [
-     "2026-11-05",
-     43.66
-    ],
-    [
-     "2026-11-06",
-     46.4
-    ],
-    [
-     "2026-11-09",
-     48.98
-    ],
-    [
-     "2026-11-10",
-     48.73
-    ],
-    [
-     "2026-11-11",
-     60.77
-    ],
-    [
-     "2026-11-12",
-     56.6
-    ],
-    [
-     "2026-11-13",
-     53.13
-    ],
-    [
-     "2026-11-16",
-     49.88
-    ],
-    [
-     "2026-11-17",
-     49.89
-    ],
-    [
-     "2026-11-18",
-     47.83
-    ],
-    [
-     "2026-11-19",
-     44.91
-    ],
-    [
-     "2026-11-20",
-     39.51
-    ],
-    [
-     "2026-11-23",
-     48.33
-    ],
-    [
-     "2026-11-24",
-     42.605
-    ],
-    [
-     "2026-11-25",
-     42.57
-    ],
-    [
-     "2026-11-27",
-     44.15
-    ],
-    [
-     "2026-11-30",
-     47.96
-    ],
-    [
-     "2026-12-01",
-     51.03
-    ],
-    [
-     "2026-12-02",
-     52.11
-    ],
-    [
-     "2026-12-03",
-     54.62
-    ],
-    [
-     "2026-12-04",
-     47.94
-    ],
-    [
-     "2026-12-07",
-     45.23
-    ],
-    [
-     "2026-12-08",
-     44.87
-    ],
-    [
-     "2026-12-09",
-     46.94
-    ],
-    [
-     "2026-12-10",
-     43.93
-    ],
-    [
-     "2026-12-11",
-     40.75
-    ],
-    [
-     "2026-12-14",
-     39.55
-    ],
-    [
-     "2026-12-15",
-     41.24
-    ],
-    [
-     "2026-12-16",
-     47.16
-    ],
-    [
-     "2026-12-17",
-     51.61
-    ],
-    [
-     "2026-12-18",
-     55.51
-    ],
-    [
-     "2026-12-21",
-     54.86
-    ],
-    [
-     "2026-12-22",
-     52.27
-    ],
-    [
-     "2026-12-23",
-     55.74
-    ],
-    [
-     "2026-12-24",
-     57.05
-    ]
-   ]
-  },
-  {
    "symbol": "CSCO",
    "name": "思科",
    "market": "us",
@@ -5450,9 +5161,9 @@
    "close": 133.23,
    "changePct": 1.6325,
    "closeDate": "2026-12-24",
-   "consensus7": 0.74,
-   "consensus14": 0.74,
-   "score100": 35,
+   "consensus7": 0.61,
+   "consensus14": 0.61,
+   "score100": 30,
    "direction": "bullish",
    "creatorCount": 2,
    "sameDirectionCount": 1,
@@ -5768,15 +5479,15 @@
    "close": 466.63,
    "changePct": 1.395,
    "closeDate": "2026-12-24",
-   "consensus7": 0.63,
-   "consensus14": 0.71,
-   "score100": 34,
+   "consensus7": 0.51,
+   "consensus14": 0.51,
+   "score100": 25,
    "direction": "bullish",
    "creatorCount": 3,
    "sameDirectionCount": 1,
-   "mentionCount": 11,
-   "latestDate": "2026-12-23",
-   "latestLabel": "EP725",
+   "mentionCount": 12,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
    "creatorViews": [
     {
      "creator": "gooaye",
@@ -5788,9 +5499,9 @@
     },
     {
      "creator": "yutinghao",
-     "date": "2026-12-21",
-     "label": "12/21",
-     "note": "僅在市值比較中被提及。沒有給出看法或方向。",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "同列今年負報酬的大型軟體股例子。未表態方向。",
      "stance": "mention",
      "strength": "weak"
     },
@@ -5878,6 +5589,13 @@
      "creator": "gooaye",
      "date": "2026-12-23",
      "label": "EP725",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
      "stance": "mention",
      "strength": "weak"
     }
@@ -6142,6 +5860,317 @@
    ]
   },
   {
+   "symbol": "PLTR",
+   "name": "Palantir",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 208.16,
+   "changePct": 0.1588,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0.5,
+   "score100": 24,
+   "direction": "bullish",
+   "creatorCount": 2,
+   "sameDirectionCount": 1,
+   "mentionCount": 2,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "note": "聽眾把 PLTR 列為 AI 應用變現代表，主持人認同該分類。強調題材最終仍須落到營收與獲利才能走長。",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "以AI資安需求帶動大漲為軟體股兩極化例子。未給方向。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-19",
+     "label": "EP724",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     189.67
+    ],
+    [
+     "2026-09-28",
+     187.48
+    ],
+    [
+     "2026-09-29",
+     186.97
+    ],
+    [
+     "2026-09-30",
+     187.05
+    ],
+    [
+     "2026-10-01",
+     190.04
+    ],
+    [
+     "2026-10-02",
+     188.75
+    ],
+    [
+     "2026-10-05",
+     189.4
+    ],
+    [
+     "2026-10-06",
+     192.07
+    ],
+    [
+     "2026-10-07",
+     194.12
+    ],
+    [
+     "2026-10-08",
+     198.78
+    ],
+    [
+     "2026-10-09",
+     209.05
+    ],
+    [
+     "2026-10-12",
+     209.0
+    ],
+    [
+     "2026-10-13",
+     208.67
+    ],
+    [
+     "2026-10-14",
+     200.97
+    ],
+    [
+     "2026-10-15",
+     200.5
+    ],
+    [
+     "2026-10-16",
+     186.03
+    ],
+    [
+     "2026-10-19",
+     194.15
+    ],
+    [
+     "2026-10-20",
+     192.6
+    ],
+    [
+     "2026-10-21",
+     201.72
+    ],
+    [
+     "2026-10-22",
+     196.19
+    ],
+    [
+     "2026-10-23",
+     196.75
+    ],
+    [
+     "2026-10-26",
+     198.84
+    ],
+    [
+     "2026-10-27",
+     198.73
+    ],
+    [
+     "2026-10-28",
+     196.81
+    ],
+    [
+     "2026-10-29",
+     196.42
+    ],
+    [
+     "2026-10-30",
+     184.11
+    ],
+    [
+     "2026-11-02",
+     178.34
+    ],
+    [
+     "2026-11-03",
+     175.4
+    ],
+    [
+     "2026-11-04",
+     171.7
+    ],
+    [
+     "2026-11-05",
+     154.99
+    ],
+    [
+     "2026-11-06",
+     160.38
+    ],
+    [
+     "2026-11-09",
+     169.2
+    ],
+    [
+     "2026-11-10",
+     168.82
+    ],
+    [
+     "2026-11-11",
+     172.4
+    ],
+    [
+     "2026-11-12",
+     171.58
+    ],
+    [
+     "2026-11-13",
+     167.99
+    ],
+    [
+     "2026-11-16",
+     160.39
+    ],
+    [
+     "2026-11-17",
+     156.56
+    ],
+    [
+     "2026-11-18",
+     156.67
+    ],
+    [
+     "2026-11-19",
+     153.68
+    ],
+    [
+     "2026-11-20",
+     143.49
+    ],
+    [
+     "2026-11-23",
+     159.36
+    ],
+    [
+     "2026-11-24",
+     161.18
+    ],
+    [
+     "2026-11-25",
+     163.59
+    ],
+    [
+     "2026-11-27",
+     172.17
+    ],
+    [
+     "2026-11-30",
+     168.39
+    ],
+    [
+     "2026-12-01",
+     180.55
+    ],
+    [
+     "2026-12-02",
+     183.84
+    ],
+    [
+     "2026-12-03",
+     181.77
+    ],
+    [
+     "2026-12-04",
+     177.92
+    ],
+    [
+     "2026-12-07",
+     177.56
+    ],
+    [
+     "2026-12-08",
+     184.42
+    ],
+    [
+     "2026-12-09",
+     188.41
+    ],
+    [
+     "2026-12-10",
+     180.87
+    ],
+    [
+     "2026-12-11",
+     179.83
+    ],
+    [
+     "2026-12-14",
+     175.89
+    ],
+    [
+     "2026-12-15",
+     177.96
+    ],
+    [
+     "2026-12-16",
+     182.96
+    ],
+    [
+     "2026-12-17",
+     194.8
+    ],
+    [
+     "2026-12-18",
+     204.26
+    ],
+    [
+     "2026-12-21",
+     207.04
+    ],
+    [
+     "2026-12-22",
+     205.75
+    ],
+    [
+     "2026-12-23",
+     207.83
+    ],
+    [
+     "2026-12-24",
+     208.16
+    ]
+   ]
+  },
+  {
    "symbol": "OKTA",
    "name": "Okta",
    "market": "us",
@@ -6150,9 +6179,9 @@
    "close": 230.47,
    "changePct": -0.2597,
    "closeDate": "2026-12-24",
-   "consensus7": 0.61,
-   "consensus14": 0.61,
-   "score100": 30,
+   "consensus7": 0,
+   "consensus14": 0.5,
+   "score100": 24,
    "direction": "bullish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -6446,9 +6475,9 @@
    "close": 505.65,
    "changePct": 1.845,
    "closeDate": "2026-12-24",
-   "consensus7": 0.61,
-   "consensus14": 0.61,
-   "score100": 30,
+   "consensus7": 0,
+   "consensus14": 0.5,
+   "score100": 24,
    "direction": "bullish",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -6734,302 +6763,6 @@
    ]
   },
   {
-   "symbol": "PLTR",
-   "name": "Palantir",
-   "market": "us",
-   "currency": "USD",
-   "sector": "軟體/AI 應用",
-   "close": 208.16,
-   "changePct": 0.1588,
-   "closeDate": "2026-12-24",
-   "consensus7": 0.61,
-   "consensus14": 0.61,
-   "score100": 30,
-   "direction": "bullish",
-   "creatorCount": 1,
-   "sameDirectionCount": 1,
-   "mentionCount": 1,
-   "latestDate": "2026-12-19",
-   "latestLabel": "EP724",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-19",
-     "label": "EP724",
-     "note": "聽眾把 PLTR 列為 AI 應用變現代表，主持人認同該分類。強調題材最終仍須落到營收與獲利才能走長。",
-     "stance": "bullish",
-     "strength": "medium"
-    }
-   ],
-   "history": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-19",
-     "label": "EP724",
-     "stance": "bullish",
-     "strength": "medium"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-25",
-     189.67
-    ],
-    [
-     "2026-09-28",
-     187.48
-    ],
-    [
-     "2026-09-29",
-     186.97
-    ],
-    [
-     "2026-09-30",
-     187.05
-    ],
-    [
-     "2026-10-01",
-     190.04
-    ],
-    [
-     "2026-10-02",
-     188.75
-    ],
-    [
-     "2026-10-05",
-     189.4
-    ],
-    [
-     "2026-10-06",
-     192.07
-    ],
-    [
-     "2026-10-07",
-     194.12
-    ],
-    [
-     "2026-10-08",
-     198.78
-    ],
-    [
-     "2026-10-09",
-     209.05
-    ],
-    [
-     "2026-10-12",
-     209.0
-    ],
-    [
-     "2026-10-13",
-     208.67
-    ],
-    [
-     "2026-10-14",
-     200.97
-    ],
-    [
-     "2026-10-15",
-     200.5
-    ],
-    [
-     "2026-10-16",
-     186.03
-    ],
-    [
-     "2026-10-19",
-     194.15
-    ],
-    [
-     "2026-10-20",
-     192.6
-    ],
-    [
-     "2026-10-21",
-     201.72
-    ],
-    [
-     "2026-10-22",
-     196.19
-    ],
-    [
-     "2026-10-23",
-     196.75
-    ],
-    [
-     "2026-10-26",
-     198.84
-    ],
-    [
-     "2026-10-27",
-     198.73
-    ],
-    [
-     "2026-10-28",
-     196.81
-    ],
-    [
-     "2026-10-29",
-     196.42
-    ],
-    [
-     "2026-10-30",
-     184.11
-    ],
-    [
-     "2026-11-02",
-     178.34
-    ],
-    [
-     "2026-11-03",
-     175.4
-    ],
-    [
-     "2026-11-04",
-     171.7
-    ],
-    [
-     "2026-11-05",
-     154.99
-    ],
-    [
-     "2026-11-06",
-     160.38
-    ],
-    [
-     "2026-11-09",
-     169.2
-    ],
-    [
-     "2026-11-10",
-     168.82
-    ],
-    [
-     "2026-11-11",
-     172.4
-    ],
-    [
-     "2026-11-12",
-     171.58
-    ],
-    [
-     "2026-11-13",
-     167.99
-    ],
-    [
-     "2026-11-16",
-     160.39
-    ],
-    [
-     "2026-11-17",
-     156.56
-    ],
-    [
-     "2026-11-18",
-     156.67
-    ],
-    [
-     "2026-11-19",
-     153.68
-    ],
-    [
-     "2026-11-20",
-     143.49
-    ],
-    [
-     "2026-11-23",
-     159.36
-    ],
-    [
-     "2026-11-24",
-     161.18
-    ],
-    [
-     "2026-11-25",
-     163.59
-    ],
-    [
-     "2026-11-27",
-     172.17
-    ],
-    [
-     "2026-11-30",
-     168.39
-    ],
-    [
-     "2026-12-01",
-     180.55
-    ],
-    [
-     "2026-12-02",
-     183.84
-    ],
-    [
-     "2026-12-03",
-     181.77
-    ],
-    [
-     "2026-12-04",
-     177.92
-    ],
-    [
-     "2026-12-07",
-     177.56
-    ],
-    [
-     "2026-12-08",
-     184.42
-    ],
-    [
-     "2026-12-09",
-     188.41
-    ],
-    [
-     "2026-12-10",
-     180.87
-    ],
-    [
-     "2026-12-11",
-     179.83
-    ],
-    [
-     "2026-12-14",
-     175.89
-    ],
-    [
-     "2026-12-15",
-     177.96
-    ],
-    [
-     "2026-12-16",
-     182.96
-    ],
-    [
-     "2026-12-17",
-     194.8
-    ],
-    [
-     "2026-12-18",
-     204.26
-    ],
-    [
-     "2026-12-21",
-     207.04
-    ],
-    [
-     "2026-12-22",
-     205.75
-    ],
-    [
-     "2026-12-23",
-     207.83
-    ],
-    [
-     "2026-12-24",
-     208.16
-    ]
-   ]
-  },
-  {
    "symbol": "MP",
    "name": "MP Materials",
    "market": "us",
@@ -7038,10 +6771,10 @@
    "close": 41.56,
    "changePct": 3.6926,
    "closeDate": "2026-12-24",
-   "consensus7": -0.6,
-   "consensus14": -0.6,
-   "score100": -29,
-   "direction": "bearish",
+   "consensus7": -0.49,
+   "consensus14": -0.49,
+   "score100": -24,
+   "direction": "neutral",
    "creatorCount": 1,
    "sameDirectionCount": 1,
    "mentionCount": 1,
@@ -7334,10 +7067,10 @@
    "close": 2.94,
    "changePct": 2.0833,
    "closeDate": "2026-12-24",
-   "consensus7": -0.6,
-   "consensus14": -0.6,
-   "score100": -29,
-   "direction": "bearish",
+   "consensus7": -0.49,
+   "consensus14": -0.49,
+   "score100": -24,
+   "direction": "neutral",
    "creatorCount": 1,
    "sameDirectionCount": 1,
    "mentionCount": 1,
@@ -7622,326 +7355,6 @@
    ]
   },
   {
-   "symbol": "0050",
-   "name": "元大台灣50",
-   "market": "tw",
-   "currency": "TWD",
-   "sector": "ETF/指數",
-   "close": 89.25,
-   "changePct": 2.5273,
-   "closeDate": "2026-12-24",
-   "consensus7": 0,
-   "consensus14": 0.57,
-   "score100": 28,
-   "direction": "bullish",
-   "creatorCount": 2,
-   "sameDirectionCount": 1,
-   "mentionCount": 5,
-   "latestDate": "2026-12-16",
-   "latestLabel": "EP723",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "note": "他肯定下跌時持續買指數的做法，認為這是保守中帶積極的選擇。相較個股可能選到站不回去的標的，指數回到新高的期望相對更高。",
-     "stance": "bullish",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "被建議作為核心部位分批布局的指數工具。震盪中以分批進場取代猜測崩盤時點。",
-     "stance": "neutral",
-     "strength": "medium"
-    }
-   ],
-   "history": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-05",
-     "label": "EP720",
-     "stance": "bullish",
-     "strength": "strong"
-    },
-    {
-     "creator": "gooaye",
-     "date": "2026-12-09",
-     "label": "EP721",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "stance": "bullish",
-     "strength": "strong"
-    },
-    {
-     "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "stance": "bullish",
-     "strength": "medium"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-24",
-     112.4
-    ],
-    [
-     "2026-09-29",
-     111.3
-    ],
-    [
-     "2026-09-30",
-     112.05
-    ],
-    [
-     "2026-10-01",
-     112.9
-    ],
-    [
-     "2026-10-02",
-     112.8
-    ],
-    [
-     "2026-10-05",
-     115.95
-    ],
-    [
-     "2026-10-06",
-     116.5
-    ],
-    [
-     "2026-10-07",
-     116.05
-    ],
-    [
-     "2026-10-08",
-     114.95
-    ],
-    [
-     "2026-10-12",
-     114.8
-    ],
-    [
-     "2026-10-13",
-     112.4
-    ],
-    [
-     "2026-10-14",
-     113.0
-    ],
-    [
-     "2026-10-15",
-     108.9
-    ],
-    [
-     "2026-10-16",
-     109.0
-    ],
-    [
-     "2026-10-19",
-     108.15
-    ],
-    [
-     "2026-10-20",
-     107.25
-    ],
-    [
-     "2026-10-21",
-     108.15
-    ],
-    [
-     "2026-10-22",
-     106.9
-    ],
-    [
-     "2026-10-23",
-     106.9
-    ],
-    [
-     "2026-10-27",
-     106.6
-    ],
-    [
-     "2026-10-28",
-     108.65
-    ],
-    [
-     "2026-10-29",
-     107.25
-    ],
-    [
-     "2026-10-30",
-     104.95
-    ],
-    [
-     "2026-11-02",
-     104.1
-    ],
-    [
-     "2026-11-03",
-     100.6
-    ],
-    [
-     "2026-11-04",
-     99.85
-    ],
-    [
-     "2026-11-05",
-     97.15
-    ],
-    [
-     "2026-11-06",
-     92.5
-    ],
-    [
-     "2026-11-09",
-     97.45
-    ],
-    [
-     "2026-11-10",
-     99.7
-    ],
-    [
-     "2026-11-11",
-     103.2
-    ],
-    [
-     "2026-11-12",
-     100.95
-    ],
-    [
-     "2026-11-13",
-     102.5
-    ],
-    [
-     "2026-11-16",
-     96.45
-    ],
-    [
-     "2026-11-17",
-     94.0
-    ],
-    [
-     "2026-11-18",
-     94.1
-    ],
-    [
-     "2026-11-19",
-     90.2
-    ],
-    [
-     "2026-11-20",
-     84.45
-    ],
-    [
-     "2026-11-23",
-     87.0
-    ],
-    [
-     "2026-11-24",
-     95.7
-    ],
-    [
-     "2026-11-25",
-     90.3
-    ],
-    [
-     "2026-11-26",
-     92.85
-    ],
-    [
-     "2026-11-27",
-     92.4
-    ],
-    [
-     "2026-11-30",
-     96.9
-    ],
-    [
-     "2026-12-01",
-     97.9
-    ],
-    [
-     "2026-12-02",
-     97.3
-    ],
-    [
-     "2026-12-03",
-     99.2
-    ],
-    [
-     "2026-12-04",
-     96.4
-    ],
-    [
-     "2026-12-07",
-     91.65
-    ],
-    [
-     "2026-12-08",
-     91.3
-    ],
-    [
-     "2026-12-09",
-     90.45
-    ],
-    [
-     "2026-12-10",
-     91.1
-    ],
-    [
-     "2026-12-11",
-     86.15
-    ],
-    [
-     "2026-12-14",
-     87.05
-    ],
-    [
-     "2026-12-15",
-     85.0
-    ],
-    [
-     "2026-12-16",
-     86.5
-    ],
-    [
-     "2026-12-17",
-     89.95
-    ],
-    [
-     "2026-12-18",
-     90.0
-    ],
-    [
-     "2026-12-22",
-     90.45
-    ],
-    [
-     "2026-12-23",
-     87.05
-    ],
-    [
-     "2026-12-24",
-     89.25
-    ]
-   ]
-  },
-  {
    "symbol": "STM",
    "name": "意法半導體",
    "market": "us",
@@ -7951,9 +7364,9 @@
    "changePct": -0.9938,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": 0.5,
-   "score100": 24,
-   "direction": "bullish",
+   "consensus14": 0.41,
+   "score100": 20,
+   "direction": "neutral",
    "creatorCount": 1,
    "sameDirectionCount": 1,
    "mentionCount": 1,
@@ -8238,6 +7651,316 @@
    ]
   },
   {
+   "symbol": "CRWV",
+   "name": "CoreWeave",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 57.05,
+   "changePct": 2.3502,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": -0.4,
+   "score100": -20,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 1,
+   "mentionCount": 3,
+   "latestDate": "2026-12-14",
+   "latestLabel": "12/14",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "note": "新興雲端業者受輝達只租不賣衝擊最大：買 GPU 抵押借款再擴張的模式在輝達保留所有權後失去擔保品。加上算力價格下跌、利息成本高與護城河受質疑，明確建議避開這類業者。",
+     "stance": "bearish",
+     "strength": "strong"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "bearish",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "stance": "bearish",
+     "strength": "strong"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     87.59
+    ],
+    [
+     "2026-09-28",
+     85.07
+    ],
+    [
+     "2026-09-29",
+     85.93
+    ],
+    [
+     "2026-09-30",
+     87.12
+    ],
+    [
+     "2026-10-01",
+     88.57
+    ],
+    [
+     "2026-10-02",
+     89.62
+    ],
+    [
+     "2026-10-05",
+     87.39
+    ],
+    [
+     "2026-10-06",
+     91.72
+    ],
+    [
+     "2026-10-07",
+     88.45
+    ],
+    [
+     "2026-10-08",
+     81.58
+    ],
+    [
+     "2026-10-09",
+     82.08
+    ],
+    [
+     "2026-10-12",
+     80.26
+    ],
+    [
+     "2026-10-13",
+     77.81
+    ],
+    [
+     "2026-10-14",
+     65.78
+    ],
+    [
+     "2026-10-15",
+     69.69
+    ],
+    [
+     "2026-10-16",
+     61.39
+    ],
+    [
+     "2026-10-19",
+     61.12
+    ],
+    [
+     "2026-10-20",
+     62.13
+    ],
+    [
+     "2026-10-21",
+     61.82
+    ],
+    [
+     "2026-10-22",
+     55.6
+    ],
+    [
+     "2026-10-23",
+     54.235
+    ],
+    [
+     "2026-10-26",
+     55.19
+    ],
+    [
+     "2026-10-27",
+     59.57
+    ],
+    [
+     "2026-10-28",
+     63.93
+    ],
+    [
+     "2026-10-29",
+     60.74
+    ],
+    [
+     "2026-10-30",
+     54.87
+    ],
+    [
+     "2026-11-02",
+     50.15
+    ],
+    [
+     "2026-11-03",
+     53.74
+    ],
+    [
+     "2026-11-04",
+     48.42
+    ],
+    [
+     "2026-11-05",
+     43.66
+    ],
+    [
+     "2026-11-06",
+     46.4
+    ],
+    [
+     "2026-11-09",
+     48.98
+    ],
+    [
+     "2026-11-10",
+     48.73
+    ],
+    [
+     "2026-11-11",
+     60.77
+    ],
+    [
+     "2026-11-12",
+     56.6
+    ],
+    [
+     "2026-11-13",
+     53.13
+    ],
+    [
+     "2026-11-16",
+     49.88
+    ],
+    [
+     "2026-11-17",
+     49.89
+    ],
+    [
+     "2026-11-18",
+     47.83
+    ],
+    [
+     "2026-11-19",
+     44.91
+    ],
+    [
+     "2026-11-20",
+     39.51
+    ],
+    [
+     "2026-11-23",
+     48.33
+    ],
+    [
+     "2026-11-24",
+     42.605
+    ],
+    [
+     "2026-11-25",
+     42.57
+    ],
+    [
+     "2026-11-27",
+     44.15
+    ],
+    [
+     "2026-11-30",
+     47.96
+    ],
+    [
+     "2026-12-01",
+     51.03
+    ],
+    [
+     "2026-12-02",
+     52.11
+    ],
+    [
+     "2026-12-03",
+     54.62
+    ],
+    [
+     "2026-12-04",
+     47.94
+    ],
+    [
+     "2026-12-07",
+     45.23
+    ],
+    [
+     "2026-12-08",
+     44.87
+    ],
+    [
+     "2026-12-09",
+     46.94
+    ],
+    [
+     "2026-12-10",
+     43.93
+    ],
+    [
+     "2026-12-11",
+     40.75
+    ],
+    [
+     "2026-12-14",
+     39.55
+    ],
+    [
+     "2026-12-15",
+     41.24
+    ],
+    [
+     "2026-12-16",
+     47.16
+    ],
+    [
+     "2026-12-17",
+     51.61
+    ],
+    [
+     "2026-12-18",
+     55.51
+    ],
+    [
+     "2026-12-21",
+     54.86
+    ],
+    [
+     "2026-12-22",
+     52.27
+    ],
+    [
+     "2026-12-23",
+     55.74
+    ],
+    [
+     "2026-12-24",
+     57.05
+    ]
+   ]
+  },
+  {
    "symbol": "TSLA",
    "name": "特斯拉",
    "market": "us",
@@ -8246,22 +7969,22 @@
    "close": 393.52,
    "changePct": -0.1269,
    "closeDate": "2026-12-24",
-   "consensus7": 0.45,
-   "consensus14": 0.45,
-   "score100": 22,
+   "consensus7": 0.37,
+   "consensus14": 0.37,
+   "score100": 18,
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 1,
-   "mentionCount": 6,
-   "latestDate": "2026-12-22",
-   "latestLabel": "12/22",
+   "mentionCount": 7,
+   "latestDate": "2026-12-26",
+   "latestLabel": "EP726",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "note": "在大型標的列舉及聽眾聊車的段落中被提及。本集未給出股票方向判斷。",
-     "stance": "mention",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "note": "市場傳Optimus將更認真進廠量產，帶動機器人題材，但初期可能僅幾千台。他認為題材值得持續觀察，同時提醒預期數字喊過高時回落風險大，未明確看多Tesla。",
+     "stance": "neutral",
      "strength": "weak"
     },
     {
@@ -8322,6 +8045,13 @@
      "date": "2026-12-22",
      "label": "12/22",
      "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "stance": "neutral",
      "strength": "weak"
     }
    ],
@@ -8585,6 +8315,333 @@
    ]
   },
   {
+   "symbol": "0050",
+   "name": "元大台灣50",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "ETF/指數",
+   "close": 89.25,
+   "changePct": 2.5273,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0.37,
+   "score100": 18,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 1,
+   "mentionCount": 6,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "他肯定下跌時持續買指數的做法，認為這是保守中帶積極的選擇。相較個股可能選到站不回去的標的，指數回到新高的期望相對更高。",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "他認為近期贖回潮與被動型ETF關係不大，較像主動型ETF認賠殺出。未對0050給方向。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-05",
+     "label": "EP720",
+     "stance": "bullish",
+     "strength": "strong"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-09",
+     "label": "EP721",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "bullish",
+     "strength": "strong"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "stance": "bullish",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-24",
+     112.4
+    ],
+    [
+     "2026-09-29",
+     111.3
+    ],
+    [
+     "2026-09-30",
+     112.05
+    ],
+    [
+     "2026-10-01",
+     112.9
+    ],
+    [
+     "2026-10-02",
+     112.8
+    ],
+    [
+     "2026-10-05",
+     115.95
+    ],
+    [
+     "2026-10-06",
+     116.5
+    ],
+    [
+     "2026-10-07",
+     116.05
+    ],
+    [
+     "2026-10-08",
+     114.95
+    ],
+    [
+     "2026-10-12",
+     114.8
+    ],
+    [
+     "2026-10-13",
+     112.4
+    ],
+    [
+     "2026-10-14",
+     113.0
+    ],
+    [
+     "2026-10-15",
+     108.9
+    ],
+    [
+     "2026-10-16",
+     109.0
+    ],
+    [
+     "2026-10-19",
+     108.15
+    ],
+    [
+     "2026-10-20",
+     107.25
+    ],
+    [
+     "2026-10-21",
+     108.15
+    ],
+    [
+     "2026-10-22",
+     106.9
+    ],
+    [
+     "2026-10-23",
+     106.9
+    ],
+    [
+     "2026-10-27",
+     106.6
+    ],
+    [
+     "2026-10-28",
+     108.65
+    ],
+    [
+     "2026-10-29",
+     107.25
+    ],
+    [
+     "2026-10-30",
+     104.95
+    ],
+    [
+     "2026-11-02",
+     104.1
+    ],
+    [
+     "2026-11-03",
+     100.6
+    ],
+    [
+     "2026-11-04",
+     99.85
+    ],
+    [
+     "2026-11-05",
+     97.15
+    ],
+    [
+     "2026-11-06",
+     92.5
+    ],
+    [
+     "2026-11-09",
+     97.45
+    ],
+    [
+     "2026-11-10",
+     99.7
+    ],
+    [
+     "2026-11-11",
+     103.2
+    ],
+    [
+     "2026-11-12",
+     100.95
+    ],
+    [
+     "2026-11-13",
+     102.5
+    ],
+    [
+     "2026-11-16",
+     96.45
+    ],
+    [
+     "2026-11-17",
+     94.0
+    ],
+    [
+     "2026-11-18",
+     94.1
+    ],
+    [
+     "2026-11-19",
+     90.2
+    ],
+    [
+     "2026-11-20",
+     84.45
+    ],
+    [
+     "2026-11-23",
+     87.0
+    ],
+    [
+     "2026-11-24",
+     95.7
+    ],
+    [
+     "2026-11-25",
+     90.3
+    ],
+    [
+     "2026-11-26",
+     92.85
+    ],
+    [
+     "2026-11-27",
+     92.4
+    ],
+    [
+     "2026-11-30",
+     96.9
+    ],
+    [
+     "2026-12-01",
+     97.9
+    ],
+    [
+     "2026-12-02",
+     97.3
+    ],
+    [
+     "2026-12-03",
+     99.2
+    ],
+    [
+     "2026-12-04",
+     96.4
+    ],
+    [
+     "2026-12-07",
+     91.65
+    ],
+    [
+     "2026-12-08",
+     91.3
+    ],
+    [
+     "2026-12-09",
+     90.45
+    ],
+    [
+     "2026-12-10",
+     91.1
+    ],
+    [
+     "2026-12-11",
+     86.15
+    ],
+    [
+     "2026-12-14",
+     87.05
+    ],
+    [
+     "2026-12-15",
+     85.0
+    ],
+    [
+     "2026-12-16",
+     86.5
+    ],
+    [
+     "2026-12-17",
+     89.95
+    ],
+    [
+     "2026-12-18",
+     90.0
+    ],
+    [
+     "2026-12-22",
+     90.45
+    ],
+    [
+     "2026-12-23",
+     87.05
+    ],
+    [
+     "2026-12-24",
+     89.25
+    ]
+   ]
+  },
+  {
    "symbol": "STX",
    "name": "希捷",
    "market": "us",
@@ -8593,21 +8650,21 @@
    "close": 601.03,
    "changePct": -0.8381,
    "closeDate": "2026-12-24",
-   "consensus7": -0.45,
-   "consensus14": -0.45,
-   "score100": -22,
+   "consensus7": -0.37,
+   "consensus14": -0.37,
+   "score100": -18,
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 1,
-   "mentionCount": 2,
-   "latestDate": "2026-12-21",
-   "latestLabel": "12/21",
+   "mentionCount": 3,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
    "creatorViews": [
     {
      "creator": "yutinghao",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "note": "同列下降楔形型態個股舉例，未給方向。",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "以今年漲幅說明儲存族群輪動。未給方向。",
      "stance": "mention",
      "strength": "weak"
     },
@@ -8633,6 +8690,13 @@
      "date": "2026-12-21",
      "label": "12/21",
      "stance": "bearish",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
      "strength": "weak"
     }
    ],
@@ -8904,16 +8968,24 @@
    "close": 359.77,
    "changePct": -0.7859,
    "closeDate": "2026-12-24",
-   "consensus7": -0.45,
-   "consensus14": -0.45,
-   "score100": -22,
+   "consensus7": -0.37,
+   "consensus14": -0.37,
+   "score100": -18,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 2,
    "sameDirectionCount": 1,
-   "mentionCount": 1,
-   "latestDate": "2026-12-21",
-   "latestLabel": "12/21",
+   "mentionCount": 2,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
    "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "同為記憶體與儲存族群今年表現例子。未表態方向。",
+     "stance": "mention",
+     "strength": "weak"
+    },
     {
      "creator": "jenny",
      "date": "2026-12-21",
@@ -8929,6 +9001,13 @@
      "date": "2026-12-21",
      "label": "12/21",
      "stance": "bearish",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
      "strength": "weak"
     }
    ],
@@ -9200,9 +9279,9 @@
    "close": 185.56,
    "changePct": 0.2702,
    "closeDate": "2026-12-24",
-   "consensus7": 0.45,
-   "consensus14": 0.45,
-   "score100": 22,
+   "consensus7": 0.37,
+   "consensus14": 0.37,
+   "score100": 18,
    "direction": "neutral",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -9488,302 +9567,6 @@
    ]
   },
   {
-   "symbol": "VT",
-   "name": "Vanguard 全球股票 ETF",
-   "market": "us",
-   "currency": "USD",
-   "sector": "ETF/指數",
-   "close": 150.92,
-   "changePct": 0.6872,
-   "closeDate": "2026-12-24",
-   "consensus7": 0,
-   "consensus14": 0.4,
-   "score100": 20,
-   "direction": "neutral",
-   "creatorCount": 1,
-   "sameDirectionCount": 1,
-   "mentionCount": 1,
-   "latestDate": "2026-12-12",
-   "latestLabel": "EP722",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "定期定額 0050＋VT 是滿不錯的選擇，想玩的部位另外規劃一小部分，不要道聽途說亂買 ETF。",
-     "stance": "bullish",
-     "strength": "strong"
-    }
-   ],
-   "history": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "stance": "bullish",
-     "strength": "strong"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-25",
-     160.03
-    ],
-    [
-     "2026-09-28",
-     158.81
-    ],
-    [
-     "2026-09-29",
-     158.45
-    ],
-    [
-     "2026-09-30",
-     157.85
-    ],
-    [
-     "2026-10-01",
-     157.8
-    ],
-    [
-     "2026-10-02",
-     159.13
-    ],
-    [
-     "2026-10-05",
-     160.11
-    ],
-    [
-     "2026-10-06",
-     160.7
-    ],
-    [
-     "2026-10-07",
-     159.64
-    ],
-    [
-     "2026-10-08",
-     158.73
-    ],
-    [
-     "2026-10-09",
-     159.83
-    ],
-    [
-     "2026-10-12",
-     159.5
-    ],
-    [
-     "2026-10-13",
-     159.76
-    ],
-    [
-     "2026-10-14",
-     157.67
-    ],
-    [
-     "2026-10-15",
-     158.31
-    ],
-    [
-     "2026-10-16",
-     156.82
-    ],
-    [
-     "2026-10-19",
-     157.11
-    ],
-    [
-     "2026-10-20",
-     157.8
-    ],
-    [
-     "2026-10-21",
-     158.59
-    ],
-    [
-     "2026-10-22",
-     156.52
-    ],
-    [
-     "2026-10-23",
-     155.9
-    ],
-    [
-     "2026-10-26",
-     156.64
-    ],
-    [
-     "2026-10-27",
-     157.69
-    ],
-    [
-     "2026-10-28",
-     158.29
-    ],
-    [
-     "2026-10-29",
-     157.97
-    ],
-    [
-     "2026-10-30",
-     155.33
-    ],
-    [
-     "2026-11-02",
-     155.11
-    ],
-    [
-     "2026-11-03",
-     155.16
-    ],
-    [
-     "2026-11-04",
-     157.81
-    ],
-    [
-     "2026-11-05",
-     151.38
-    ],
-    [
-     "2026-11-06",
-     151.73
-    ],
-    [
-     "2026-11-09",
-     155.68
-    ],
-    [
-     "2026-11-10",
-     154.94
-    ],
-    [
-     "2026-11-11",
-     156.71
-    ],
-    [
-     "2026-11-12",
-     155.75
-    ],
-    [
-     "2026-11-13",
-     155.3
-    ],
-    [
-     "2026-11-16",
-     152.36
-    ],
-    [
-     "2026-11-17",
-     150.65
-    ],
-    [
-     "2026-11-18",
-     149.93
-    ],
-    [
-     "2026-11-19",
-     147.17
-    ],
-    [
-     "2026-11-20",
-     142.08
-    ],
-    [
-     "2026-11-23",
-     148.21
-    ],
-    [
-     "2026-11-24",
-     147.56
-    ],
-    [
-     "2026-11-25",
-     147.54
-    ],
-    [
-     "2026-11-27",
-     150.18
-    ],
-    [
-     "2026-11-30",
-     150.92
-    ],
-    [
-     "2026-12-01",
-     152.25
-    ],
-    [
-     "2026-12-02",
-     152.45
-    ],
-    [
-     "2026-12-03",
-     152.7
-    ],
-    [
-     "2026-12-04",
-     150.86
-    ],
-    [
-     "2026-12-07",
-     149.58
-    ],
-    [
-     "2026-12-08",
-     150.14
-    ],
-    [
-     "2026-12-09",
-     150.5
-    ],
-    [
-     "2026-12-10",
-     146.0
-    ],
-    [
-     "2026-12-11",
-     146.11
-    ],
-    [
-     "2026-12-14",
-     144.65
-    ],
-    [
-     "2026-12-15",
-     142.91
-    ],
-    [
-     "2026-12-16",
-     144.14
-    ],
-    [
-     "2026-12-17",
-     148.04
-    ],
-    [
-     "2026-12-18",
-     148.24
-    ],
-    [
-     "2026-12-21",
-     149.3
-    ],
-    [
-     "2026-12-22",
-     148.8
-    ],
-    [
-     "2026-12-23",
-     149.89
-    ],
-    [
-     "2026-12-24",
-     150.92
-    ]
-   ]
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "market": "us",
@@ -9793,8 +9576,8 @@
    "changePct": -0.1469,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": -0.37,
-   "score100": -18,
+   "consensus14": -0.3,
+   "score100": -15,
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 1,
@@ -10104,8 +9887,8 @@
    "changePct": 2.439,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": 0.37,
-   "score100": 18,
+   "consensus14": 0.3,
+   "score100": 15,
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 1,
@@ -10414,23 +10197,15 @@
    "changePct": 8.4142,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": 0.37,
-   "score100": 18,
+   "consensus14": 0.3,
+   "score100": 15,
    "direction": "neutral",
-   "creatorCount": 2,
+   "creatorCount": 1,
    "sameDirectionCount": 1,
    "mentionCount": 2,
    "latestDate": "2026-12-14",
    "latestLabel": "12/14",
    "creatorViews": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "同列下游伺服器廠名單，面臨出口審查擴散的市場擔憂。基本面方向未在節目中明確表態。",
-     "stance": "mention",
-     "strength": "medium"
-    },
     {
      "creator": "jenny",
      "date": "2026-12-14",
@@ -10708,317 +10483,6 @@
    ]
   },
   {
-   "symbol": "VRT",
-   "name": "維諦 Vertiv",
-   "market": "us",
-   "currency": "USD",
-   "sector": "電力/散熱",
-   "close": 185.55,
-   "changePct": -0.7595,
-   "closeDate": "2026-12-24",
-   "consensus7": 0,
-   "consensus14": -0.3,
-   "score100": -15,
-   "direction": "neutral",
-   "creatorCount": 2,
-   "sameDirectionCount": 1,
-   "mentionCount": 2,
-   "latestDate": "2026-12-23",
-   "latestLabel": "12/23",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "Nscale 散熱可能用 Vertiv，一起下跌；獨立採購方變少，供應鏈議價與溢價都會受影響。",
-     "stance": "bearish",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-23",
-     "label": "12/23",
-     "note": "本集將維諦列為中立看法。在資金撤出 AI 硬體、轉向防禦類股的背景下，未給出明確加碼或避開的方向。",
-     "stance": "neutral",
-     "strength": "weak"
-    }
-   ],
-   "history": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "stance": "bearish",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-23",
-     "label": "12/23",
-     "stance": "neutral",
-     "strength": "weak"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-25",
-     253.28
-    ],
-    [
-     "2026-09-28",
-     244.04
-    ],
-    [
-     "2026-09-29",
-     248.34
-    ],
-    [
-     "2026-09-30",
-     241.31
-    ],
-    [
-     "2026-10-01",
-     246.12
-    ],
-    [
-     "2026-10-02",
-     252.18
-    ],
-    [
-     "2026-10-05",
-     253.62
-    ],
-    [
-     "2026-10-06",
-     253.14
-    ],
-    [
-     "2026-10-07",
-     246.49
-    ],
-    [
-     "2026-10-08",
-     243.73
-    ],
-    [
-     "2026-10-09",
-     242.78
-    ],
-    [
-     "2026-10-12",
-     239.36
-    ],
-    [
-     "2026-10-13",
-     237.29
-    ],
-    [
-     "2026-10-14",
-     222.83
-    ],
-    [
-     "2026-10-15",
-     214.75
-    ],
-    [
-     "2026-10-16",
-     206.42
-    ],
-    [
-     "2026-10-19",
-     206.08
-    ],
-    [
-     "2026-10-20",
-     203.56
-    ],
-    [
-     "2026-10-21",
-     212.15
-    ],
-    [
-     "2026-10-22",
-     195.59
-    ],
-    [
-     "2026-10-23",
-     194.32
-    ],
-    [
-     "2026-10-26",
-     199.78
-    ],
-    [
-     "2026-10-27",
-     208.56
-    ],
-    [
-     "2026-10-28",
-     242.94
-    ],
-    [
-     "2026-10-29",
-     245.92
-    ],
-    [
-     "2026-10-30",
-     232.5
-    ],
-    [
-     "2026-11-02",
-     224.24
-    ],
-    [
-     "2026-11-03",
-     235.97
-    ],
-    [
-     "2026-11-04",
-     205.55
-    ],
-    [
-     "2026-11-05",
-     176.73
-    ],
-    [
-     "2026-11-06",
-     182.86
-    ],
-    [
-     "2026-11-09",
-     200.47
-    ],
-    [
-     "2026-11-10",
-     194.22
-    ],
-    [
-     "2026-11-11",
-     206.51
-    ],
-    [
-     "2026-11-12",
-     209.64
-    ],
-    [
-     "2026-11-13",
-     202.07
-    ],
-    [
-     "2026-11-16",
-     188.67
-    ],
-    [
-     "2026-11-17",
-     190.37
-    ],
-    [
-     "2026-11-18",
-     194.48
-    ],
-    [
-     "2026-11-19",
-     184.99
-    ],
-    [
-     "2026-11-20",
-     166.24
-    ],
-    [
-     "2026-11-23",
-     186.35
-    ],
-    [
-     "2026-11-24",
-     173.82
-    ],
-    [
-     "2026-11-25",
-     173.37
-    ],
-    [
-     "2026-11-27",
-     178.71
-    ],
-    [
-     "2026-11-30",
-     187.74
-    ],
-    [
-     "2026-12-01",
-     202.65
-    ],
-    [
-     "2026-12-02",
-     202.97
-    ],
-    [
-     "2026-12-03",
-     205.54
-    ],
-    [
-     "2026-12-04",
-     191.54
-    ],
-    [
-     "2026-12-07",
-     174.77
-    ],
-    [
-     "2026-12-08",
-     178.85
-    ],
-    [
-     "2026-12-09",
-     185.03
-    ],
-    [
-     "2026-12-10",
-     170.46
-    ],
-    [
-     "2026-12-11",
-     172.29
-    ],
-    [
-     "2026-12-14",
-     170.58
-    ],
-    [
-     "2026-12-15",
-     168.22
-    ],
-    [
-     "2026-12-16",
-     181.13
-    ],
-    [
-     "2026-12-17",
-     190.33
-    ],
-    [
-     "2026-12-18",
-     191.81
-    ],
-    [
-     "2026-12-21",
-     195.08
-    ],
-    [
-     "2026-12-22",
-     181.71
-    ],
-    [
-     "2026-12-23",
-     186.97
-    ],
-    [
-     "2026-12-24",
-     185.55
-    ]
-   ]
-  },
-  {
    "symbol": "META",
    "name": "Meta",
    "market": "us",
@@ -11028,8 +10492,8 @@
    "changePct": 0.9134,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": 0.3,
-   "score100": 15,
+   "consensus14": 0.25,
+   "score100": 12,
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 1,
@@ -11380,620 +10844,6 @@
    ]
   },
   {
-   "symbol": "CAT",
-   "name": "卡特彼勒",
-   "market": "us",
-   "currency": "USD",
-   "sector": "電力/散熱",
-   "close": 588.78,
-   "changePct": 0.4059,
-   "closeDate": "2026-12-24",
-   "consensus7": 0,
-   "consensus14": -0.3,
-   "score100": -15,
-   "direction": "neutral",
-   "creatorCount": 2,
-   "sameDirectionCount": 1,
-   "mentionCount": 2,
-   "latestDate": "2026-12-17",
-   "latestLabel": "12/17",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "Nscale 可能用 Caterpillar 的設備，也一起被市場反應；同受 Neo Cloud 倒下衝擊供應鏈。",
-     "stance": "bearish",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "note": "同列下降楔形型態個股，僅作技術型態舉例，未給方向。",
-     "stance": "neutral",
-     "strength": "weak"
-    }
-   ],
-   "history": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "stance": "bearish",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "stance": "neutral",
-     "strength": "weak"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-25",
-     821.58
-    ],
-    [
-     "2026-09-28",
-     819.95
-    ],
-    [
-     "2026-09-29",
-     826.64
-    ],
-    [
-     "2026-09-30",
-     810.79
-    ],
-    [
-     "2026-10-01",
-     826.35
-    ],
-    [
-     "2026-10-02",
-     845.42
-    ],
-    [
-     "2026-10-05",
-     848.14
-    ],
-    [
-     "2026-10-06",
-     863.44
-    ],
-    [
-     "2026-10-07",
-     813.83
-    ],
-    [
-     "2026-10-08",
-     796.18
-    ],
-    [
-     "2026-10-09",
-     800.47
-    ],
-    [
-     "2026-10-12",
-     799.37
-    ],
-    [
-     "2026-10-13",
-     772.78
-    ],
-    [
-     "2026-10-14",
-     748.98
-    ],
-    [
-     "2026-10-15",
-     735.64
-    ],
-    [
-     "2026-10-16",
-     730.76
-    ],
-    [
-     "2026-10-19",
-     725.79
-    ],
-    [
-     "2026-10-20",
-     725.24
-    ],
-    [
-     "2026-10-21",
-     740.21
-    ],
-    [
-     "2026-10-22",
-     704.05
-    ],
-    [
-     "2026-10-23",
-     687.0
-    ],
-    [
-     "2026-10-26",
-     692.13
-    ],
-    [
-     "2026-10-27",
-     713.31
-    ],
-    [
-     "2026-10-28",
-     713.38
-    ],
-    [
-     "2026-10-29",
-     647.39
-    ],
-    [
-     "2026-10-30",
-     622.75
-    ],
-    [
-     "2026-11-02",
-     613.62
-    ],
-    [
-     "2026-11-03",
-     623.94
-    ],
-    [
-     "2026-11-04",
-     591.3
-    ],
-    [
-     "2026-11-05",
-     553.64
-    ],
-    [
-     "2026-11-06",
-     558.63
-    ],
-    [
-     "2026-11-09",
-     598.88
-    ],
-    [
-     "2026-11-10",
-     584.57
-    ],
-    [
-     "2026-11-11",
-     601.61
-    ],
-    [
-     "2026-11-12",
-     605.28
-    ],
-    [
-     "2026-11-13",
-     600.2
-    ],
-    [
-     "2026-11-16",
-     570.49
-    ],
-    [
-     "2026-11-17",
-     570.79
-    ],
-    [
-     "2026-11-18",
-     558.77
-    ],
-    [
-     "2026-11-19",
-     537.37
-    ],
-    [
-     "2026-11-20",
-     510.45
-    ],
-    [
-     "2026-11-23",
-     547.04
-    ],
-    [
-     "2026-11-24",
-     540.63
-    ],
-    [
-     "2026-11-25",
-     543.69
-    ],
-    [
-     "2026-11-27",
-     561.74
-    ],
-    [
-     "2026-11-30",
-     572.28
-    ],
-    [
-     "2026-12-01",
-     590.01
-    ],
-    [
-     "2026-12-02",
-     586.16
-    ],
-    [
-     "2026-12-03",
-     596.11
-    ],
-    [
-     "2026-12-04",
-     586.44
-    ],
-    [
-     "2026-12-07",
-     563.69
-    ],
-    [
-     "2026-12-08",
-     563.4
-    ],
-    [
-     "2026-12-09",
-     574.87
-    ],
-    [
-     "2026-12-10",
-     530.2
-    ],
-    [
-     "2026-12-11",
-     530.0
-    ],
-    [
-     "2026-12-14",
-     532.2
-    ],
-    [
-     "2026-12-15",
-     528.5
-    ],
-    [
-     "2026-12-16",
-     544.63
-    ],
-    [
-     "2026-12-17",
-     569.64
-    ],
-    [
-     "2026-12-18",
-     571.11
-    ],
-    [
-     "2026-12-21",
-     581.44
-    ],
-    [
-     "2026-12-22",
-     574.32
-    ],
-    [
-     "2026-12-23",
-     586.4
-    ],
-    [
-     "2026-12-24",
-     588.78
-    ]
-   ]
-  },
-  {
-   "symbol": "ADBE",
-   "name": "Adobe",
-   "market": "us",
-   "currency": "USD",
-   "sector": "軟體/AI 應用",
-   "close": 209.3,
-   "changePct": 2.0677,
-   "closeDate": "2026-12-24",
-   "consensus7": 0,
-   "consensus14": -0.28,
-   "score100": -14,
-   "direction": "neutral",
-   "creatorCount": 1,
-   "sameDirectionCount": 1,
-   "mentionCount": 2,
-   "latestDate": "2026-12-11",
-   "latestLabel": "12/11",
-   "creatorViews": [
-    {
-     "creator": "jenny",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "本益比不到十倍但成長放緩至一成左右，生成式AI工具侵蝕輕度用戶。被歸類為價值陷阱，缺乏成長想像空間。",
-     "stance": "bearish",
-     "strength": "medium"
-    }
-   ],
-   "history": [
-    {
-     "creator": "laoyu",
-     "date": "2026-12-01",
-     "label": "12/01",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "stance": "bearish",
-     "strength": "medium"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-25",
-     235.47
-    ],
-    [
-     "2026-09-28",
-     231.01
-    ],
-    [
-     "2026-09-29",
-     233.17
-    ],
-    [
-     "2026-09-30",
-     239.94
-    ],
-    [
-     "2026-10-01",
-     241.28
-    ],
-    [
-     "2026-10-02",
-     237.69
-    ],
-    [
-     "2026-10-05",
-     238.79
-    ],
-    [
-     "2026-10-06",
-     238.12
-    ],
-    [
-     "2026-10-07",
-     232.77
-    ],
-    [
-     "2026-10-08",
-     241.05
-    ],
-    [
-     "2026-10-09",
-     242.27
-    ],
-    [
-     "2026-10-12",
-     238.14
-    ],
-    [
-     "2026-10-13",
-     236.28
-    ],
-    [
-     "2026-10-14",
-     240.68
-    ],
-    [
-     "2026-10-15",
-     251.67
-    ],
-    [
-     "2026-10-16",
-     245.2
-    ],
-    [
-     "2026-10-19",
-     247.09
-    ],
-    [
-     "2026-10-20",
-     256.73
-    ],
-    [
-     "2026-10-21",
-     255.06
-    ],
-    [
-     "2026-10-22",
-     270.55
-    ],
-    [
-     "2026-10-23",
-     263.82
-    ],
-    [
-     "2026-10-26",
-     258.62
-    ],
-    [
-     "2026-10-27",
-     248.36
-    ],
-    [
-     "2026-10-28",
-     249.76
-    ],
-    [
-     "2026-10-29",
-     248.12
-    ],
-    [
-     "2026-10-30",
-     250.23
-    ],
-    [
-     "2026-11-02",
-     251.47
-    ],
-    [
-     "2026-11-03",
-     246.14
-    ],
-    [
-     "2026-11-04",
-     248.48
-    ],
-    [
-     "2026-11-05",
-     246.44
-    ],
-    [
-     "2026-11-06",
-     239.3
-    ],
-    [
-     "2026-11-09",
-     237.32
-    ],
-    [
-     "2026-11-10",
-     236.7
-    ],
-    [
-     "2026-11-11",
-     237.6
-    ],
-    [
-     "2026-11-12",
-     238.54
-    ],
-    [
-     "2026-11-13",
-     243.08
-    ],
-    [
-     "2026-11-16",
-     246.0
-    ],
-    [
-     "2026-11-17",
-     235.55
-    ],
-    [
-     "2026-11-18",
-     226.2
-    ],
-    [
-     "2026-11-19",
-     221.68
-    ],
-    [
-     "2026-11-20",
-     217.71
-    ],
-    [
-     "2026-11-23",
-     223.98
-    ],
-    [
-     "2026-11-24",
-     232.08
-    ],
-    [
-     "2026-11-25",
-     232.83
-    ],
-    [
-     "2026-11-27",
-     234.79
-    ],
-    [
-     "2026-11-30",
-     226.43
-    ],
-    [
-     "2026-12-01",
-     223.14
-    ],
-    [
-     "2026-12-02",
-     222.81
-    ],
-    [
-     "2026-12-03",
-     217.81
-    ],
-    [
-     "2026-12-04",
-     218.6
-    ],
-    [
-     "2026-12-07",
-     214.91
-    ],
-    [
-     "2026-12-08",
-     220.58
-    ],
-    [
-     "2026-12-09",
-     208.1
-    ],
-    [
-     "2026-12-10",
-     204.02
-    ],
-    [
-     "2026-12-11",
-     207.89
-    ],
-    [
-     "2026-12-14",
-     204.93
-    ],
-    [
-     "2026-12-15",
-     198.12
-    ],
-    [
-     "2026-12-16",
-     201.28
-    ],
-    [
-     "2026-12-17",
-     202.45
-    ],
-    [
-     "2026-12-18",
-     205.09
-    ],
-    [
-     "2026-12-21",
-     202.61
-    ],
-    [
-     "2026-12-22",
-     205.89
-    ],
-    [
-     "2026-12-23",
-     205.06
-    ],
-    [
-     "2026-12-24",
-     209.3
-    ]
-   ]
-  },
-  {
    "symbol": "2412",
    "name": "中華電信",
    "market": "tw",
@@ -12003,8 +10853,8 @@
    "changePct": 0.295,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": -0.27,
-   "score100": -13,
+   "consensus14": -0.22,
+   "score100": -11,
    "direction": "neutral",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -12291,8 +11141,8 @@
    "changePct": 0.2436,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": 0.25,
-   "score100": 12,
+   "consensus14": 0.2,
+   "score100": 10,
    "direction": "neutral",
    "creatorCount": 1,
    "sameDirectionCount": 1,
@@ -12585,13 +11435,13 @@
    "close": 481.1,
    "changePct": -1.3371,
    "closeDate": "2026-12-24",
-   "consensus7": 0.13,
-   "consensus14": 0.22,
-   "score100": 11,
+   "consensus7": 0.11,
+   "consensus14": 0.18,
+   "score100": 9,
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 12,
+   "mentionCount": 14,
    "latestDate": "2026-12-24",
    "latestLabel": "12/24",
    "creatorViews": [
@@ -12605,9 +11455,9 @@
     },
     {
      "creator": "yutinghao",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "note": "僅在談Anthropic龐大算力採購承諾時提及，指出若納入尚未確認的超微協議，承諾金額還會再增加。本集未對超微本身給出方向性看法。",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "同列晶片設計今年漲幅例子。未表態方向。",
      "stance": "mention",
      "strength": "weak"
     },
@@ -12699,7 +11549,21 @@
      "strength": "medium"
     },
     {
+     "creator": "yutinghao",
+     "date": "2026-12-23",
+     "label": "12/23",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
      "creator": "jenny",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
      "date": "2026-12-24",
      "label": "12/24",
      "stance": "mention",
@@ -12974,21 +11838,21 @@
    "close": 760.19,
    "changePct": -1.4059,
    "closeDate": "2026-12-24",
-   "consensus7": -0.22,
-   "consensus14": -0.22,
-   "score100": -11,
+   "consensus7": -0.18,
+   "consensus14": -0.18,
+   "score100": -9,
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 0,
-   "mentionCount": 14,
+   "mentionCount": 15,
    "latestDate": "2026-12-24",
    "latestLabel": "12/24",
    "creatorViews": [
     {
      "creator": "yutinghao",
-     "date": "2026-12-22",
-     "label": "12/22",
-     "note": "僅出現在散戶逢低買進比例統計中，未給方向看法。",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "同列記憶體族群今年強勢表現的例子。未表態看多或看空。",
      "stance": "mention",
      "strength": "weak"
     },
@@ -13095,6 +11959,13 @@
     },
     {
      "creator": "jenny",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
      "date": "2026-12-24",
      "label": "12/24",
      "stance": "mention",
@@ -13361,332 +12232,6 @@
    ]
   },
   {
-   "symbol": "DELL",
-   "name": "戴爾",
-   "market": "us",
-   "currency": "USD",
-   "sector": "AI 伺服器/組裝",
-   "close": 369.71,
-   "changePct": 2.478,
-   "closeDate": "2026-12-24",
-   "consensus7": 0,
-   "consensus14": -0.18,
-   "score100": -9,
-   "direction": "neutral",
-   "creatorCount": 3,
-   "sameDirectionCount": 1,
-   "mentionCount": 3,
-   "latestDate": "2026-12-17",
-   "latestLabel": "12/17",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "Nscale 伺服器可能拿 Dell，融資消息一出就跟著跌；Neo Cloud 倒下對供應鏈不是好事。",
-     "stance": "bearish",
-     "strength": "weak"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "note": "技術面呈下降楔形，波動收斂暗示空方衰減、有利反彈，但未明確表態看多。",
-     "stance": "neutral",
-     "strength": "weak"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "note": "上週走弱，部分歸因於與新興雲端客戶的關係及輝達新制影響，態度謹慎未給明確方向。",
-     "stance": "neutral",
-     "strength": "weak"
-    }
-   ],
-   "history": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "stance": "bearish",
-     "strength": "weak"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-14",
-     "label": "12/14",
-     "stance": "neutral",
-     "strength": "weak"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "stance": "neutral",
-     "strength": "weak"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-25",
-     562.89
-    ],
-    [
-     "2026-09-28",
-     543.43
-    ],
-    [
-     "2026-09-29",
-     539.59
-    ],
-    [
-     "2026-09-30",
-     537.95
-    ],
-    [
-     "2026-10-01",
-     541.74
-    ],
-    [
-     "2026-10-02",
-     562.52
-    ],
-    [
-     "2026-10-05",
-     552.29
-    ],
-    [
-     "2026-10-06",
-     574.0
-    ],
-    [
-     "2026-10-07",
-     578.96
-    ],
-    [
-     "2026-10-08",
-     574.55
-    ],
-    [
-     "2026-10-09",
-     586.06
-    ],
-    [
-     "2026-10-12",
-     576.76
-    ],
-    [
-     "2026-10-13",
-     572.47
-    ],
-    [
-     "2026-10-14",
-     507.93
-    ],
-    [
-     "2026-10-15",
-     473.39
-    ],
-    [
-     "2026-10-16",
-     451.71
-    ],
-    [
-     "2026-10-19",
-     455.44
-    ],
-    [
-     "2026-10-20",
-     461.56
-    ],
-    [
-     "2026-10-21",
-     485.88
-    ],
-    [
-     "2026-10-22",
-     452.95
-    ],
-    [
-     "2026-10-23",
-     456.44
-    ],
-    [
-     "2026-10-26",
-     467.09
-    ],
-    [
-     "2026-10-27",
-     501.96
-    ],
-    [
-     "2026-10-28",
-     493.79
-    ],
-    [
-     "2026-10-29",
-     475.51
-    ],
-    [
-     "2026-10-30",
-     424.3
-    ],
-    [
-     "2026-11-02",
-     392.78
-    ],
-    [
-     "2026-11-03",
-     408.4
-    ],
-    [
-     "2026-11-04",
-     372.36
-    ],
-    [
-     "2026-11-05",
-     316.91
-    ],
-    [
-     "2026-11-06",
-     328.53
-    ],
-    [
-     "2026-11-09",
-     346.31
-    ],
-    [
-     "2026-11-10",
-     334.38
-    ],
-    [
-     "2026-11-11",
-     373.68
-    ],
-    [
-     "2026-11-12",
-     371.17
-    ],
-    [
-     "2026-11-13",
-     344.53
-    ],
-    [
-     "2026-11-16",
-     320.55
-    ],
-    [
-     "2026-11-17",
-     322.79
-    ],
-    [
-     "2026-11-18",
-     313.11
-    ],
-    [
-     "2026-11-19",
-     312.54
-    ],
-    [
-     "2026-11-20",
-     278.02
-    ],
-    [
-     "2026-11-23",
-     334.91
-    ],
-    [
-     "2026-11-24",
-     295.28
-    ],
-    [
-     "2026-11-25",
-     297.06
-    ],
-    [
-     "2026-11-27",
-     316.96
-    ],
-    [
-     "2026-11-30",
-     328.4
-    ],
-    [
-     "2026-12-01",
-     353.01
-    ],
-    [
-     "2026-12-02",
-     357.15
-    ],
-    [
-     "2026-12-03",
-     376.18
-    ],
-    [
-     "2026-12-04",
-     355.17
-    ],
-    [
-     "2026-12-07",
-     334.14
-    ],
-    [
-     "2026-12-08",
-     341.99
-    ],
-    [
-     "2026-12-09",
-     354.01
-    ],
-    [
-     "2026-12-10",
-     329.99
-    ],
-    [
-     "2026-12-11",
-     300.8
-    ],
-    [
-     "2026-12-14",
-     298.61
-    ],
-    [
-     "2026-12-15",
-     298.3
-    ],
-    [
-     "2026-12-16",
-     322.7
-    ],
-    [
-     "2026-12-17",
-     349.76
-    ],
-    [
-     "2026-12-18",
-     354.25
-    ],
-    [
-     "2026-12-21",
-     355.68
-    ],
-    [
-     "2026-12-22",
-     348.72
-    ],
-    [
-     "2026-12-23",
-     360.77
-    ],
-    [
-     "2026-12-24",
-     369.71
-    ]
-   ]
-  },
-  {
    "symbol": "ASML",
    "name": "艾司摩爾",
    "market": "us",
@@ -13695,16 +12240,32 @@
    "close": 1344.54,
    "changePct": -1.4996,
    "closeDate": "2026-12-24",
-   "consensus7": -0.15,
-   "consensus14": -0.15,
-   "score100": -7,
+   "consensus7": -0.12,
+   "consensus14": -0.12,
+   "score100": -6,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 2,
-   "latestDate": "2026-12-23",
-   "latestLabel": "12/23",
+   "mentionCount": 5,
+   "latestDate": "2026-12-26",
+   "latestLabel": "EP726",
    "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "note": "提到其濕式DUV機型是美國新管制關注對象，維修與耗材受限可能影響中國既有產能。未對ASML股價或部位表態。",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "中國市場占其營收約兩成，新法連舊機台維修都要美方同意，引發歐日不滿。未對股價方向表態。",
+     "stance": "mention",
+     "strength": "weak"
+    },
     {
      "creator": "jenny",
      "date": "2026-12-23",
@@ -13728,6 +12289,27 @@
      "label": "12/23",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-23",
+     "label": "12/23",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "stance": "mention",
+     "strength": "weak"
     }
    ],
    "priceHistory": [
@@ -13998,29 +12580,29 @@
    "close": 141.83,
    "changePct": 0.7244,
    "closeDate": "2026-12-24",
-   "consensus7": -0.14,
-   "consensus14": -0.14,
-   "score100": -7,
+   "consensus7": -0.11,
+   "consensus14": -0.11,
+   "score100": -5,
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 28,
-   "latestDate": "2026-12-24",
-   "latestLabel": "12/24",
+   "mentionCount": 31,
+   "latestDate": "2026-12-26",
+   "latestLabel": "EP726",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-23",
-     "label": "EP725",
-     "note": "提及黃仁勳與 Hugging Face 的開源結合及政治攻防，未對股價給方向。",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "note": "僅以過去限制NVIDIA晶片後中國IC設計股受題材帶動為例，說明封鎖可能催生國內替代。未對NVIDIA本身給出看多或看空方向。",
      "stance": "mention",
      "strength": "weak"
     },
     {
      "creator": "yutinghao",
-     "date": "2026-12-22",
-     "label": "12/22",
-     "note": "本集討論最多，認為股價上方套牢賣壓層層堆疊，須先止跌築底、需要時間消化供給，短線上攻幅度有限。未給出加碼或持有等明確方向，散戶逆勢加碼僅為行為統計描述。",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "反彈後仍在低檔震盪、距高點有一段收復之路，他說不往下跌就好、不期待漲多高。SpaceX大額採購顯示客戶不得不買，但未給明確買進方向。",
      "stance": "neutral",
      "strength": "medium"
     },
@@ -14224,11 +12806,32 @@
      "strength": "medium"
     },
     {
+     "creator": "yutinghao",
+     "date": "2026-12-23",
+     "label": "12/23",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
      "creator": "jenny",
      "date": "2026-12-24",
      "label": "12/24",
      "stance": "neutral",
      "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "stance": "mention",
+     "strength": "weak"
     }
    ],
    "priceHistory": [
@@ -14499,9 +13102,9 @@
    "close": 345.67,
    "changePct": 0.9462,
    "closeDate": "2026-12-24",
-   "consensus7": 0.13,
-   "consensus14": 0.13,
-   "score100": 6,
+   "consensus7": 0.11,
+   "consensus14": 0.11,
+   "score100": 5,
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
@@ -14882,23 +13485,15 @@
    "changePct": 2.2453,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": 0.11,
-   "score100": 5,
+   "consensus14": 0.09,
+   "score100": 4,
    "direction": "neutral",
-   "creatorCount": 2,
+   "creatorCount": 1,
    "sameDirectionCount": 0,
    "mentionCount": 4,
    "latestDate": "2026-12-15",
    "latestLabel": "12/15",
    "creatorViews": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "同列可能受出口管制風暴波及的下游伺服器廠。風險在於管制是否一家接一家擴散。",
-     "stance": "mention",
-     "strength": "medium"
-    },
     {
      "creator": "jenny",
      "date": "2026-12-15",
@@ -15199,23 +13794,15 @@
    "changePct": 2.5057,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": 0.11,
-   "score100": 5,
+   "consensus14": 0.09,
+   "score100": 4,
    "direction": "neutral",
-   "creatorCount": 2,
+   "creatorCount": 1,
    "sameDirectionCount": 0,
    "mentionCount": 3,
    "latestDate": "2026-12-15",
    "latestLabel": "12/15",
    "creatorViews": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "被列為輝達台灣主要合作夥伴之一，市場猜測踩線客戶身分。節目未確認是哪一家，僅提示供應鏈緊張情緒。",
-     "stance": "mention",
-     "strength": "medium"
-    },
     {
      "creator": "jenny",
      "date": "2026-12-15",
@@ -15509,8 +14096,8 @@
    "changePct": 0.1549,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": 0.09,
-   "score100": 4,
+   "consensus14": 0.07,
+   "score100": 3,
    "direction": "neutral",
    "creatorCount": 2,
    "sameDirectionCount": 0,
@@ -15841,28 +14428,28 @@
    "changePct": 2.6634,
    "closeDate": "2026-12-24",
    "consensus7": 0,
-   "consensus14": 0.08,
-   "score100": 4,
+   "consensus14": 0,
+   "score100": 0,
    "direction": "neutral",
    "creatorCount": 3,
    "sameDirectionCount": 0,
-   "mentionCount": 12,
-   "latestDate": "2026-12-23",
-   "latestLabel": "EP725",
+   "mentionCount": 15,
+   "latestDate": "2026-12-26",
+   "latestLabel": "EP726",
    "creatorViews": [
     {
      "creator": "gooaye",
-     "date": "2026-12-23",
-     "label": "EP725",
-     "note": "僅以台積電為例說明不喜歡一家公司仍可能因產業 beta 需要持有，本集未給明確方向。",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "note": "在談光通相關晶片受管制時順帶提到台積電相關廠商可能有接單機會，屬條件式產業聯想。未對台積電本身給出明確方向。",
      "stance": "mention",
      "strength": "weak"
     },
     {
      "creator": "yutinghao",
-     "date": "2026-12-22",
-     "label": "12/22",
-     "note": "僅作為市值比較對照被提及，本集未給看法或方向。",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "提及今年仍上漲及官股行庫大買護盤，另談其訂單可能因資料中心延後而遞延。未給明確買賣方向。",
      "stance": "mention",
      "strength": "weak"
     },
@@ -15957,6 +14544,27 @@
      "creator": "gooaye",
      "date": "2026-12-23",
      "label": "EP725",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-23",
+     "label": "12/23",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-26",
+     "label": "EP726",
      "stance": "mention",
      "strength": "weak"
     }
@@ -16209,6 +14817,3647 @@
     [
      "2026-12-24",
      2120.0
+    ]
+   ]
+  },
+  {
+   "symbol": "2548",
+   "name": "華固",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "傳產/金融/消費",
+   "close": 117.5,
+   "changePct": 2.17,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-26",
+   "latestLabel": "EP726",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "note": "聽眾提及持有華固並觀察外資、投信與ETF買盤及期現價差，他僅回應套利動機多為猜測。未對華固給出方向。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-29",
+     92.2
+    ],
+    [
+     "2026-09-30",
+     91.6
+    ],
+    [
+     "2026-10-01",
+     91.8
+    ],
+    [
+     "2026-10-02",
+     92.5
+    ],
+    [
+     "2026-10-05",
+     91.5
+    ],
+    [
+     "2026-10-06",
+     91.2
+    ],
+    [
+     "2026-10-07",
+     91.2
+    ],
+    [
+     "2026-10-08",
+     91.8
+    ],
+    [
+     "2026-10-12",
+     92.1
+    ],
+    [
+     "2026-10-13",
+     91.1
+    ],
+    [
+     "2026-10-14",
+     91.3
+    ],
+    [
+     "2026-10-15",
+     91.2
+    ],
+    [
+     "2026-10-16",
+     91.7
+    ],
+    [
+     "2026-10-19",
+     91.9
+    ],
+    [
+     "2026-10-20",
+     92.4
+    ],
+    [
+     "2026-10-21",
+     92.5
+    ],
+    [
+     "2026-10-22",
+     92.4
+    ],
+    [
+     "2026-10-23",
+     92.4
+    ],
+    [
+     "2026-10-27",
+     91.0
+    ],
+    [
+     "2026-10-28",
+     91.8
+    ],
+    [
+     "2026-10-29",
+     92.0
+    ],
+    [
+     "2026-10-30",
+     90.4
+    ],
+    [
+     "2026-11-02",
+     90.6
+    ],
+    [
+     "2026-11-03",
+     90.5
+    ],
+    [
+     "2026-11-04",
+     90.3
+    ],
+    [
+     "2026-11-05",
+     93.4
+    ],
+    [
+     "2026-11-06",
+     91.5
+    ],
+    [
+     "2026-11-09",
+     91.9
+    ],
+    [
+     "2026-11-10",
+     93.5
+    ],
+    [
+     "2026-11-11",
+     94.5
+    ],
+    [
+     "2026-11-12",
+     95.2
+    ],
+    [
+     "2026-11-13",
+     95.2
+    ],
+    [
+     "2026-11-16",
+     95.3
+    ],
+    [
+     "2026-11-17",
+     94.7
+    ],
+    [
+     "2026-11-18",
+     93.8
+    ],
+    [
+     "2026-11-19",
+     92.5
+    ],
+    [
+     "2026-11-20",
+     88.4
+    ],
+    [
+     "2026-11-23",
+     88.0
+    ],
+    [
+     "2026-11-24",
+     93.0
+    ],
+    [
+     "2026-11-25",
+     89.8
+    ],
+    [
+     "2026-11-26",
+     93.3
+    ],
+    [
+     "2026-11-27",
+     93.7
+    ],
+    [
+     "2026-11-30",
+     94.5
+    ],
+    [
+     "2026-12-01",
+     94.8
+    ],
+    [
+     "2026-12-02",
+     95.1
+    ],
+    [
+     "2026-12-03",
+     96.1
+    ],
+    [
+     "2026-12-04",
+     98.1
+    ],
+    [
+     "2026-12-07",
+     97.7
+    ],
+    [
+     "2026-12-08",
+     99.1
+    ],
+    [
+     "2026-12-09",
+     100.0
+    ],
+    [
+     "2026-12-10",
+     101.0
+    ],
+    [
+     "2026-12-11",
+     99.2
+    ],
+    [
+     "2026-12-14",
+     98.9
+    ],
+    [
+     "2026-12-15",
+     98.6
+    ],
+    [
+     "2026-12-16",
+     100.5
+    ],
+    [
+     "2026-12-17",
+     101.0
+    ],
+    [
+     "2026-12-18",
+     106.5
+    ],
+    [
+     "2026-12-21",
+     107.0
+    ],
+    [
+     "2026-12-22",
+     110.5
+    ],
+    [
+     "2026-12-23",
+     115.0
+    ],
+    [
+     "2026-12-24",
+     117.5
+    ]
+   ]
+  },
+  {
+   "symbol": "8926",
+   "name": "台汽電",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "電力/散熱",
+   "close": 57.6,
+   "changePct": 2.31,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-26",
+   "latestLabel": "EP726",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "note": "聽眾提及持有台汽電並觀察法人對作，他僅一般性說明法人可能以策略單承接賣壓套利。未對台汽電給出方向。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-26",
+     "label": "EP726",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-29",
+     58.3
+    ],
+    [
+     "2026-09-30",
+     59.2
+    ],
+    [
+     "2026-10-01",
+     58.9
+    ],
+    [
+     "2026-10-02",
+     59.0
+    ],
+    [
+     "2026-10-05",
+     59.1
+    ],
+    [
+     "2026-10-06",
+     58.9
+    ],
+    [
+     "2026-10-07",
+     60.3
+    ],
+    [
+     "2026-10-08",
+     61.1
+    ],
+    [
+     "2026-10-12",
+     59.8
+    ],
+    [
+     "2026-10-13",
+     58.2
+    ],
+    [
+     "2026-10-14",
+     59.2
+    ],
+    [
+     "2026-10-15",
+     58.8
+    ],
+    [
+     "2026-10-16",
+     59.0
+    ],
+    [
+     "2026-10-19",
+     57.2
+    ],
+    [
+     "2026-10-20",
+     56.6
+    ],
+    [
+     "2026-10-21",
+     56.8
+    ],
+    [
+     "2026-10-22",
+     56.9
+    ],
+    [
+     "2026-10-23",
+     56.9
+    ],
+    [
+     "2026-10-27",
+     58.1
+    ],
+    [
+     "2026-10-28",
+     57.8
+    ],
+    [
+     "2026-10-29",
+     57.7
+    ],
+    [
+     "2026-10-30",
+     56.5
+    ],
+    [
+     "2026-11-02",
+     56.0
+    ],
+    [
+     "2026-11-03",
+     54.6
+    ],
+    [
+     "2026-11-04",
+     54.4
+    ],
+    [
+     "2026-11-05",
+     53.1
+    ],
+    [
+     "2026-11-06",
+     51.9
+    ],
+    [
+     "2026-11-09",
+     53.6
+    ],
+    [
+     "2026-11-10",
+     53.3
+    ],
+    [
+     "2026-11-11",
+     52.6
+    ],
+    [
+     "2026-11-12",
+     48.5
+    ],
+    [
+     "2026-11-13",
+     49.3
+    ],
+    [
+     "2026-11-16",
+     48.0
+    ],
+    [
+     "2026-11-17",
+     46.25
+    ],
+    [
+     "2026-11-18",
+     45.75
+    ],
+    [
+     "2026-11-19",
+     44.35
+    ],
+    [
+     "2026-11-20",
+     42.3
+    ],
+    [
+     "2026-11-23",
+     42.6
+    ],
+    [
+     "2026-11-24",
+     44.2
+    ],
+    [
+     "2026-11-25",
+     43.35
+    ],
+    [
+     "2026-11-26",
+     44.5
+    ],
+    [
+     "2026-11-27",
+     44.9
+    ],
+    [
+     "2026-11-30",
+     44.55
+    ],
+    [
+     "2026-12-01",
+     47.0
+    ],
+    [
+     "2026-12-02",
+     46.25
+    ],
+    [
+     "2026-12-03",
+     47.0
+    ],
+    [
+     "2026-12-04",
+     47.5
+    ],
+    [
+     "2026-12-07",
+     46.85
+    ],
+    [
+     "2026-12-08",
+     47.35
+    ],
+    [
+     "2026-12-09",
+     48.35
+    ],
+    [
+     "2026-12-10",
+     48.8
+    ],
+    [
+     "2026-12-11",
+     48.0
+    ],
+    [
+     "2026-12-14",
+     47.95
+    ],
+    [
+     "2026-12-15",
+     47.2
+    ],
+    [
+     "2026-12-16",
+     51.9
+    ],
+    [
+     "2026-12-17",
+     54.9
+    ],
+    [
+     "2026-12-18",
+     54.7
+    ],
+    [
+     "2026-12-21",
+     54.9
+    ],
+    [
+     "2026-12-22",
+     56.0
+    ],
+    [
+     "2026-12-23",
+     56.3
+    ],
+    [
+     "2026-12-24",
+     57.6
+    ]
+   ]
+  },
+  {
+   "symbol": "2454",
+   "name": "聯發科",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "AI 晶片",
+   "close": 3515.0,
+   "changePct": 0.1425,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 0,
+   "mentionCount": 3,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "與台積電及美股大型晶片股一併被提及為自己有參與的大型標的。本集未對其基本面或部位方向多做著墨。",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "以今年大漲為晶片設計族群表現例子。未給後市方向。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-10",
+     "label": "12/10",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-24",
+     5285.0
+    ],
+    [
+     "2026-09-29",
+     4910.0
+    ],
+    [
+     "2026-09-30",
+     4920.0
+    ],
+    [
+     "2026-10-01",
+     4980.0
+    ],
+    [
+     "2026-10-02",
+     4950.0
+    ],
+    [
+     "2026-10-05",
+     5165.0
+    ],
+    [
+     "2026-10-06",
+     4920.0
+    ],
+    [
+     "2026-10-07",
+     4835.0
+    ],
+    [
+     "2026-10-08",
+     4690.0
+    ],
+    [
+     "2026-10-12",
+     4625.0
+    ],
+    [
+     "2026-10-13",
+     4525.0
+    ],
+    [
+     "2026-10-14",
+     4475.0
+    ],
+    [
+     "2026-10-15",
+     4165.0
+    ],
+    [
+     "2026-10-16",
+     4250.0
+    ],
+    [
+     "2026-10-19",
+     4205.0
+    ],
+    [
+     "2026-10-20",
+     4150.0
+    ],
+    [
+     "2026-10-21",
+     4140.0
+    ],
+    [
+     "2026-10-22",
+     4010.0
+    ],
+    [
+     "2026-10-23",
+     4010.0
+    ],
+    [
+     "2026-10-27",
+     3960.0
+    ],
+    [
+     "2026-10-28",
+     4235.0
+    ],
+    [
+     "2026-10-29",
+     4045.0
+    ],
+    [
+     "2026-10-30",
+     3915.0
+    ],
+    [
+     "2026-11-02",
+     3970.0
+    ],
+    [
+     "2026-11-03",
+     3675.0
+    ],
+    [
+     "2026-11-04",
+     3715.0
+    ],
+    [
+     "2026-11-05",
+     3460.0
+    ],
+    [
+     "2026-11-06",
+     3390.0
+    ],
+    [
+     "2026-11-09",
+     3725.0
+    ],
+    [
+     "2026-11-10",
+     3830.0
+    ],
+    [
+     "2026-11-11",
+     3990.0
+    ],
+    [
+     "2026-11-12",
+     3850.0
+    ],
+    [
+     "2026-11-13",
+     4120.0
+    ],
+    [
+     "2026-11-16",
+     3795.0
+    ],
+    [
+     "2026-11-17",
+     3840.0
+    ],
+    [
+     "2026-11-18",
+     3940.0
+    ],
+    [
+     "2026-11-19",
+     3720.0
+    ],
+    [
+     "2026-11-20",
+     3350.0
+    ],
+    [
+     "2026-11-23",
+     3685.0
+    ],
+    [
+     "2026-11-24",
+     4050.0
+    ],
+    [
+     "2026-11-25",
+     3645.0
+    ],
+    [
+     "2026-11-26",
+     3705.0
+    ],
+    [
+     "2026-11-27",
+     3680.0
+    ],
+    [
+     "2026-11-30",
+     3995.0
+    ],
+    [
+     "2026-12-01",
+     4160.0
+    ],
+    [
+     "2026-12-02",
+     3925.0
+    ],
+    [
+     "2026-12-03",
+     3995.0
+    ],
+    [
+     "2026-12-04",
+     3850.0
+    ],
+    [
+     "2026-12-07",
+     3725.0
+    ],
+    [
+     "2026-12-08",
+     3775.0
+    ],
+    [
+     "2026-12-09",
+     3605.0
+    ],
+    [
+     "2026-12-10",
+     3795.0
+    ],
+    [
+     "2026-12-11",
+     3485.0
+    ],
+    [
+     "2026-12-14",
+     3450.0
+    ],
+    [
+     "2026-12-15",
+     3355.0
+    ],
+    [
+     "2026-12-16",
+     3510.0
+    ],
+    [
+     "2026-12-17",
+     3610.0
+    ],
+    [
+     "2026-12-18",
+     3630.0
+    ],
+    [
+     "2026-12-21",
+     3830.0
+    ],
+    [
+     "2026-12-22",
+     3730.0
+    ],
+    [
+     "2026-12-23",
+     3510.0
+    ],
+    [
+     "2026-12-24",
+     3515.0
+    ]
+   ]
+  },
+  {
+   "symbol": "006208",
+   "name": "富邦台50",
+   "market": "tw",
+   "currency": "TWD",
+   "sector": "ETF/指數",
+   "close": 200.95,
+   "changePct": 2.4471,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 2,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "同在被動型ETF贖回討論中被提及。未給方向看法。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-11",
+     "label": "12/11",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-29",
+     255.2
+    ],
+    [
+     "2026-09-30",
+     256.3
+    ],
+    [
+     "2026-10-01",
+     258.25
+    ],
+    [
+     "2026-10-02",
+     258.3
+    ],
+    [
+     "2026-10-05",
+     265.35
+    ],
+    [
+     "2026-10-06",
+     265.9
+    ],
+    [
+     "2026-10-07",
+     265.6
+    ],
+    [
+     "2026-10-08",
+     263.4
+    ],
+    [
+     "2026-10-12",
+     263.15
+    ],
+    [
+     "2026-10-13",
+     257.85
+    ],
+    [
+     "2026-10-14",
+     258.7
+    ],
+    [
+     "2026-10-15",
+     250.1
+    ],
+    [
+     "2026-10-16",
+     250.35
+    ],
+    [
+     "2026-10-19",
+     247.9
+    ],
+    [
+     "2026-10-20",
+     245.3
+    ],
+    [
+     "2026-10-21",
+     247.6
+    ],
+    [
+     "2026-10-22",
+     244.85
+    ],
+    [
+     "2026-10-23",
+     244.85
+    ],
+    [
+     "2026-10-27",
+     244.6
+    ],
+    [
+     "2026-10-28",
+     249.05
+    ],
+    [
+     "2026-10-29",
+     245.75
+    ],
+    [
+     "2026-10-30",
+     240.75
+    ],
+    [
+     "2026-11-02",
+     238.65
+    ],
+    [
+     "2026-11-03",
+     230.55
+    ],
+    [
+     "2026-11-04",
+     228.55
+    ],
+    [
+     "2026-11-05",
+     222.55
+    ],
+    [
+     "2026-11-06",
+     210.1
+    ],
+    [
+     "2026-11-09",
+     223.6
+    ],
+    [
+     "2026-11-10",
+     228.9
+    ],
+    [
+     "2026-11-11",
+     236.6
+    ],
+    [
+     "2026-11-12",
+     231.95
+    ],
+    [
+     "2026-11-13",
+     235.05
+    ],
+    [
+     "2026-11-16",
+     220.85
+    ],
+    [
+     "2026-11-17",
+     211.9
+    ],
+    [
+     "2026-11-18",
+     212.0
+    ],
+    [
+     "2026-11-19",
+     202.65
+    ],
+    [
+     "2026-11-20",
+     189.8
+    ],
+    [
+     "2026-11-23",
+     195.55
+    ],
+    [
+     "2026-11-24",
+     215.1
+    ],
+    [
+     "2026-11-25",
+     203.15
+    ],
+    [
+     "2026-11-26",
+     208.75
+    ],
+    [
+     "2026-11-27",
+     208.0
+    ],
+    [
+     "2026-11-30",
+     217.35
+    ],
+    [
+     "2026-12-01",
+     220.3
+    ],
+    [
+     "2026-12-02",
+     219.5
+    ],
+    [
+     "2026-12-03",
+     223.25
+    ],
+    [
+     "2026-12-04",
+     217.3
+    ],
+    [
+     "2026-12-07",
+     206.3
+    ],
+    [
+     "2026-12-08",
+     205.8
+    ],
+    [
+     "2026-12-09",
+     203.1
+    ],
+    [
+     "2026-12-10",
+     205.65
+    ],
+    [
+     "2026-12-11",
+     193.7
+    ],
+    [
+     "2026-12-14",
+     195.95
+    ],
+    [
+     "2026-12-15",
+     191.4
+    ],
+    [
+     "2026-12-16",
+     194.25
+    ],
+    [
+     "2026-12-17",
+     202.15
+    ],
+    [
+     "2026-12-18",
+     202.55
+    ],
+    [
+     "2026-12-22",
+     203.55
+    ],
+    [
+     "2026-12-23",
+     196.15
+    ],
+    [
+     "2026-12-24",
+     200.95
+    ]
+   ]
+  },
+  {
+   "symbol": "ORCL",
+   "name": "甲骨文",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 120.04,
+   "changePct": 1.8842,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 3,
+   "sameDirectionCount": 0,
+   "mentionCount": 9,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "note": "節目提到市場以 CDS 押注 Oracle 等高度依賴 OpenAI 客戶、大量融資公司的債務風險。他認為這已是眾所周知的議題，重點在價格是否已反映，而非明確看空。",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "列為今年負報酬的軟體股例子。未表態看空或抄底。",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "note": "財報後大漲帶來抄底討論，但單季利多未必能延續。她認為長期投資應比較下檔風險與規模保護，不宜只追跌深反彈動能。",
+     "stance": "neutral",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "gooaye",
+     "date": "2026-12-16",
+     "label": "EP723",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-16",
+     "label": "12/16",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-17",
+     "label": "12/17",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-21",
+     "label": "12/21",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-22",
+     "label": "12/22",
+     "stance": "neutral",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     137.1
+    ],
+    [
+     "2026-09-28",
+     132.6
+    ],
+    [
+     "2026-09-29",
+     137.79
+    ],
+    [
+     "2026-09-30",
+     137.3
+    ],
+    [
+     "2026-10-01",
+     138.07
+    ],
+    [
+     "2026-10-02",
+     142.3
+    ],
+    [
+     "2026-10-05",
+     142.48
+    ],
+    [
+     "2026-10-06",
+     144.77
+    ],
+    [
+     "2026-10-07",
+     143.56
+    ],
+    [
+     "2026-10-08",
+     135.69
+    ],
+    [
+     "2026-10-09",
+     141.4
+    ],
+    [
+     "2026-10-12",
+     137.39
+    ],
+    [
+     "2026-10-13",
+     143.2
+    ],
+    [
+     "2026-10-14",
+     130.55
+    ],
+    [
+     "2026-10-15",
+     134.47
+    ],
+    [
+     "2026-10-16",
+     128.23
+    ],
+    [
+     "2026-10-19",
+     129.59
+    ],
+    [
+     "2026-10-20",
+     131.14
+    ],
+    [
+     "2026-10-21",
+     129.13
+    ],
+    [
+     "2026-10-22",
+     125.54
+    ],
+    [
+     "2026-10-23",
+     126.16
+    ],
+    [
+     "2026-10-26",
+     126.06
+    ],
+    [
+     "2026-10-27",
+     130.53
+    ],
+    [
+     "2026-10-28",
+     144.54
+    ],
+    [
+     "2026-10-29",
+     139.56
+    ],
+    [
+     "2026-10-30",
+     130.67
+    ],
+    [
+     "2026-11-02",
+     119.22
+    ],
+    [
+     "2026-11-03",
+     126.19
+    ],
+    [
+     "2026-11-04",
+     123.73
+    ],
+    [
+     "2026-11-05",
+     115.16
+    ],
+    [
+     "2026-11-06",
+     116.1
+    ],
+    [
+     "2026-11-09",
+     119.79
+    ],
+    [
+     "2026-11-10",
+     117.98
+    ],
+    [
+     "2026-11-11",
+     128.38
+    ],
+    [
+     "2026-11-12",
+     127.11
+    ],
+    [
+     "2026-11-13",
+     125.35
+    ],
+    [
+     "2026-11-16",
+     119.09
+    ],
+    [
+     "2026-11-17",
+     115.0
+    ],
+    [
+     "2026-11-18",
+     113.89
+    ],
+    [
+     "2026-11-19",
+     110.57
+    ],
+    [
+     "2026-11-20",
+     101.19
+    ],
+    [
+     "2026-11-23",
+     113.68
+    ],
+    [
+     "2026-11-24",
+     109.5
+    ],
+    [
+     "2026-11-25",
+     103.88
+    ],
+    [
+     "2026-11-27",
+     107.13
+    ],
+    [
+     "2026-11-30",
+     110.44
+    ],
+    [
+     "2026-12-01",
+     109.23
+    ],
+    [
+     "2026-12-02",
+     107.19
+    ],
+    [
+     "2026-12-03",
+     107.69
+    ],
+    [
+     "2026-12-04",
+     97.52
+    ],
+    [
+     "2026-12-07",
+     94.8
+    ],
+    [
+     "2026-12-08",
+     97.18
+    ],
+    [
+     "2026-12-09",
+     99.35
+    ],
+    [
+     "2026-12-10",
+     96.76
+    ],
+    [
+     "2026-12-11",
+     97.18
+    ],
+    [
+     "2026-12-14",
+     98.6
+    ],
+    [
+     "2026-12-15",
+     108.32
+    ],
+    [
+     "2026-12-16",
+     112.42
+    ],
+    [
+     "2026-12-17",
+     120.01
+    ],
+    [
+     "2026-12-18",
+     120.46
+    ],
+    [
+     "2026-12-21",
+     120.98
+    ],
+    [
+     "2026-12-22",
+     118.06
+    ],
+    [
+     "2026-12-23",
+     117.82
+    ],
+    [
+     "2026-12-24",
+     120.04
+    ]
+   ]
+  },
+  {
+   "symbol": "SNDK",
+   "name": "SanDisk",
+   "market": "us",
+   "currency": "USD",
+   "sector": "記憶體/儲存",
+   "close": 87.46,
+   "changePct": 0.1661,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 0,
+   "mentionCount": 4,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "以年初以來大漲為例，說明資金轉向供應鏈稀缺環節。未給後市方向。",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "note": "SanDisk 四小時圖用 AI 找滿足區的例子，未給方向。",
+     "stance": "mention",
+     "strength": "medium"
+    }
+   ],
+   "history": [
+    {
+     "creator": "laoyu",
+     "date": "2026-12-15",
+     "label": "12/15",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-21",
+     "label": "12/21",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-22",
+     "label": "12/22",
+     "stance": "mention",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     222.225
+    ],
+    [
+     "2026-09-28",
+     214.1113
+    ],
+    [
+     "2026-09-29",
+     216.22
+    ],
+    [
+     "2026-09-30",
+     217.4863
+    ],
+    [
+     "2026-10-01",
+     223.4612
+    ],
+    [
+     "2026-10-02",
+     214.9987
+    ],
+    [
+     "2026-10-05",
+     213.02
+    ],
+    [
+     "2026-10-06",
+     207.5575
+    ],
+    [
+     "2026-10-07",
+     211.5525
+    ],
+    [
+     "2026-10-08",
+     201.1825
+    ],
+    [
+     "2026-10-09",
+     197.7275
+    ],
+    [
+     "2026-10-12",
+     185.9162
+    ],
+    [
+     "2026-10-13",
+     185.2912
+    ],
+    [
+     "2026-10-14",
+     175.4175
+    ],
+    [
+     "2026-10-15",
+     174.3537
+    ],
+    [
+     "2026-10-16",
+     162.4125
+    ],
+    [
+     "2026-10-19",
+     171.39
+    ],
+    [
+     "2026-10-20",
+     170.6725
+    ],
+    [
+     "2026-10-21",
+     172.2775
+    ],
+    [
+     "2026-10-22",
+     157.6163
+    ],
+    [
+     "2026-10-23",
+     154.7538
+    ],
+    [
+     "2026-10-26",
+     156.9475
+    ],
+    [
+     "2026-10-27",
+     163.105
+    ],
+    [
+     "2026-10-28",
+     175.5963
+    ],
+    [
+     "2026-10-29",
+     166.2563
+    ],
+    [
+     "2026-10-30",
+     143.8613
+    ],
+    [
+     "2026-11-02",
+     134.385
+    ],
+    [
+     "2026-11-03",
+     140.815
+    ],
+    [
+     "2026-11-04",
+     129.675
+    ],
+    [
+     "2026-11-05",
+     100.8037
+    ],
+    [
+     "2026-11-06",
+     104.3825
+    ],
+    [
+     "2026-11-09",
+     110.8138
+    ],
+    [
+     "2026-11-10",
+     107.4987
+    ],
+    [
+     "2026-11-11",
+     122.2113
+    ],
+    [
+     "2026-11-12",
+     117.1825
+    ],
+    [
+     "2026-11-13",
+     110.6263
+    ],
+    [
+     "2026-11-16",
+     101.1387
+    ],
+    [
+     "2026-11-17",
+     99.655
+    ],
+    [
+     "2026-11-18",
+     97.0275
+    ],
+    [
+     "2026-11-19",
+     94.395
+    ],
+    [
+     "2026-11-20",
+     79.24
+    ],
+    [
+     "2026-11-23",
+     87.71
+    ],
+    [
+     "2026-11-24",
+     77.95
+    ],
+    [
+     "2026-11-25",
+     73.61
+    ],
+    [
+     "2026-11-27",
+     85.36
+    ],
+    [
+     "2026-11-30",
+     89.83
+    ],
+    [
+     "2026-12-01",
+     93.87
+    ],
+    [
+     "2026-12-02",
+     90.07
+    ],
+    [
+     "2026-12-03",
+     101.12
+    ],
+    [
+     "2026-12-04",
+     102.46
+    ],
+    [
+     "2026-12-07",
+     90.83
+    ],
+    [
+     "2026-12-08",
+     89.6
+    ],
+    [
+     "2026-12-09",
+     93.42
+    ],
+    [
+     "2026-12-10",
+     85.43
+    ],
+    [
+     "2026-12-11",
+     85.59
+    ],
+    [
+     "2026-12-14",
+     86.2
+    ],
+    [
+     "2026-12-15",
+     82.25
+    ],
+    [
+     "2026-12-16",
+     92.01
+    ],
+    [
+     "2026-12-17",
+     96.55
+    ],
+    [
+     "2026-12-18",
+     92.32
+    ],
+    [
+     "2026-12-21",
+     91.85
+    ],
+    [
+     "2026-12-22",
+     86.34
+    ],
+    [
+     "2026-12-23",
+     87.315
+    ],
+    [
+     "2026-12-24",
+     87.46
+    ]
+   ]
+  },
+  {
+   "symbol": "QQQ",
+   "name": "Invesco QQQ",
+   "market": "us",
+   "currency": "USD",
+   "sector": "ETF/指數",
+   "close": 680.84,
+   "changePct": 0.53,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "650至655區間累積大量成交籌碼，買盤已撐一段時間、較不易跌破。屬支撐觀察，未明確喊多。",
+     "stance": "neutral",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "neutral",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     744.5
+    ],
+    [
+     "2026-09-28",
+     736.53
+    ],
+    [
+     "2026-09-29",
+     737.93
+    ],
+    [
+     "2026-09-30",
+     739.77
+    ],
+    [
+     "2026-10-01",
+     742.03
+    ],
+    [
+     "2026-10-02",
+     749.58
+    ],
+    [
+     "2026-10-05",
+     756.2
+    ],
+    [
+     "2026-10-06",
+     759.66
+    ],
+    [
+     "2026-10-07",
+     757.73
+    ],
+    [
+     "2026-10-08",
+     747.58
+    ],
+    [
+     "2026-10-09",
+     751.27
+    ],
+    [
+     "2026-10-12",
+     746.04
+    ],
+    [
+     "2026-10-13",
+     743.57
+    ],
+    [
+     "2026-10-14",
+     728.95
+    ],
+    [
+     "2026-10-15",
+     728.0
+    ],
+    [
+     "2026-10-16",
+     709.8
+    ],
+    [
+     "2026-10-19",
+     718.36
+    ],
+    [
+     "2026-10-20",
+     717.63
+    ],
+    [
+     "2026-10-21",
+     725.2
+    ],
+    [
+     "2026-10-22",
+     704.47
+    ],
+    [
+     "2026-10-23",
+     704.4
+    ],
+    [
+     "2026-10-26",
+     712.2
+    ],
+    [
+     "2026-10-27",
+     721.25
+    ],
+    [
+     "2026-10-28",
+     725.61
+    ],
+    [
+     "2026-10-29",
+     715.34
+    ],
+    [
+     "2026-10-30",
+     690.49
+    ],
+    [
+     "2026-11-02",
+     681.09
+    ],
+    [
+     "2026-11-03",
+     685.28
+    ],
+    [
+     "2026-11-04",
+     691.95
+    ],
+    [
+     "2026-11-05",
+     647.05
+    ],
+    [
+     "2026-11-06",
+     656.1
+    ],
+    [
+     "2026-11-09",
+     679.35
+    ],
+    [
+     "2026-11-10",
+     674.76
+    ],
+    [
+     "2026-11-11",
+     690.38
+    ],
+    [
+     "2026-11-12",
+     688.17
+    ],
+    [
+     "2026-11-13",
+     679.89
+    ],
+    [
+     "2026-11-16",
+     661.75
+    ],
+    [
+     "2026-11-17",
+     656.95
+    ],
+    [
+     "2026-11-18",
+     659.51
+    ],
+    [
+     "2026-11-19",
+     645.04
+    ],
+    [
+     "2026-11-20",
+     608.45
+    ],
+    [
+     "2026-11-23",
+     651.03
+    ],
+    [
+     "2026-11-24",
+     638.1
+    ],
+    [
+     "2026-11-25",
+     633.93
+    ],
+    [
+     "2026-11-27",
+     650.99
+    ],
+    [
+     "2026-11-30",
+     658.15
+    ],
+    [
+     "2026-12-01",
+     670.01
+    ],
+    [
+     "2026-12-02",
+     666.26
+    ],
+    [
+     "2026-12-03",
+     672.16
+    ],
+    [
+     "2026-12-04",
+     654.41
+    ],
+    [
+     "2026-12-07",
+     644.16
+    ],
+    [
+     "2026-12-08",
+     649.73
+    ],
+    [
+     "2026-12-09",
+     653.69
+    ],
+    [
+     "2026-12-10",
+     632.6
+    ],
+    [
+     "2026-12-11",
+     640.57
+    ],
+    [
+     "2026-12-14",
+     631.8
+    ],
+    [
+     "2026-12-15",
+     626.53
+    ],
+    [
+     "2026-12-16",
+     638.94
+    ],
+    [
+     "2026-12-17",
+     667.39
+    ],
+    [
+     "2026-12-18",
+     677.9
+    ],
+    [
+     "2026-12-21",
+     677.99
+    ],
+    [
+     "2026-12-22",
+     669.19
+    ],
+    [
+     "2026-12-23",
+     677.26
+    ],
+    [
+     "2026-12-24",
+     680.84
+    ]
+   ]
+  },
+  {
+   "symbol": "CRM",
+   "name": "賽富時",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 156.67,
+   "changePct": 1.87,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "同列今年負報酬軟體股例子。未給方向。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     234.02
+    ],
+    [
+     "2026-09-28",
+     227.27
+    ],
+    [
+     "2026-09-29",
+     225.31
+    ],
+    [
+     "2026-09-30",
+     229.57
+    ],
+    [
+     "2026-10-01",
+     236.69
+    ],
+    [
+     "2026-10-02",
+     234.69
+    ],
+    [
+     "2026-10-05",
+     229.79
+    ],
+    [
+     "2026-10-06",
+     224.99
+    ],
+    [
+     "2026-10-07",
+     224.56
+    ],
+    [
+     "2026-10-08",
+     227.8
+    ],
+    [
+     "2026-10-09",
+     229.13
+    ],
+    [
+     "2026-10-12",
+     233.92
+    ],
+    [
+     "2026-10-13",
+     238.01
+    ],
+    [
+     "2026-10-14",
+     235.95
+    ],
+    [
+     "2026-10-15",
+     246.74
+    ],
+    [
+     "2026-10-16",
+     240.7
+    ],
+    [
+     "2026-10-19",
+     242.45
+    ],
+    [
+     "2026-10-20",
+     242.43
+    ],
+    [
+     "2026-10-21",
+     241.78
+    ],
+    [
+     "2026-10-22",
+     250.29
+    ],
+    [
+     "2026-10-23",
+     248.57
+    ],
+    [
+     "2026-10-26",
+     247.61
+    ],
+    [
+     "2026-10-27",
+     240.89
+    ],
+    [
+     "2026-10-28",
+     242.11
+    ],
+    [
+     "2026-10-29",
+     230.9
+    ],
+    [
+     "2026-10-30",
+     229.17
+    ],
+    [
+     "2026-11-02",
+     226.18
+    ],
+    [
+     "2026-11-03",
+     222.2
+    ],
+    [
+     "2026-11-04",
+     227.11
+    ],
+    [
+     "2026-11-05",
+     222.41
+    ],
+    [
+     "2026-11-06",
+     213.65
+    ],
+    [
+     "2026-11-09",
+     214.94
+    ],
+    [
+     "2026-11-10",
+     213.48
+    ],
+    [
+     "2026-11-11",
+     218.01
+    ],
+    [
+     "2026-11-12",
+     217.57
+    ],
+    [
+     "2026-11-13",
+     217.84
+    ],
+    [
+     "2026-11-16",
+     214.83
+    ],
+    [
+     "2026-11-17",
+     194.52
+    ],
+    [
+     "2026-11-18",
+     190.4
+    ],
+    [
+     "2026-11-19",
+     183.31
+    ],
+    [
+     "2026-11-20",
+     180.62
+    ],
+    [
+     "2026-11-23",
+     185.46
+    ],
+    [
+     "2026-11-24",
+     193.26
+    ],
+    [
+     "2026-11-25",
+     197.21
+    ],
+    [
+     "2026-11-27",
+     198.21
+    ],
+    [
+     "2026-11-30",
+     193.56
+    ],
+    [
+     "2026-12-01",
+     194.49
+    ],
+    [
+     "2026-12-02",
+     192.37
+    ],
+    [
+     "2026-12-03",
+     182.88
+    ],
+    [
+     "2026-12-04",
+     180.23
+    ],
+    [
+     "2026-12-07",
+     180.21
+    ],
+    [
+     "2026-12-08",
+     183.38
+    ],
+    [
+     "2026-12-09",
+     174.77
+    ],
+    [
+     "2026-12-10",
+     169.42
+    ],
+    [
+     "2026-12-11",
+     164.55
+    ],
+    [
+     "2026-12-14",
+     164.5
+    ],
+    [
+     "2026-12-15",
+     161.1
+    ],
+    [
+     "2026-12-16",
+     156.77
+    ],
+    [
+     "2026-12-17",
+     159.24
+    ],
+    [
+     "2026-12-18",
+     157.66
+    ],
+    [
+     "2026-12-21",
+     155.35
+    ],
+    [
+     "2026-12-22",
+     154.69
+    ],
+    [
+     "2026-12-23",
+     153.8
+    ],
+    [
+     "2026-12-24",
+     156.67
+    ]
+   ]
+  },
+  {
+   "symbol": "MRNA",
+   "name": "莫德納",
+   "market": "us",
+   "currency": "USD",
+   "sector": "其他",
+   "close": 250.86,
+   "changePct": -0.5,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "以癌症疫苗試驗突破後大漲為生技股例子。未給投資方向。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     198.88
+    ],
+    [
+     "2026-09-28",
+     197.28
+    ],
+    [
+     "2026-09-29",
+     203.46
+    ],
+    [
+     "2026-09-30",
+     192.57
+    ],
+    [
+     "2026-10-01",
+     188.94
+    ],
+    [
+     "2026-10-02",
+     190.01
+    ],
+    [
+     "2026-10-05",
+     203.21
+    ],
+    [
+     "2026-10-06",
+     187.46
+    ],
+    [
+     "2026-10-07",
+     196.48
+    ],
+    [
+     "2026-10-08",
+     197.0
+    ],
+    [
+     "2026-10-09",
+     225.0
+    ],
+    [
+     "2026-10-12",
+     213.74
+    ],
+    [
+     "2026-10-13",
+     216.25
+    ],
+    [
+     "2026-10-14",
+     226.3
+    ],
+    [
+     "2026-10-15",
+     236.5
+    ],
+    [
+     "2026-10-16",
+     218.01
+    ],
+    [
+     "2026-10-19",
+     226.89
+    ],
+    [
+     "2026-10-20",
+     242.08
+    ],
+    [
+     "2026-10-21",
+     245.81
+    ],
+    [
+     "2026-10-22",
+     202.63
+    ],
+    [
+     "2026-10-23",
+     200.1
+    ],
+    [
+     "2026-10-26",
+     198.85
+    ],
+    [
+     "2026-10-27",
+     207.97
+    ],
+    [
+     "2026-10-28",
+     214.16
+    ],
+    [
+     "2026-10-29",
+     222.76
+    ],
+    [
+     "2026-10-30",
+     221.72
+    ],
+    [
+     "2026-11-02",
+     220.83
+    ],
+    [
+     "2026-11-03",
+     228.44
+    ],
+    [
+     "2026-11-04",
+     258.38
+    ],
+    [
+     "2026-11-05",
+     241.46
+    ],
+    [
+     "2026-11-06",
+     254.19
+    ],
+    [
+     "2026-11-09",
+     269.0
+    ],
+    [
+     "2026-11-10",
+     250.83
+    ],
+    [
+     "2026-11-11",
+     248.69
+    ],
+    [
+     "2026-11-12",
+     231.35
+    ],
+    [
+     "2026-11-13",
+     223.37
+    ],
+    [
+     "2026-11-16",
+     215.27
+    ],
+    [
+     "2026-11-17",
+     206.8
+    ],
+    [
+     "2026-11-18",
+     196.79
+    ],
+    [
+     "2026-11-19",
+     199.33
+    ],
+    [
+     "2026-11-20",
+     195.0
+    ],
+    [
+     "2026-11-23",
+     212.08
+    ],
+    [
+     "2026-11-24",
+     227.38
+    ],
+    [
+     "2026-11-25",
+     220.84
+    ],
+    [
+     "2026-11-27",
+     228.64
+    ],
+    [
+     "2026-11-30",
+     243.8
+    ],
+    [
+     "2026-12-01",
+     238.53
+    ],
+    [
+     "2026-12-02",
+     252.67
+    ],
+    [
+     "2026-12-03",
+     245.96
+    ],
+    [
+     "2026-12-04",
+     253.34
+    ],
+    [
+     "2026-12-07",
+     258.39
+    ],
+    [
+     "2026-12-08",
+     256.68
+    ],
+    [
+     "2026-12-09",
+     250.36
+    ],
+    [
+     "2026-12-10",
+     238.7
+    ],
+    [
+     "2026-12-11",
+     235.11
+    ],
+    [
+     "2026-12-14",
+     227.18
+    ],
+    [
+     "2026-12-15",
+     218.63
+    ],
+    [
+     "2026-12-16",
+     220.83
+    ],
+    [
+     "2026-12-17",
+     242.05
+    ],
+    [
+     "2026-12-18",
+     240.76
+    ],
+    [
+     "2026-12-21",
+     245.66
+    ],
+    [
+     "2026-12-22",
+     249.31
+    ],
+    [
+     "2026-12-23",
+     252.12
+    ],
+    [
+     "2026-12-24",
+     250.86
+    ]
+   ]
+  },
+  {
+   "symbol": "MPC",
+   "name": "馬拉松石油",
+   "market": "us",
+   "currency": "USD",
+   "sector": "傳產/金融/消費",
+   "close": 366.14,
+   "changePct": 0.39,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "以今年大漲說明能源股表現不差。未表態方向。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     393.52
+    ],
+    [
+     "2026-09-28",
+     389.44
+    ],
+    [
+     "2026-09-29",
+     392.03
+    ],
+    [
+     "2026-09-30",
+     395.42
+    ],
+    [
+     "2026-10-01",
+     420.15
+    ],
+    [
+     "2026-10-02",
+     422.33
+    ],
+    [
+     "2026-10-05",
+     433.47
+    ],
+    [
+     "2026-10-06",
+     432.36
+    ],
+    [
+     "2026-10-07",
+     442.26
+    ],
+    [
+     "2026-10-08",
+     463.34
+    ],
+    [
+     "2026-10-09",
+     455.03
+    ],
+    [
+     "2026-10-12",
+     458.81
+    ],
+    [
+     "2026-10-13",
+     476.98
+    ],
+    [
+     "2026-10-14",
+     484.92
+    ],
+    [
+     "2026-10-15",
+     476.92
+    ],
+    [
+     "2026-10-16",
+     478.07
+    ],
+    [
+     "2026-10-19",
+     473.69
+    ],
+    [
+     "2026-10-20",
+     475.04
+    ],
+    [
+     "2026-10-21",
+     467.98
+    ],
+    [
+     "2026-10-22",
+     459.28
+    ],
+    [
+     "2026-10-23",
+     457.22
+    ],
+    [
+     "2026-10-26",
+     470.64
+    ],
+    [
+     "2026-10-27",
+     435.98
+    ],
+    [
+     "2026-10-28",
+     440.77
+    ],
+    [
+     "2026-10-29",
+     432.51
+    ],
+    [
+     "2026-10-30",
+     444.73
+    ],
+    [
+     "2026-11-02",
+     430.39
+    ],
+    [
+     "2026-11-03",
+     427.34
+    ],
+    [
+     "2026-11-04",
+     392.68
+    ],
+    [
+     "2026-11-05",
+     377.32
+    ],
+    [
+     "2026-11-06",
+     372.74
+    ],
+    [
+     "2026-11-09",
+     389.88
+    ],
+    [
+     "2026-11-10",
+     389.55
+    ],
+    [
+     "2026-11-11",
+     402.84
+    ],
+    [
+     "2026-11-12",
+     412.85
+    ],
+    [
+     "2026-11-13",
+     414.65
+    ],
+    [
+     "2026-11-16",
+     402.19
+    ],
+    [
+     "2026-11-17",
+     395.61
+    ],
+    [
+     "2026-11-18",
+     373.86
+    ],
+    [
+     "2026-11-19",
+     367.93
+    ],
+    [
+     "2026-11-20",
+     367.19
+    ],
+    [
+     "2026-11-23",
+     357.69
+    ],
+    [
+     "2026-11-24",
+     355.16
+    ],
+    [
+     "2026-11-25",
+     346.27
+    ],
+    [
+     "2026-11-27",
+     359.8
+    ],
+    [
+     "2026-11-30",
+     371.64
+    ],
+    [
+     "2026-12-01",
+     379.86
+    ],
+    [
+     "2026-12-02",
+     378.74
+    ],
+    [
+     "2026-12-03",
+     375.78
+    ],
+    [
+     "2026-12-04",
+     376.21
+    ],
+    [
+     "2026-12-07",
+     370.3
+    ],
+    [
+     "2026-12-08",
+     362.08
+    ],
+    [
+     "2026-12-09",
+     365.9
+    ],
+    [
+     "2026-12-10",
+     358.23
+    ],
+    [
+     "2026-12-11",
+     347.71
+    ],
+    [
+     "2026-12-14",
+     344.2
+    ],
+    [
+     "2026-12-15",
+     335.3
+    ],
+    [
+     "2026-12-16",
+     340.47
+    ],
+    [
+     "2026-12-17",
+     353.0
+    ],
+    [
+     "2026-12-18",
+     359.81
+    ],
+    [
+     "2026-12-21",
+     362.5
+    ],
+    [
+     "2026-12-22",
+     367.24
+    ],
+    [
+     "2026-12-23",
+     364.73
+    ],
+    [
+     "2026-12-24",
+     366.14
+    ]
+   ]
+  },
+  {
+   "symbol": "PSX",
+   "name": "菲利普斯66",
+   "market": "us",
+   "currency": "USD",
+   "sector": "傳產/金融/消費",
+   "close": 252.81,
+   "changePct": 0.42,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-24",
+   "latestLabel": "12/24",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "note": "同列能源股今年強勢例子。未給方向。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-24",
+     "label": "12/24",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     255.75
+    ],
+    [
+     "2026-09-28",
+     253.55
+    ],
+    [
+     "2026-09-29",
+     252.25
+    ],
+    [
+     "2026-09-30",
+     255.31
+    ],
+    [
+     "2026-10-01",
+     264.23
+    ],
+    [
+     "2026-10-02",
+     264.58
+    ],
+    [
+     "2026-10-05",
+     269.72
+    ],
+    [
+     "2026-10-06",
+     269.79
+    ],
+    [
+     "2026-10-07",
+     271.62
+    ],
+    [
+     "2026-10-08",
+     281.6
+    ],
+    [
+     "2026-10-09",
+     278.18
+    ],
+    [
+     "2026-10-12",
+     281.47
+    ],
+    [
+     "2026-10-13",
+     292.73
+    ],
+    [
+     "2026-10-14",
+     297.29
+    ],
+    [
+     "2026-10-15",
+     289.2
+    ],
+    [
+     "2026-10-16",
+     293.17
+    ],
+    [
+     "2026-10-19",
+     290.55
+    ],
+    [
+     "2026-10-20",
+     291.03
+    ],
+    [
+     "2026-10-21",
+     290.07
+    ],
+    [
+     "2026-10-22",
+     284.63
+    ],
+    [
+     "2026-10-23",
+     283.18
+    ],
+    [
+     "2026-10-26",
+     288.85
+    ],
+    [
+     "2026-10-27",
+     268.53
+    ],
+    [
+     "2026-10-28",
+     273.76
+    ],
+    [
+     "2026-10-29",
+     273.61
+    ],
+    [
+     "2026-10-30",
+     282.83
+    ],
+    [
+     "2026-11-02",
+     275.04
+    ],
+    [
+     "2026-11-03",
+     271.94
+    ],
+    [
+     "2026-11-04",
+     259.63
+    ],
+    [
+     "2026-11-05",
+     247.04
+    ],
+    [
+     "2026-11-06",
+     245.72
+    ],
+    [
+     "2026-11-09",
+     253.02
+    ],
+    [
+     "2026-11-10",
+     250.7
+    ],
+    [
+     "2026-11-11",
+     258.68
+    ],
+    [
+     "2026-11-12",
+     262.91
+    ],
+    [
+     "2026-11-13",
+     264.9
+    ],
+    [
+     "2026-11-16",
+     260.62
+    ],
+    [
+     "2026-11-17",
+     256.93
+    ],
+    [
+     "2026-11-18",
+     244.83
+    ],
+    [
+     "2026-11-19",
+     242.71
+    ],
+    [
+     "2026-11-20",
+     239.33
+    ],
+    [
+     "2026-11-23",
+     237.22
+    ],
+    [
+     "2026-11-24",
+     236.95
+    ],
+    [
+     "2026-11-25",
+     236.08
+    ],
+    [
+     "2026-11-27",
+     242.12
+    ],
+    [
+     "2026-11-30",
+     245.92
+    ],
+    [
+     "2026-12-01",
+     250.83
+    ],
+    [
+     "2026-12-02",
+     252.79
+    ],
+    [
+     "2026-12-03",
+     251.23
+    ],
+    [
+     "2026-12-04",
+     251.83
+    ],
+    [
+     "2026-12-07",
+     250.15
+    ],
+    [
+     "2026-12-08",
+     247.11
+    ],
+    [
+     "2026-12-09",
+     249.67
+    ],
+    [
+     "2026-12-10",
+     246.03
+    ],
+    [
+     "2026-12-11",
+     236.42
+    ],
+    [
+     "2026-12-14",
+     234.33
+    ],
+    [
+     "2026-12-15",
+     229.95
+    ],
+    [
+     "2026-12-16",
+     234.98
+    ],
+    [
+     "2026-12-17",
+     241.44
+    ],
+    [
+     "2026-12-18",
+     246.47
+    ],
+    [
+     "2026-12-21",
+     248.6
+    ],
+    [
+     "2026-12-22",
+     251.31
+    ],
+    [
+     "2026-12-23",
+     251.76
+    ],
+    [
+     "2026-12-24",
+     252.81
+    ]
+   ]
+  },
+  {
+   "symbol": "VRT",
+   "name": "維諦 Vertiv",
+   "market": "us",
+   "currency": "USD",
+   "sector": "電力/散熱",
+   "close": 185.55,
+   "changePct": -0.7595,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 2,
+   "latestDate": "2026-12-23",
+   "latestLabel": "12/23",
+   "creatorViews": [
+    {
+     "creator": "jenny",
+     "date": "2026-12-23",
+     "label": "12/23",
+     "note": "本集將維諦列為中立看法。在資金撤出 AI 硬體、轉向防禦類股的背景下，未給出明確加碼或避開的方向。",
+     "stance": "neutral",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "bearish",
+     "strength": "medium"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-23",
+     "label": "12/23",
+     "stance": "neutral",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     253.28
+    ],
+    [
+     "2026-09-28",
+     244.04
+    ],
+    [
+     "2026-09-29",
+     248.34
+    ],
+    [
+     "2026-09-30",
+     241.31
+    ],
+    [
+     "2026-10-01",
+     246.12
+    ],
+    [
+     "2026-10-02",
+     252.18
+    ],
+    [
+     "2026-10-05",
+     253.62
+    ],
+    [
+     "2026-10-06",
+     253.14
+    ],
+    [
+     "2026-10-07",
+     246.49
+    ],
+    [
+     "2026-10-08",
+     243.73
+    ],
+    [
+     "2026-10-09",
+     242.78
+    ],
+    [
+     "2026-10-12",
+     239.36
+    ],
+    [
+     "2026-10-13",
+     237.29
+    ],
+    [
+     "2026-10-14",
+     222.83
+    ],
+    [
+     "2026-10-15",
+     214.75
+    ],
+    [
+     "2026-10-16",
+     206.42
+    ],
+    [
+     "2026-10-19",
+     206.08
+    ],
+    [
+     "2026-10-20",
+     203.56
+    ],
+    [
+     "2026-10-21",
+     212.15
+    ],
+    [
+     "2026-10-22",
+     195.59
+    ],
+    [
+     "2026-10-23",
+     194.32
+    ],
+    [
+     "2026-10-26",
+     199.78
+    ],
+    [
+     "2026-10-27",
+     208.56
+    ],
+    [
+     "2026-10-28",
+     242.94
+    ],
+    [
+     "2026-10-29",
+     245.92
+    ],
+    [
+     "2026-10-30",
+     232.5
+    ],
+    [
+     "2026-11-02",
+     224.24
+    ],
+    [
+     "2026-11-03",
+     235.97
+    ],
+    [
+     "2026-11-04",
+     205.55
+    ],
+    [
+     "2026-11-05",
+     176.73
+    ],
+    [
+     "2026-11-06",
+     182.86
+    ],
+    [
+     "2026-11-09",
+     200.47
+    ],
+    [
+     "2026-11-10",
+     194.22
+    ],
+    [
+     "2026-11-11",
+     206.51
+    ],
+    [
+     "2026-11-12",
+     209.64
+    ],
+    [
+     "2026-11-13",
+     202.07
+    ],
+    [
+     "2026-11-16",
+     188.67
+    ],
+    [
+     "2026-11-17",
+     190.37
+    ],
+    [
+     "2026-11-18",
+     194.48
+    ],
+    [
+     "2026-11-19",
+     184.99
+    ],
+    [
+     "2026-11-20",
+     166.24
+    ],
+    [
+     "2026-11-23",
+     186.35
+    ],
+    [
+     "2026-11-24",
+     173.82
+    ],
+    [
+     "2026-11-25",
+     173.37
+    ],
+    [
+     "2026-11-27",
+     178.71
+    ],
+    [
+     "2026-11-30",
+     187.74
+    ],
+    [
+     "2026-12-01",
+     202.65
+    ],
+    [
+     "2026-12-02",
+     202.97
+    ],
+    [
+     "2026-12-03",
+     205.54
+    ],
+    [
+     "2026-12-04",
+     191.54
+    ],
+    [
+     "2026-12-07",
+     174.77
+    ],
+    [
+     "2026-12-08",
+     178.85
+    ],
+    [
+     "2026-12-09",
+     185.03
+    ],
+    [
+     "2026-12-10",
+     170.46
+    ],
+    [
+     "2026-12-11",
+     172.29
+    ],
+    [
+     "2026-12-14",
+     170.58
+    ],
+    [
+     "2026-12-15",
+     168.22
+    ],
+    [
+     "2026-12-16",
+     181.13
+    ],
+    [
+     "2026-12-17",
+     190.33
+    ],
+    [
+     "2026-12-18",
+     191.81
+    ],
+    [
+     "2026-12-21",
+     195.08
+    ],
+    [
+     "2026-12-22",
+     181.71
+    ],
+    [
+     "2026-12-23",
+     186.97
+    ],
+    [
+     "2026-12-24",
+     185.55
     ]
    ]
   },
@@ -17425,6 +19674,302 @@
    ]
   },
   {
+   "symbol": "SHOP",
+   "name": "Shopify",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 179.99,
+   "changePct": 0.85,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-23",
+   "latestLabel": "12/23",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-23",
+     "label": "12/23",
+     "note": "同為ADA首批合作企業被提及。未討論其投資方向。",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-23",
+     "label": "12/23",
+     "stance": "mention",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     142.25
+    ],
+    [
+     "2026-09-28",
+     144.01
+    ],
+    [
+     "2026-09-29",
+     148.26
+    ],
+    [
+     "2026-09-30",
+     148.3
+    ],
+    [
+     "2026-10-01",
+     149.09
+    ],
+    [
+     "2026-10-02",
+     151.39
+    ],
+    [
+     "2026-10-05",
+     160.11
+    ],
+    [
+     "2026-10-06",
+     164.44
+    ],
+    [
+     "2026-10-07",
+     166.03
+    ],
+    [
+     "2026-10-08",
+     164.56
+    ],
+    [
+     "2026-10-09",
+     170.85
+    ],
+    [
+     "2026-10-12",
+     179.22
+    ],
+    [
+     "2026-10-13",
+     176.52
+    ],
+    [
+     "2026-10-14",
+     172.5
+    ],
+    [
+     "2026-10-15",
+     178.14
+    ],
+    [
+     "2026-10-16",
+     169.52
+    ],
+    [
+     "2026-10-19",
+     171.06
+    ],
+    [
+     "2026-10-20",
+     173.48
+    ],
+    [
+     "2026-10-21",
+     174.29
+    ],
+    [
+     "2026-10-22",
+     168.81
+    ],
+    [
+     "2026-10-23",
+     168.68
+    ],
+    [
+     "2026-10-26",
+     168.18
+    ],
+    [
+     "2026-10-27",
+     165.81
+    ],
+    [
+     "2026-10-28",
+     168.22
+    ],
+    [
+     "2026-10-29",
+     166.89
+    ],
+    [
+     "2026-10-30",
+     157.49
+    ],
+    [
+     "2026-11-02",
+     156.22
+    ],
+    [
+     "2026-11-03",
+     142.57
+    ],
+    [
+     "2026-11-04",
+     153.03
+    ],
+    [
+     "2026-11-05",
+     143.75
+    ],
+    [
+     "2026-11-06",
+     148.91
+    ],
+    [
+     "2026-11-09",
+     152.06
+    ],
+    [
+     "2026-11-10",
+     146.61
+    ],
+    [
+     "2026-11-11",
+     149.26
+    ],
+    [
+     "2026-11-12",
+     146.78
+    ],
+    [
+     "2026-11-13",
+     147.09
+    ],
+    [
+     "2026-11-16",
+     147.81
+    ],
+    [
+     "2026-11-17",
+     141.9
+    ],
+    [
+     "2026-11-18",
+     139.42
+    ],
+    [
+     "2026-11-19",
+     131.97
+    ],
+    [
+     "2026-11-20",
+     123.72
+    ],
+    [
+     "2026-11-23",
+     134.3
+    ],
+    [
+     "2026-11-24",
+     132.31
+    ],
+    [
+     "2026-11-25",
+     133.4
+    ],
+    [
+     "2026-11-27",
+     141.78
+    ],
+    [
+     "2026-11-30",
+     136.86
+    ],
+    [
+     "2026-12-01",
+     140.88
+    ],
+    [
+     "2026-12-02",
+     142.56
+    ],
+    [
+     "2026-12-03",
+     140.92
+    ],
+    [
+     "2026-12-04",
+     141.67
+    ],
+    [
+     "2026-12-07",
+     147.02
+    ],
+    [
+     "2026-12-08",
+     150.85
+    ],
+    [
+     "2026-12-09",
+     154.08
+    ],
+    [
+     "2026-12-10",
+     146.2
+    ],
+    [
+     "2026-12-11",
+     161.28
+    ],
+    [
+     "2026-12-14",
+     164.23
+    ],
+    [
+     "2026-12-15",
+     168.52
+    ],
+    [
+     "2026-12-16",
+     168.26
+    ],
+    [
+     "2026-12-17",
+     166.63
+    ],
+    [
+     "2026-12-18",
+     165.71
+    ],
+    [
+     "2026-12-21",
+     173.65
+    ],
+    [
+     "2026-12-22",
+     176.01
+    ],
+    [
+     "2026-12-23",
+     178.48
+    ],
+    [
+     "2026-12-24",
+     179.99
+    ]
+   ]
+  },
+  {
    "symbol": "2324",
    "name": "仁寶",
    "market": "tw",
@@ -18019,685 +20564,6 @@
     [
      "2026-12-24",
      448.65
-    ]
-   ]
-  },
-  {
-   "symbol": "ORCL",
-   "name": "甲骨文",
-   "market": "us",
-   "currency": "USD",
-   "sector": "軟體/AI 應用",
-   "close": 120.04,
-   "changePct": 1.8842,
-   "closeDate": "2026-12-24",
-   "consensus7": 0,
-   "consensus14": 0,
-   "score100": 0,
-   "direction": "neutral",
-   "creatorCount": 3,
-   "sameDirectionCount": 0,
-   "mentionCount": 8,
-   "latestDate": "2026-12-22",
-   "latestLabel": "12/22",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "note": "節目提到市場以 CDS 押注 Oracle 等高度依賴 OpenAI 客戶、大量融資公司的債務風險。他認為這已是眾所周知的議題，重點在價格是否已反映，而非明確看空。",
-     "stance": "mention",
-     "strength": "weak"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-22",
-     "label": "12/22",
-     "note": "分析其最大客戶營收成長趨緩、融資需求持續擴大且擔保債務殖利率升至雙位數，股價承壓。屬偏負面的新聞分析，未明示避開或放空。",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "note": "財報後大漲帶來抄底討論，但單季利多未必能延續。她認為長期投資應比較下檔風險與規模保護，不宜只追跌深反彈動能。",
-     "stance": "neutral",
-     "strength": "medium"
-    }
-   ],
-   "history": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
-     "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "stance": "mention",
-     "strength": "weak"
-    },
-    {
-     "creator": "jenny",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "stance": "neutral",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-16",
-     "label": "12/16",
-     "stance": "mention",
-     "strength": "weak"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-17",
-     "label": "12/17",
-     "stance": "neutral",
-     "strength": "weak"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-21",
-     "label": "12/21",
-     "stance": "neutral",
-     "strength": "weak"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-22",
-     "label": "12/22",
-     "stance": "neutral",
-     "strength": "medium"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-25",
-     137.1
-    ],
-    [
-     "2026-09-28",
-     132.6
-    ],
-    [
-     "2026-09-29",
-     137.79
-    ],
-    [
-     "2026-09-30",
-     137.3
-    ],
-    [
-     "2026-10-01",
-     138.07
-    ],
-    [
-     "2026-10-02",
-     142.3
-    ],
-    [
-     "2026-10-05",
-     142.48
-    ],
-    [
-     "2026-10-06",
-     144.77
-    ],
-    [
-     "2026-10-07",
-     143.56
-    ],
-    [
-     "2026-10-08",
-     135.69
-    ],
-    [
-     "2026-10-09",
-     141.4
-    ],
-    [
-     "2026-10-12",
-     137.39
-    ],
-    [
-     "2026-10-13",
-     143.2
-    ],
-    [
-     "2026-10-14",
-     130.55
-    ],
-    [
-     "2026-10-15",
-     134.47
-    ],
-    [
-     "2026-10-16",
-     128.23
-    ],
-    [
-     "2026-10-19",
-     129.59
-    ],
-    [
-     "2026-10-20",
-     131.14
-    ],
-    [
-     "2026-10-21",
-     129.13
-    ],
-    [
-     "2026-10-22",
-     125.54
-    ],
-    [
-     "2026-10-23",
-     126.16
-    ],
-    [
-     "2026-10-26",
-     126.06
-    ],
-    [
-     "2026-10-27",
-     130.53
-    ],
-    [
-     "2026-10-28",
-     144.54
-    ],
-    [
-     "2026-10-29",
-     139.56
-    ],
-    [
-     "2026-10-30",
-     130.67
-    ],
-    [
-     "2026-11-02",
-     119.22
-    ],
-    [
-     "2026-11-03",
-     126.19
-    ],
-    [
-     "2026-11-04",
-     123.73
-    ],
-    [
-     "2026-11-05",
-     115.16
-    ],
-    [
-     "2026-11-06",
-     116.1
-    ],
-    [
-     "2026-11-09",
-     119.79
-    ],
-    [
-     "2026-11-10",
-     117.98
-    ],
-    [
-     "2026-11-11",
-     128.38
-    ],
-    [
-     "2026-11-12",
-     127.11
-    ],
-    [
-     "2026-11-13",
-     125.35
-    ],
-    [
-     "2026-11-16",
-     119.09
-    ],
-    [
-     "2026-11-17",
-     115.0
-    ],
-    [
-     "2026-11-18",
-     113.89
-    ],
-    [
-     "2026-11-19",
-     110.57
-    ],
-    [
-     "2026-11-20",
-     101.19
-    ],
-    [
-     "2026-11-23",
-     113.68
-    ],
-    [
-     "2026-11-24",
-     109.5
-    ],
-    [
-     "2026-11-25",
-     103.88
-    ],
-    [
-     "2026-11-27",
-     107.13
-    ],
-    [
-     "2026-11-30",
-     110.44
-    ],
-    [
-     "2026-12-01",
-     109.23
-    ],
-    [
-     "2026-12-02",
-     107.19
-    ],
-    [
-     "2026-12-03",
-     107.69
-    ],
-    [
-     "2026-12-04",
-     97.52
-    ],
-    [
-     "2026-12-07",
-     94.8
-    ],
-    [
-     "2026-12-08",
-     97.18
-    ],
-    [
-     "2026-12-09",
-     99.35
-    ],
-    [
-     "2026-12-10",
-     96.76
-    ],
-    [
-     "2026-12-11",
-     97.18
-    ],
-    [
-     "2026-12-14",
-     98.6
-    ],
-    [
-     "2026-12-15",
-     108.32
-    ],
-    [
-     "2026-12-16",
-     112.42
-    ],
-    [
-     "2026-12-17",
-     120.01
-    ],
-    [
-     "2026-12-18",
-     120.46
-    ],
-    [
-     "2026-12-21",
-     120.98
-    ],
-    [
-     "2026-12-22",
-     118.06
-    ],
-    [
-     "2026-12-23",
-     117.82
-    ],
-    [
-     "2026-12-24",
-     120.04
-    ]
-   ]
-  },
-  {
-   "symbol": "SNDK",
-   "name": "SanDisk",
-   "market": "us",
-   "currency": "USD",
-   "sector": "記憶體/儲存",
-   "close": 87.46,
-   "changePct": 0.1661,
-   "closeDate": "2026-12-24",
-   "consensus7": 0,
-   "consensus14": 0,
-   "score100": 0,
-   "direction": "neutral",
-   "creatorCount": 2,
-   "sameDirectionCount": 0,
-   "mentionCount": 3,
-   "latestDate": "2026-12-22",
-   "latestLabel": "12/22",
-   "creatorViews": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-22",
-     "label": "12/22",
-     "note": "僅出現在散戶逢低買進比例統計中，未給方向看法。",
-     "stance": "mention",
-     "strength": "weak"
-    },
-    {
-     "creator": "laoyu",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "note": "SanDisk 四小時圖用 AI 找滿足區的例子，未給方向。",
-     "stance": "mention",
-     "strength": "medium"
-    }
-   ],
-   "history": [
-    {
-     "creator": "laoyu",
-     "date": "2026-12-15",
-     "label": "12/15",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-21",
-     "label": "12/21",
-     "stance": "neutral",
-     "strength": "weak"
-    },
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-22",
-     "label": "12/22",
-     "stance": "mention",
-     "strength": "weak"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-25",
-     222.225
-    ],
-    [
-     "2026-09-28",
-     214.1113
-    ],
-    [
-     "2026-09-29",
-     216.22
-    ],
-    [
-     "2026-09-30",
-     217.4863
-    ],
-    [
-     "2026-10-01",
-     223.4612
-    ],
-    [
-     "2026-10-02",
-     214.9987
-    ],
-    [
-     "2026-10-05",
-     213.02
-    ],
-    [
-     "2026-10-06",
-     207.5575
-    ],
-    [
-     "2026-10-07",
-     211.5525
-    ],
-    [
-     "2026-10-08",
-     201.1825
-    ],
-    [
-     "2026-10-09",
-     197.7275
-    ],
-    [
-     "2026-10-12",
-     185.9162
-    ],
-    [
-     "2026-10-13",
-     185.2912
-    ],
-    [
-     "2026-10-14",
-     175.4175
-    ],
-    [
-     "2026-10-15",
-     174.3537
-    ],
-    [
-     "2026-10-16",
-     162.4125
-    ],
-    [
-     "2026-10-19",
-     171.39
-    ],
-    [
-     "2026-10-20",
-     170.6725
-    ],
-    [
-     "2026-10-21",
-     172.2775
-    ],
-    [
-     "2026-10-22",
-     157.6163
-    ],
-    [
-     "2026-10-23",
-     154.7538
-    ],
-    [
-     "2026-10-26",
-     156.9475
-    ],
-    [
-     "2026-10-27",
-     163.105
-    ],
-    [
-     "2026-10-28",
-     175.5963
-    ],
-    [
-     "2026-10-29",
-     166.2563
-    ],
-    [
-     "2026-10-30",
-     143.8613
-    ],
-    [
-     "2026-11-02",
-     134.385
-    ],
-    [
-     "2026-11-03",
-     140.815
-    ],
-    [
-     "2026-11-04",
-     129.675
-    ],
-    [
-     "2026-11-05",
-     100.8037
-    ],
-    [
-     "2026-11-06",
-     104.3825
-    ],
-    [
-     "2026-11-09",
-     110.8138
-    ],
-    [
-     "2026-11-10",
-     107.4987
-    ],
-    [
-     "2026-11-11",
-     122.2113
-    ],
-    [
-     "2026-11-12",
-     117.1825
-    ],
-    [
-     "2026-11-13",
-     110.6263
-    ],
-    [
-     "2026-11-16",
-     101.1387
-    ],
-    [
-     "2026-11-17",
-     99.655
-    ],
-    [
-     "2026-11-18",
-     97.0275
-    ],
-    [
-     "2026-11-19",
-     94.395
-    ],
-    [
-     "2026-11-20",
-     79.24
-    ],
-    [
-     "2026-11-23",
-     87.71
-    ],
-    [
-     "2026-11-24",
-     77.95
-    ],
-    [
-     "2026-11-25",
-     73.61
-    ],
-    [
-     "2026-11-27",
-     85.36
-    ],
-    [
-     "2026-11-30",
-     89.83
-    ],
-    [
-     "2026-12-01",
-     93.87
-    ],
-    [
-     "2026-12-02",
-     90.07
-    ],
-    [
-     "2026-12-03",
-     101.12
-    ],
-    [
-     "2026-12-04",
-     102.46
-    ],
-    [
-     "2026-12-07",
-     90.83
-    ],
-    [
-     "2026-12-08",
-     89.6
-    ],
-    [
-     "2026-12-09",
-     93.42
-    ],
-    [
-     "2026-12-10",
-     85.43
-    ],
-    [
-     "2026-12-11",
-     85.59
-    ],
-    [
-     "2026-12-14",
-     86.2
-    ],
-    [
-     "2026-12-15",
-     82.25
-    ],
-    [
-     "2026-12-16",
-     92.01
-    ],
-    [
-     "2026-12-17",
-     96.55
-    ],
-    [
-     "2026-12-18",
-     92.32
-    ],
-    [
-     "2026-12-21",
-     91.85
-    ],
-    [
-     "2026-12-22",
-     86.34
-    ],
-    [
-     "2026-12-23",
-     87.315
-    ],
-    [
-     "2026-12-24",
-     87.46
     ]
    ]
   },
@@ -22754,6 +24620,627 @@
    ]
   },
   {
+   "symbol": "DELL",
+   "name": "戴爾",
+   "market": "us",
+   "currency": "USD",
+   "sector": "AI 伺服器/組裝",
+   "close": 369.71,
+   "changePct": 2.478,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 2,
+   "sameDirectionCount": 0,
+   "mentionCount": 3,
+   "latestDate": "2026-12-17",
+   "latestLabel": "12/17",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-17",
+     "label": "12/17",
+     "note": "技術面呈下降楔形，波動收斂暗示空方衰減、有利反彈，但未明確表態看多。",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "note": "上週走弱，部分歸因於與新興雲端客戶的關係及輝達新制影響，態度謹慎未給明確方向。",
+     "stance": "neutral",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "bearish",
+     "strength": "weak"
+    },
+    {
+     "creator": "jenny",
+     "date": "2026-12-14",
+     "label": "12/14",
+     "stance": "neutral",
+     "strength": "weak"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-17",
+     "label": "12/17",
+     "stance": "neutral",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     562.89
+    ],
+    [
+     "2026-09-28",
+     543.43
+    ],
+    [
+     "2026-09-29",
+     539.59
+    ],
+    [
+     "2026-09-30",
+     537.95
+    ],
+    [
+     "2026-10-01",
+     541.74
+    ],
+    [
+     "2026-10-02",
+     562.52
+    ],
+    [
+     "2026-10-05",
+     552.29
+    ],
+    [
+     "2026-10-06",
+     574.0
+    ],
+    [
+     "2026-10-07",
+     578.96
+    ],
+    [
+     "2026-10-08",
+     574.55
+    ],
+    [
+     "2026-10-09",
+     586.06
+    ],
+    [
+     "2026-10-12",
+     576.76
+    ],
+    [
+     "2026-10-13",
+     572.47
+    ],
+    [
+     "2026-10-14",
+     507.93
+    ],
+    [
+     "2026-10-15",
+     473.39
+    ],
+    [
+     "2026-10-16",
+     451.71
+    ],
+    [
+     "2026-10-19",
+     455.44
+    ],
+    [
+     "2026-10-20",
+     461.56
+    ],
+    [
+     "2026-10-21",
+     485.88
+    ],
+    [
+     "2026-10-22",
+     452.95
+    ],
+    [
+     "2026-10-23",
+     456.44
+    ],
+    [
+     "2026-10-26",
+     467.09
+    ],
+    [
+     "2026-10-27",
+     501.96
+    ],
+    [
+     "2026-10-28",
+     493.79
+    ],
+    [
+     "2026-10-29",
+     475.51
+    ],
+    [
+     "2026-10-30",
+     424.3
+    ],
+    [
+     "2026-11-02",
+     392.78
+    ],
+    [
+     "2026-11-03",
+     408.4
+    ],
+    [
+     "2026-11-04",
+     372.36
+    ],
+    [
+     "2026-11-05",
+     316.91
+    ],
+    [
+     "2026-11-06",
+     328.53
+    ],
+    [
+     "2026-11-09",
+     346.31
+    ],
+    [
+     "2026-11-10",
+     334.38
+    ],
+    [
+     "2026-11-11",
+     373.68
+    ],
+    [
+     "2026-11-12",
+     371.17
+    ],
+    [
+     "2026-11-13",
+     344.53
+    ],
+    [
+     "2026-11-16",
+     320.55
+    ],
+    [
+     "2026-11-17",
+     322.79
+    ],
+    [
+     "2026-11-18",
+     313.11
+    ],
+    [
+     "2026-11-19",
+     312.54
+    ],
+    [
+     "2026-11-20",
+     278.02
+    ],
+    [
+     "2026-11-23",
+     334.91
+    ],
+    [
+     "2026-11-24",
+     295.28
+    ],
+    [
+     "2026-11-25",
+     297.06
+    ],
+    [
+     "2026-11-27",
+     316.96
+    ],
+    [
+     "2026-11-30",
+     328.4
+    ],
+    [
+     "2026-12-01",
+     353.01
+    ],
+    [
+     "2026-12-02",
+     357.15
+    ],
+    [
+     "2026-12-03",
+     376.18
+    ],
+    [
+     "2026-12-04",
+     355.17
+    ],
+    [
+     "2026-12-07",
+     334.14
+    ],
+    [
+     "2026-12-08",
+     341.99
+    ],
+    [
+     "2026-12-09",
+     354.01
+    ],
+    [
+     "2026-12-10",
+     329.99
+    ],
+    [
+     "2026-12-11",
+     300.8
+    ],
+    [
+     "2026-12-14",
+     298.61
+    ],
+    [
+     "2026-12-15",
+     298.3
+    ],
+    [
+     "2026-12-16",
+     322.7
+    ],
+    [
+     "2026-12-17",
+     349.76
+    ],
+    [
+     "2026-12-18",
+     354.25
+    ],
+    [
+     "2026-12-21",
+     355.68
+    ],
+    [
+     "2026-12-22",
+     348.72
+    ],
+    [
+     "2026-12-23",
+     360.77
+    ],
+    [
+     "2026-12-24",
+     369.71
+    ]
+   ]
+  },
+  {
+   "symbol": "CAT",
+   "name": "卡特彼勒",
+   "market": "us",
+   "currency": "USD",
+   "sector": "電力/散熱",
+   "close": 588.78,
+   "changePct": 0.4059,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 1,
+   "sameDirectionCount": 0,
+   "mentionCount": 2,
+   "latestDate": "2026-12-17",
+   "latestLabel": "12/17",
+   "creatorViews": [
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-17",
+     "label": "12/17",
+     "note": "同列下降楔形型態個股，僅作技術型態舉例，未給方向。",
+     "stance": "neutral",
+     "strength": "weak"
+    }
+   ],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "bearish",
+     "strength": "medium"
+    },
+    {
+     "creator": "yutinghao",
+     "date": "2026-12-17",
+     "label": "12/17",
+     "stance": "neutral",
+     "strength": "weak"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     821.58
+    ],
+    [
+     "2026-09-28",
+     819.95
+    ],
+    [
+     "2026-09-29",
+     826.64
+    ],
+    [
+     "2026-09-30",
+     810.79
+    ],
+    [
+     "2026-10-01",
+     826.35
+    ],
+    [
+     "2026-10-02",
+     845.42
+    ],
+    [
+     "2026-10-05",
+     848.14
+    ],
+    [
+     "2026-10-06",
+     863.44
+    ],
+    [
+     "2026-10-07",
+     813.83
+    ],
+    [
+     "2026-10-08",
+     796.18
+    ],
+    [
+     "2026-10-09",
+     800.47
+    ],
+    [
+     "2026-10-12",
+     799.37
+    ],
+    [
+     "2026-10-13",
+     772.78
+    ],
+    [
+     "2026-10-14",
+     748.98
+    ],
+    [
+     "2026-10-15",
+     735.64
+    ],
+    [
+     "2026-10-16",
+     730.76
+    ],
+    [
+     "2026-10-19",
+     725.79
+    ],
+    [
+     "2026-10-20",
+     725.24
+    ],
+    [
+     "2026-10-21",
+     740.21
+    ],
+    [
+     "2026-10-22",
+     704.05
+    ],
+    [
+     "2026-10-23",
+     687.0
+    ],
+    [
+     "2026-10-26",
+     692.13
+    ],
+    [
+     "2026-10-27",
+     713.31
+    ],
+    [
+     "2026-10-28",
+     713.38
+    ],
+    [
+     "2026-10-29",
+     647.39
+    ],
+    [
+     "2026-10-30",
+     622.75
+    ],
+    [
+     "2026-11-02",
+     613.62
+    ],
+    [
+     "2026-11-03",
+     623.94
+    ],
+    [
+     "2026-11-04",
+     591.3
+    ],
+    [
+     "2026-11-05",
+     553.64
+    ],
+    [
+     "2026-11-06",
+     558.63
+    ],
+    [
+     "2026-11-09",
+     598.88
+    ],
+    [
+     "2026-11-10",
+     584.57
+    ],
+    [
+     "2026-11-11",
+     601.61
+    ],
+    [
+     "2026-11-12",
+     605.28
+    ],
+    [
+     "2026-11-13",
+     600.2
+    ],
+    [
+     "2026-11-16",
+     570.49
+    ],
+    [
+     "2026-11-17",
+     570.79
+    ],
+    [
+     "2026-11-18",
+     558.77
+    ],
+    [
+     "2026-11-19",
+     537.37
+    ],
+    [
+     "2026-11-20",
+     510.45
+    ],
+    [
+     "2026-11-23",
+     547.04
+    ],
+    [
+     "2026-11-24",
+     540.63
+    ],
+    [
+     "2026-11-25",
+     543.69
+    ],
+    [
+     "2026-11-27",
+     561.74
+    ],
+    [
+     "2026-11-30",
+     572.28
+    ],
+    [
+     "2026-12-01",
+     590.01
+    ],
+    [
+     "2026-12-02",
+     586.16
+    ],
+    [
+     "2026-12-03",
+     596.11
+    ],
+    [
+     "2026-12-04",
+     586.44
+    ],
+    [
+     "2026-12-07",
+     563.69
+    ],
+    [
+     "2026-12-08",
+     563.4
+    ],
+    [
+     "2026-12-09",
+     574.87
+    ],
+    [
+     "2026-12-10",
+     530.2
+    ],
+    [
+     "2026-12-11",
+     530.0
+    ],
+    [
+     "2026-12-14",
+     532.2
+    ],
+    [
+     "2026-12-15",
+     528.5
+    ],
+    [
+     "2026-12-16",
+     544.63
+    ],
+    [
+     "2026-12-17",
+     569.64
+    ],
+    [
+     "2026-12-18",
+     571.11
+    ],
+    [
+     "2026-12-21",
+     581.44
+    ],
+    [
+     "2026-12-22",
+     574.32
+    ],
+    [
+     "2026-12-23",
+     586.4
+    ],
+    [
+     "2026-12-24",
+     588.78
+    ]
+   ]
+  },
+  {
    "symbol": "2376",
    "name": "技嘉",
    "market": "tw",
@@ -23707,301 +26194,6 @@
    ]
   },
   {
-   "symbol": "2454",
-   "name": "聯發科",
-   "market": "tw",
-   "currency": "TWD",
-   "sector": "AI 晶片",
-   "close": 3515.0,
-   "changePct": 0.1425,
-   "closeDate": "2026-12-24",
-   "consensus7": 0,
-   "consensus14": 0,
-   "score100": 0,
-   "direction": "neutral",
-   "creatorCount": 1,
-   "sameDirectionCount": 0,
-   "mentionCount": 2,
-   "latestDate": "2026-12-16",
-   "latestLabel": "EP723",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "note": "與台積電及美股大型晶片股一併被提及為自己有參與的大型標的。本集未對其基本面或部位方向多做著墨。",
-     "stance": "mention",
-     "strength": "weak"
-    }
-   ],
-   "history": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-10",
-     "label": "12/10",
-     "stance": "mention",
-     "strength": "medium"
-    },
-    {
-     "creator": "gooaye",
-     "date": "2026-12-16",
-     "label": "EP723",
-     "stance": "mention",
-     "strength": "weak"
-    }
-   ],
-   "priceHistory": [
-    [
-     "2026-09-24",
-     5285.0
-    ],
-    [
-     "2026-09-29",
-     4910.0
-    ],
-    [
-     "2026-09-30",
-     4920.0
-    ],
-    [
-     "2026-10-01",
-     4980.0
-    ],
-    [
-     "2026-10-02",
-     4950.0
-    ],
-    [
-     "2026-10-05",
-     5165.0
-    ],
-    [
-     "2026-10-06",
-     4920.0
-    ],
-    [
-     "2026-10-07",
-     4835.0
-    ],
-    [
-     "2026-10-08",
-     4690.0
-    ],
-    [
-     "2026-10-12",
-     4625.0
-    ],
-    [
-     "2026-10-13",
-     4525.0
-    ],
-    [
-     "2026-10-14",
-     4475.0
-    ],
-    [
-     "2026-10-15",
-     4165.0
-    ],
-    [
-     "2026-10-16",
-     4250.0
-    ],
-    [
-     "2026-10-19",
-     4205.0
-    ],
-    [
-     "2026-10-20",
-     4150.0
-    ],
-    [
-     "2026-10-21",
-     4140.0
-    ],
-    [
-     "2026-10-22",
-     4010.0
-    ],
-    [
-     "2026-10-23",
-     4010.0
-    ],
-    [
-     "2026-10-27",
-     3960.0
-    ],
-    [
-     "2026-10-28",
-     4235.0
-    ],
-    [
-     "2026-10-29",
-     4045.0
-    ],
-    [
-     "2026-10-30",
-     3915.0
-    ],
-    [
-     "2026-11-02",
-     3970.0
-    ],
-    [
-     "2026-11-03",
-     3675.0
-    ],
-    [
-     "2026-11-04",
-     3715.0
-    ],
-    [
-     "2026-11-05",
-     3460.0
-    ],
-    [
-     "2026-11-06",
-     3390.0
-    ],
-    [
-     "2026-11-09",
-     3725.0
-    ],
-    [
-     "2026-11-10",
-     3830.0
-    ],
-    [
-     "2026-11-11",
-     3990.0
-    ],
-    [
-     "2026-11-12",
-     3850.0
-    ],
-    [
-     "2026-11-13",
-     4120.0
-    ],
-    [
-     "2026-11-16",
-     3795.0
-    ],
-    [
-     "2026-11-17",
-     3840.0
-    ],
-    [
-     "2026-11-18",
-     3940.0
-    ],
-    [
-     "2026-11-19",
-     3720.0
-    ],
-    [
-     "2026-11-20",
-     3350.0
-    ],
-    [
-     "2026-11-23",
-     3685.0
-    ],
-    [
-     "2026-11-24",
-     4050.0
-    ],
-    [
-     "2026-11-25",
-     3645.0
-    ],
-    [
-     "2026-11-26",
-     3705.0
-    ],
-    [
-     "2026-11-27",
-     3680.0
-    ],
-    [
-     "2026-11-30",
-     3995.0
-    ],
-    [
-     "2026-12-01",
-     4160.0
-    ],
-    [
-     "2026-12-02",
-     3925.0
-    ],
-    [
-     "2026-12-03",
-     3995.0
-    ],
-    [
-     "2026-12-04",
-     3850.0
-    ],
-    [
-     "2026-12-07",
-     3725.0
-    ],
-    [
-     "2026-12-08",
-     3775.0
-    ],
-    [
-     "2026-12-09",
-     3605.0
-    ],
-    [
-     "2026-12-10",
-     3795.0
-    ],
-    [
-     "2026-12-11",
-     3485.0
-    ],
-    [
-     "2026-12-14",
-     3450.0
-    ],
-    [
-     "2026-12-15",
-     3355.0
-    ],
-    [
-     "2026-12-16",
-     3510.0
-    ],
-    [
-     "2026-12-17",
-     3610.0
-    ],
-    [
-     "2026-12-18",
-     3630.0
-    ],
-    [
-     "2026-12-21",
-     3830.0
-    ],
-    [
-     "2026-12-22",
-     3730.0
-    ],
-    [
-     "2026-12-23",
-     3510.0
-    ],
-    [
-     "2026-12-24",
-     3515.0
-    ]
-   ]
-  },
-  {
    "symbol": "COST",
    "name": "好市多",
    "market": "us",
@@ -24324,20 +26516,12 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 3,
+   "creatorCount": 2,
    "sameDirectionCount": 0,
    "mentionCount": 4,
    "latestDate": "2026-12-15",
    "latestLabel": "12/15",
    "creatorViews": [
-    {
-     "creator": "yutinghao",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "再次被列入可能踩線客戶的猜測名單。節目強調身分未定，投資人情緒先行緊張。",
-     "stance": "mention",
-     "strength": "medium"
-    },
     {
      "creator": "jenny",
      "date": "2026-12-14",
@@ -26438,9 +28622,9 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "傳產/金融/消費",
-   "close": 103.0,
-   "changePct": 0.4878,
-   "closeDate": "2026-12-24",
+   "close": 104,
+   "changePct": 0.97,
+   "closeDate": "2026-12-28",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -26717,6 +28901,10 @@
     [
      "2026-12-24",
      103.0
+    ],
+    [
+     "2026-12-28",
+     104
     ]
    ]
   },
@@ -31405,21 +33593,12 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 0,
    "sameDirectionCount": 0,
    "mentionCount": 1,
    "latestDate": "2026-12-12",
    "latestLabel": "EP722",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "被 Marvell 收購的例子，帶出供應鏈搶貨者變少的問題。",
-     "stance": "mention",
-     "strength": "medium"
-    }
-   ],
+   "creatorViews": [],
    "history": [
     {
      "creator": "gooaye",
@@ -31689,6 +33868,293 @@
    ]
   },
   {
+   "symbol": "VT",
+   "name": "Vanguard 全球股票 ETF",
+   "market": "us",
+   "currency": "USD",
+   "sector": "ETF/指數",
+   "close": 150.92,
+   "changePct": 0.6872,
+   "closeDate": "2026-12-24",
+   "consensus7": 0,
+   "consensus14": 0,
+   "score100": 0,
+   "direction": "neutral",
+   "creatorCount": 0,
+   "sameDirectionCount": 0,
+   "mentionCount": 1,
+   "latestDate": "2026-12-12",
+   "latestLabel": "EP722",
+   "creatorViews": [],
+   "history": [
+    {
+     "creator": "gooaye",
+     "date": "2026-12-12",
+     "label": "EP722",
+     "stance": "bullish",
+     "strength": "strong"
+    }
+   ],
+   "priceHistory": [
+    [
+     "2026-09-25",
+     160.03
+    ],
+    [
+     "2026-09-28",
+     158.81
+    ],
+    [
+     "2026-09-29",
+     158.45
+    ],
+    [
+     "2026-09-30",
+     157.85
+    ],
+    [
+     "2026-10-01",
+     157.8
+    ],
+    [
+     "2026-10-02",
+     159.13
+    ],
+    [
+     "2026-10-05",
+     160.11
+    ],
+    [
+     "2026-10-06",
+     160.7
+    ],
+    [
+     "2026-10-07",
+     159.64
+    ],
+    [
+     "2026-10-08",
+     158.73
+    ],
+    [
+     "2026-10-09",
+     159.83
+    ],
+    [
+     "2026-10-12",
+     159.5
+    ],
+    [
+     "2026-10-13",
+     159.76
+    ],
+    [
+     "2026-10-14",
+     157.67
+    ],
+    [
+     "2026-10-15",
+     158.31
+    ],
+    [
+     "2026-10-16",
+     156.82
+    ],
+    [
+     "2026-10-19",
+     157.11
+    ],
+    [
+     "2026-10-20",
+     157.8
+    ],
+    [
+     "2026-10-21",
+     158.59
+    ],
+    [
+     "2026-10-22",
+     156.52
+    ],
+    [
+     "2026-10-23",
+     155.9
+    ],
+    [
+     "2026-10-26",
+     156.64
+    ],
+    [
+     "2026-10-27",
+     157.69
+    ],
+    [
+     "2026-10-28",
+     158.29
+    ],
+    [
+     "2026-10-29",
+     157.97
+    ],
+    [
+     "2026-10-30",
+     155.33
+    ],
+    [
+     "2026-11-02",
+     155.11
+    ],
+    [
+     "2026-11-03",
+     155.16
+    ],
+    [
+     "2026-11-04",
+     157.81
+    ],
+    [
+     "2026-11-05",
+     151.38
+    ],
+    [
+     "2026-11-06",
+     151.73
+    ],
+    [
+     "2026-11-09",
+     155.68
+    ],
+    [
+     "2026-11-10",
+     154.94
+    ],
+    [
+     "2026-11-11",
+     156.71
+    ],
+    [
+     "2026-11-12",
+     155.75
+    ],
+    [
+     "2026-11-13",
+     155.3
+    ],
+    [
+     "2026-11-16",
+     152.36
+    ],
+    [
+     "2026-11-17",
+     150.65
+    ],
+    [
+     "2026-11-18",
+     149.93
+    ],
+    [
+     "2026-11-19",
+     147.17
+    ],
+    [
+     "2026-11-20",
+     142.08
+    ],
+    [
+     "2026-11-23",
+     148.21
+    ],
+    [
+     "2026-11-24",
+     147.56
+    ],
+    [
+     "2026-11-25",
+     147.54
+    ],
+    [
+     "2026-11-27",
+     150.18
+    ],
+    [
+     "2026-11-30",
+     150.92
+    ],
+    [
+     "2026-12-01",
+     152.25
+    ],
+    [
+     "2026-12-02",
+     152.45
+    ],
+    [
+     "2026-12-03",
+     152.7
+    ],
+    [
+     "2026-12-04",
+     150.86
+    ],
+    [
+     "2026-12-07",
+     149.58
+    ],
+    [
+     "2026-12-08",
+     150.14
+    ],
+    [
+     "2026-12-09",
+     150.5
+    ],
+    [
+     "2026-12-10",
+     146.0
+    ],
+    [
+     "2026-12-11",
+     146.11
+    ],
+    [
+     "2026-12-14",
+     144.65
+    ],
+    [
+     "2026-12-15",
+     142.91
+    ],
+    [
+     "2026-12-16",
+     144.14
+    ],
+    [
+     "2026-12-17",
+     148.04
+    ],
+    [
+     "2026-12-18",
+     148.24
+    ],
+    [
+     "2026-12-21",
+     149.3
+    ],
+    [
+     "2026-12-22",
+     148.8
+    ],
+    [
+     "2026-12-23",
+     149.89
+    ],
+    [
+     "2026-12-24",
+     150.92
+    ]
+   ]
+  },
+  {
    "symbol": "2383",
    "name": "台光電",
    "market": "tw",
@@ -31701,21 +34167,12 @@
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 0,
    "sameDirectionCount": 0,
    "mentionCount": 1,
    "latestDate": "2026-12-12",
    "latestLabel": "EP722",
-   "creatorViews": [
-    {
-     "creator": "gooaye",
-     "date": "2026-12-12",
-     "label": "EP722",
-     "note": "聽眾自述買台光電一週漲三成又吐回，他提醒別題材與軌行兩頭追，季線壓力要尊重。",
-     "stance": "neutral",
-     "strength": "medium"
-    }
-   ],
+   "creatorViews": [],
    "history": [
     {
      "creator": "gooaye",
@@ -31973,282 +34430,296 @@
    ]
   },
   {
-   "symbol": "006208",
-   "name": "富邦台50",
-   "market": "tw",
-   "currency": "TWD",
-   "sector": "ETF/指數",
-   "close": 200.95,
-   "changePct": 2.4471,
+   "symbol": "ADBE",
+   "name": "Adobe",
+   "market": "us",
+   "currency": "USD",
+   "sector": "軟體/AI 應用",
+   "close": 209.3,
+   "changePct": 2.0677,
    "closeDate": "2026-12-24",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
    "direction": "neutral",
-   "creatorCount": 1,
+   "creatorCount": 0,
    "sameDirectionCount": 0,
-   "mentionCount": 1,
+   "mentionCount": 2,
    "latestDate": "2026-12-11",
    "latestLabel": "12/11",
-   "creatorViews": [
-    {
-     "creator": "jenny",
-     "date": "2026-12-11",
-     "label": "12/11",
-     "note": "同列核心指數ETF選項，搭配現金保留彈性。長期年化報酬雖不如飆股，但勝過現金與債券。",
-     "stance": "neutral",
-     "strength": "medium"
-    }
-   ],
+   "creatorViews": [],
    "history": [
     {
+     "creator": "laoyu",
+     "date": "2026-12-01",
+     "label": "12/01",
+     "stance": "mention",
+     "strength": "medium"
+    },
+    {
      "creator": "jenny",
      "date": "2026-12-11",
      "label": "12/11",
-     "stance": "neutral",
+     "stance": "bearish",
      "strength": "medium"
     }
    ],
    "priceHistory": [
     [
+     "2026-09-25",
+     235.47
+    ],
+    [
+     "2026-09-28",
+     231.01
+    ],
+    [
      "2026-09-29",
-     255.2
+     233.17
     ],
     [
      "2026-09-30",
-     256.3
+     239.94
     ],
     [
      "2026-10-01",
-     258.25
+     241.28
     ],
     [
      "2026-10-02",
-     258.3
+     237.69
     ],
     [
      "2026-10-05",
-     265.35
+     238.79
     ],
     [
      "2026-10-06",
-     265.9
+     238.12
     ],
     [
      "2026-10-07",
-     265.6
+     232.77
     ],
     [
      "2026-10-08",
-     263.4
+     241.05
+    ],
+    [
+     "2026-10-09",
+     242.27
     ],
     [
      "2026-10-12",
-     263.15
+     238.14
     ],
     [
      "2026-10-13",
-     257.85
+     236.28
     ],
     [
      "2026-10-14",
-     258.7
+     240.68
     ],
     [
      "2026-10-15",
-     250.1
+     251.67
     ],
     [
      "2026-10-16",
-     250.35
+     245.2
     ],
     [
      "2026-10-19",
-     247.9
+     247.09
     ],
     [
      "2026-10-20",
-     245.3
+     256.73
     ],
     [
      "2026-10-21",
-     247.6
+     255.06
     ],
     [
      "2026-10-22",
-     244.85
+     270.55
     ],
     [
      "2026-10-23",
-     244.85
+     263.82
+    ],
+    [
+     "2026-10-26",
+     258.62
     ],
     [
      "2026-10-27",
-     244.6
+     248.36
     ],
     [
      "2026-10-28",
-     249.05
+     249.76
     ],
     [
      "2026-10-29",
-     245.75
+     248.12
     ],
     [
      "2026-10-30",
-     240.75
+     250.23
     ],
     [
      "2026-11-02",
-     238.65
+     251.47
     ],
     [
      "2026-11-03",
-     230.55
+     246.14
     ],
     [
      "2026-11-04",
-     228.55
+     248.48
     ],
     [
      "2026-11-05",
-     222.55
+     246.44
     ],
     [
      "2026-11-06",
-     210.1
+     239.3
     ],
     [
      "2026-11-09",
-     223.6
+     237.32
     ],
     [
      "2026-11-10",
-     228.9
+     236.7
     ],
     [
      "2026-11-11",
-     236.6
+     237.6
     ],
     [
      "2026-11-12",
-     231.95
+     238.54
     ],
     [
      "2026-11-13",
-     235.05
+     243.08
     ],
     [
      "2026-11-16",
-     220.85
+     246.0
     ],
     [
      "2026-11-17",
-     211.9
+     235.55
     ],
     [
      "2026-11-18",
-     212.0
+     226.2
     ],
     [
      "2026-11-19",
-     202.65
+     221.68
     ],
     [
      "2026-11-20",
-     189.8
+     217.71
     ],
     [
      "2026-11-23",
-     195.55
+     223.98
     ],
     [
      "2026-11-24",
-     215.1
+     232.08
     ],
     [
      "2026-11-25",
-     203.15
-    ],
-    [
-     "2026-11-26",
-     208.75
+     232.83
     ],
     [
      "2026-11-27",
-     208.0
+     234.79
     ],
     [
      "2026-11-30",
-     217.35
+     226.43
     ],
     [
      "2026-12-01",
-     220.3
+     223.14
     ],
     [
      "2026-12-02",
-     219.5
+     222.81
     ],
     [
      "2026-12-03",
-     223.25
+     217.81
     ],
     [
      "2026-12-04",
-     217.3
+     218.6
     ],
     [
      "2026-12-07",
-     206.3
+     214.91
     ],
     [
      "2026-12-08",
-     205.8
+     220.58
     ],
     [
      "2026-12-09",
-     203.1
+     208.1
     ],
     [
      "2026-12-10",
-     205.65
+     204.02
     ],
     [
      "2026-12-11",
-     193.7
+     207.89
     ],
     [
      "2026-12-14",
-     195.95
+     204.93
     ],
     [
      "2026-12-15",
-     191.4
+     198.12
     ],
     [
      "2026-12-16",
-     194.25
+     201.28
     ],
     [
      "2026-12-17",
-     202.15
+     202.45
     ],
     [
      "2026-12-18",
-     202.55
+     205.09
+    ],
+    [
+     "2026-12-21",
+     202.61
     ],
     [
      "2026-12-22",
-     203.55
+     205.89
     ],
     [
      "2026-12-23",
-     196.15
+     205.06
     ],
     [
      "2026-12-24",
-     200.95
+     209.3
     ]
    ]
   },
@@ -32533,9 +35004,9 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 688.0,
+   "close": 688,
    "changePct": 1.9259,
-   "closeDate": "2026-12-24",
+   "closeDate": "2026-12-28",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -32799,6 +35270,10 @@
     [
      "2026-12-24",
      688.0
+    ],
+    [
+     "2026-12-28",
+     688
     ]
    ]
   },
@@ -35056,9 +37531,9 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "其他",
-   "close": 323.0,
-   "changePct": 1.2539,
-   "closeDate": "2026-12-24",
+   "close": 319.5,
+   "changePct": -1.08,
+   "closeDate": "2026-12-28",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -35322,6 +37797,10 @@
     [
      "2026-12-24",
      323.0
+    ],
+    [
+     "2026-12-28",
+     319.5
     ]
    ]
   },
@@ -37268,9 +39747,9 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "其他",
-   "close": 159.5,
-   "changePct": 5.2805,
-   "closeDate": "2026-12-24",
+   "close": 150.5,
+   "changePct": -5.64,
+   "closeDate": "2026-12-28",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -37534,6 +40013,10 @@
     [
      "2026-12-24",
      159.5
+    ],
+    [
+     "2026-12-28",
+     150.5
     ]
    ]
   }
