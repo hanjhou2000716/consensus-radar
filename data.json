@@ -6,7 +6,7 @@
   "priceDate": "2026-12-29",
   "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要、老余的金融筆記 YouTube 公開章節），股價為公開市場收盤資料",
   "disclaimer": "本頁為公開資訊整理，非投資建議。",
-  "pricesUpdatedAt": "2026-12-29T11:41:02+08:00"
+  "pricesUpdatedAt": "2026-12-29T22:56:08+08:00"
  },
  "overview": {
   "asOf": "2026-12-29",
@@ -613,9 +613,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 晶片",
-   "close": 404.12,
-   "changePct": 1.4408,
-   "closeDate": "2026-12-28",
+   "close": 403.09,
+   "changePct": -0.2549,
+   "closeDate": "2026-12-29",
    "consensus7": 1.15,
    "consensus14": 1.7,
    "score100": 69,
@@ -1024,6 +1024,10 @@
     [
      "2026-12-28",
      404.12
+    ],
+    [
+     "2026-12-29",
+     403.09
     ]
    ]
   },
@@ -1033,9 +1037,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 274.04,
-   "changePct": -0.062,
-   "closeDate": "2026-12-28",
+   "close": 273.78,
+   "changePct": -0.0949,
+   "closeDate": "2026-12-29",
    "consensus7": 0.54,
    "consensus14": 1.18,
    "score100": 53,
@@ -1388,6 +1392,10 @@
     [
      "2026-12-28",
      274.04
+    ],
+    [
+     "2026-12-29",
+     273.78
     ]
    ]
   },
@@ -1397,9 +1405,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 259.28,
-   "changePct": -0.1387,
-   "closeDate": "2026-12-28",
+   "close": 262.711,
+   "changePct": 1.3233,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.82,
    "score100": 39,
@@ -1702,6 +1710,10 @@
     [
      "2026-12-28",
      259.28
+    ],
+    [
+     "2026-12-29",
+     262.7114
     ]
    ]
   },
@@ -1711,9 +1723,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 500.11,
-   "changePct": -0.1677,
-   "closeDate": "2026-12-28",
+   "close": 504.925,
+   "changePct": 0.9628,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.82,
    "score100": 39,
@@ -2016,6 +2028,10 @@
     [
      "2026-12-28",
      500.11
+    ],
+    [
+     "2026-12-29",
+     504.925
     ]
    ]
   },
@@ -2025,9 +2041,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 393.82,
-   "changePct": -0.781,
-   "closeDate": "2026-12-28",
+   "close": 396.81,
+   "changePct": 0.7592,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.73,
    "score100": 35,
@@ -2337,6 +2353,10 @@
     [
      "2026-12-28",
      393.82
+    ],
+    [
+     "2026-12-29",
+     396.8099
     ]
    ]
   },
@@ -2346,9 +2366,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "半導體製造/設備",
-   "close": 141.76,
-   "changePct": 2.2799,
-   "closeDate": "2026-12-28",
+   "close": 139.745,
+   "changePct": -1.4214,
+   "closeDate": "2026-12-29",
    "consensus7": -0.55,
    "consensus14": -0.7,
    "score100": -34,
@@ -2651,6 +2671,10 @@
     [
      "2026-12-28",
      141.76
+    ],
+    [
+     "2026-12-29",
+     139.745
     ]
    ]
   },
@@ -2660,9 +2684,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "半導體製造/設備",
-   "close": 185.93,
-   "changePct": 3.8425,
-   "closeDate": "2026-12-28",
+   "close": 183.87,
+   "changePct": -1.1079,
+   "closeDate": "2026-12-29",
    "consensus7": -0.55,
    "consensus14": -0.7,
    "score100": -34,
@@ -2950,6 +2974,10 @@
     [
      "2026-12-28",
      185.93
+    ],
+    [
+     "2026-12-29",
+     183.87
     ]
    ]
   },
@@ -2959,9 +2987,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "半導體製造/設備",
-   "close": 303.99,
-   "changePct": 2.1746,
-   "closeDate": "2026-12-28",
+   "close": 301.268,
+   "changePct": -0.8954,
+   "closeDate": "2026-12-29",
    "consensus7": -0.55,
    "consensus14": -0.7,
    "score100": -34,
@@ -3249,6 +3277,10 @@
     [
      "2026-12-28",
      303.99
+    ],
+    [
+     "2026-12-29",
+     301.2681
     ]
    ]
   },
@@ -3258,9 +3290,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 278.42,
-   "changePct": -0.4292,
-   "closeDate": "2026-12-28",
+   "close": 278.44,
+   "changePct": 0.0072,
+   "closeDate": "2026-12-29",
    "consensus7": -0.55,
    "consensus14": -0.55,
    "score100": -27,
@@ -3541,6 +3573,10 @@
     [
      "2026-12-28",
      278.42
+    ],
+    [
+     "2026-12-29",
+     278.44
     ]
    ]
   },
@@ -3550,9 +3586,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 420.43,
-   "changePct": -1.2449,
-   "closeDate": "2026-12-28",
+   "close": 419.07,
+   "changePct": -0.3235,
+   "closeDate": "2026-12-29",
    "consensus7": -0.55,
    "consensus14": -0.55,
    "score100": -27,
@@ -3833,6 +3869,10 @@
     [
      "2026-12-28",
      420.43
+    ],
+    [
+     "2026-12-29",
+     419.07
     ]
    ]
   },
@@ -3842,9 +3882,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 290.16,
-   "changePct": -0.9389,
-   "closeDate": "2026-12-28",
+   "close": 287.925,
+   "changePct": -0.7703,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.5,
    "score100": 24,
@@ -4232,6 +4272,10 @@
     [
      "2026-12-28",
      290.16
+    ],
+    [
+     "2026-12-29",
+     287.925
     ]
    ]
   },
@@ -4241,8 +4285,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "半導體製造/設備",
-   "close": 242.0,
-   "changePct": 1.8947,
+   "close": 242.5,
+   "changePct": 2.1053,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": -0.5,
@@ -4523,7 +4567,7 @@
     ],
     [
      "2026-12-29",
-     242.0
+     242.5
     ]
    ]
   },
@@ -4533,9 +4577,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 289.85,
-   "changePct": 0.1486,
-   "closeDate": "2026-12-28",
+   "close": 293.51,
+   "changePct": 1.2627,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.49,
    "score100": 24,
@@ -4838,6 +4882,10 @@
     [
      "2026-12-28",
      289.85
+    ],
+    [
+     "2026-12-29",
+     293.51
     ]
    ]
   },
@@ -4847,9 +4895,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 202.79,
-   "changePct": 0.3216,
-   "closeDate": "2026-12-28",
+   "close": 205.93,
+   "changePct": 1.5484,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.49,
    "score100": 24,
@@ -5145,6 +5193,10 @@
     [
      "2026-12-28",
      202.79
+    ],
+    [
+     "2026-12-29",
+     205.93
     ]
    ]
   },
@@ -5154,9 +5206,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 132.2,
-   "changePct": -0.7731,
-   "closeDate": "2026-12-28",
+   "close": 133.885,
+   "changePct": 1.2746,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.45,
    "score100": 22,
@@ -5459,6 +5511,10 @@
     [
      "2026-12-28",
      132.2
+    ],
+    [
+     "2026-12-29",
+     133.885
     ]
    ]
   },
@@ -5468,9 +5524,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 463.73,
-   "changePct": -0.6215,
-   "closeDate": "2026-12-28",
+   "close": 461.69,
+   "changePct": -0.4399,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.38,
    "score100": 19,
@@ -5844,6 +5900,10 @@
     [
      "2026-12-28",
      463.73
+    ],
+    [
+     "2026-12-29",
+     461.69
     ]
    ]
   },
@@ -5853,9 +5913,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 206.82,
-   "changePct": -0.6437,
-   "closeDate": "2026-12-28",
+   "close": 207.37,
+   "changePct": 0.2659,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.37,
    "score100": 18,
@@ -6151,6 +6211,10 @@
     [
      "2026-12-28",
      206.82
+    ],
+    [
+     "2026-12-29",
+     207.37
     ]
    ]
   },
@@ -6160,9 +6224,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 42.09,
-   "changePct": 1.2753,
-   "closeDate": "2026-12-28",
+   "close": 43.86,
+   "changePct": 4.2053,
+   "closeDate": "2026-12-29",
    "consensus7": -0.37,
    "consensus14": -0.37,
    "score100": -18,
@@ -6443,6 +6507,10 @@
     [
      "2026-12-28",
      42.09
+    ],
+    [
+     "2026-12-29",
+     43.86
     ]
    ]
   },
@@ -6452,9 +6520,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 3.51,
-   "changePct": 19.3878,
-   "closeDate": "2026-12-28",
+   "close": 4.36,
+   "changePct": 24.2165,
+   "closeDate": "2026-12-29",
    "consensus7": -0.37,
    "consensus14": -0.37,
    "score100": -18,
@@ -6735,6 +6803,10 @@
     [
      "2026-12-28",
      3.51
+    ],
+    [
+     "2026-12-29",
+     4.36
     ]
    ]
   },
@@ -6744,9 +6816,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 230.97,
-   "changePct": 0.2169,
-   "closeDate": "2026-12-28",
+   "close": 235.95,
+   "changePct": 2.1561,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.37,
    "score100": 18,
@@ -7027,6 +7099,10 @@
     [
      "2026-12-28",
      230.97
+    ],
+    [
+     "2026-12-29",
+     235.95
     ]
    ]
   },
@@ -7036,9 +7112,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 499.06,
-   "changePct": -1.3033,
-   "closeDate": "2026-12-28",
+   "close": 492.49,
+   "changePct": -1.3165,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.37,
    "score100": 18,
@@ -7319,6 +7395,10 @@
     [
      "2026-12-28",
      499.06
+    ],
+    [
+     "2026-12-29",
+     492.49
     ]
    ]
   },
@@ -7328,9 +7408,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "光通訊",
-   "close": 45.38,
-   "changePct": 1.2269,
-   "closeDate": "2026-12-28",
+   "close": 44.939,
+   "changePct": -0.9718,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.3,
    "score100": 15,
@@ -7611,6 +7691,10 @@
     [
      "2026-12-28",
      45.38
+    ],
+    [
+     "2026-12-29",
+     44.9386
     ]
    ]
   },
@@ -7620,8 +7704,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "ETF/指數",
-   "close": 91.1,
-   "changePct": 2.5324,
+   "close": 90.8,
+   "changePct": 2.1947,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.28,
@@ -7945,7 +8029,7 @@
     ],
     [
      "2026-12-29",
-     91.1
+     90.8
     ]
    ]
   },
@@ -7955,9 +8039,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 385.83,
-   "changePct": -1.9542,
-   "closeDate": "2026-12-28",
+   "close": 387.595,
+   "changePct": 0.4575,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.27,
    "score100": 13,
@@ -8296,6 +8380,10 @@
     [
      "2026-12-28",
      385.83
+    ],
+    [
+     "2026-12-29",
+     387.595
     ]
    ]
   },
@@ -8305,9 +8393,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "記憶體/儲存",
-   "close": 606.51,
-   "changePct": 0.9118,
-   "closeDate": "2026-12-28",
+   "close": 605.443,
+   "changePct": -0.1759,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": -0.27,
    "score100": -13,
@@ -8610,6 +8698,10 @@
     [
      "2026-12-28",
      606.51
+    ],
+    [
+     "2026-12-29",
+     605.4432
     ]
    ]
   },
@@ -8619,9 +8711,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "記憶體/儲存",
-   "close": 358.47,
-   "changePct": -0.3613,
-   "closeDate": "2026-12-28",
+   "close": 356.48,
+   "changePct": -0.5551,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": -0.27,
    "score100": -13,
@@ -8917,6 +9009,10 @@
     [
      "2026-12-28",
      358.47
+    ],
+    [
+     "2026-12-29",
+     356.48
     ]
    ]
   },
@@ -8926,9 +9022,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "資安",
-   "close": 186.31,
-   "changePct": 0.4042,
-   "closeDate": "2026-12-28",
+   "close": 187.65,
+   "changePct": 0.7192,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.27,
    "score100": 13,
@@ -9209,6 +9305,10 @@
     [
      "2026-12-28",
      186.31
+    ],
+    [
+     "2026-12-29",
+     187.65
     ]
    ]
   },
@@ -9218,9 +9318,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 729.11,
-   "changePct": -1.0558,
-   "closeDate": "2026-12-28",
+   "close": 725.37,
+   "changePct": -0.513,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.18,
    "score100": 9,
@@ -9566,6 +9666,10 @@
     [
      "2026-12-28",
      729.11
+    ],
+    [
+     "2026-12-29",
+     725.37
     ]
    ]
   },
@@ -9575,8 +9679,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "傳產/金融/消費",
-   "close": 171.5,
-   "changePct": 1.4793,
+   "close": 172.0,
+   "changePct": 1.7751,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": -0.17,
@@ -9857,7 +9961,7 @@
     ],
     [
      "2026-12-29",
-     171.5
+     172.0
     ]
    ]
   },
@@ -9867,9 +9971,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 晶片",
-   "close": 484.13,
-   "changePct": 0.6298,
-   "closeDate": "2026-12-28",
+   "close": 478.605,
+   "changePct": -1.1412,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.14,
    "score100": 7,
@@ -10257,6 +10361,10 @@
     [
      "2026-12-28",
      484.13
+    ],
+    [
+     "2026-12-29",
+     478.605
     ]
    ]
   },
@@ -10266,9 +10374,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "記憶體/儲存",
-   "close": 746.26,
-   "changePct": -1.8324,
-   "closeDate": "2026-12-28",
+   "close": 729.17,
+   "changePct": -2.2901,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": -0.14,
    "score100": -7,
@@ -10655,6 +10763,10 @@
     [
      "2026-12-28",
      746.26
+    ],
+    [
+     "2026-12-29",
+     729.1701
     ]
    ]
   },
@@ -10664,9 +10776,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "半導體製造/設備",
-   "close": 1402.11,
-   "changePct": 4.2818,
-   "closeDate": "2026-12-28",
+   "close": 1382.81,
+   "changePct": -1.3765,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": -0.09,
    "score100": -4,
@@ -10998,6 +11110,10 @@
     [
      "2026-12-28",
      1402.11
+    ],
+    [
+     "2026-12-29",
+     1382.8101
     ]
    ]
   },
@@ -11007,9 +11123,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 晶片",
-   "close": 141.85,
-   "changePct": 0.0141,
-   "closeDate": "2026-12-28",
+   "close": 141.15,
+   "changePct": -0.4935,
+   "closeDate": "2026-12-29",
    "consensus7": -0.17,
    "consensus14": -0.08,
    "score100": -4,
@@ -11523,6 +11639,10 @@
     [
      "2026-12-28",
      141.85
+    ],
+    [
+     "2026-12-29",
+     141.15
     ]
    ]
   },
@@ -11532,9 +11652,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 343.76,
-   "changePct": -0.5526,
-   "closeDate": "2026-12-28",
+   "close": 343.83,
+   "changePct": 0.0204,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.08,
    "score100": 4,
@@ -11901,6 +12021,10 @@
     [
      "2026-12-28",
      343.76
+    ],
+    [
+     "2026-12-29",
+     343.83
     ]
    ]
   },
@@ -11910,9 +12034,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 154.47,
-   "changePct": -0.4383,
-   "closeDate": "2026-12-28",
+   "close": 153.645,
+   "changePct": -0.5341,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0.05,
    "score100": 2,
@@ -12229,6 +12353,10 @@
     [
      "2026-12-28",
      154.47
+    ],
+    [
+     "2026-12-29",
+     153.645
     ]
    ]
   },
@@ -12238,9 +12366,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 738.58,
-   "changePct": -0.2229,
-   "closeDate": "2026-12-28",
+   "close": 737.763,
+   "changePct": -0.1106,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -12535,6 +12663,10 @@
     [
      "2026-12-28",
      738.58
+    ],
+    [
+     "2026-12-29",
+     737.7631
     ]
    ]
   },
@@ -12544,9 +12676,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 678.67,
-   "changePct": -0.3187,
-   "closeDate": "2026-12-28",
+   "close": 677.42,
+   "changePct": -0.1842,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -12834,6 +12966,10 @@
     [
      "2026-12-28",
      678.67
+    ],
+    [
+     "2026-12-29",
+     677.42
     ]
    ]
   },
@@ -12843,8 +12979,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "半導體製造/設備",
-   "close": 2145.0,
-   "changePct": 1.1792,
+   "close": 2140.0,
+   "changePct": 0.9434,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -13231,7 +13367,7 @@
     ],
     [
      "2026-12-29",
-     2145.0
+     2140.0
     ]
    ]
   },
@@ -13241,8 +13377,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "傳產/金融/消費",
-   "close": 106.5,
-   "changePct": -3.1818,
+   "close": 110.0,
+   "changePct": 0.0,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -13523,7 +13659,7 @@
     ],
     [
      "2026-12-29",
-     106.5
+     110.0
     ]
    ]
   },
@@ -13533,8 +13669,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "電力/散熱",
-   "close": 58.6,
-   "changePct": 0.3425,
+   "close": 58.9,
+   "changePct": 0.8562,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -13815,7 +13951,7 @@
     ],
     [
      "2026-12-29",
-     58.6
+     58.9
     ]
    ]
   },
@@ -13825,8 +13961,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 晶片",
-   "close": 3695.0,
-   "changePct": 6.3309,
+   "close": 3675.0,
+   "changePct": 5.7554,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -14129,7 +14265,7 @@
     ],
     [
      "2026-12-29",
-     3695.0
+     3675.0
     ]
    ]
   },
@@ -14139,8 +14275,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "ETF/指數",
-   "close": 205.35,
-   "changePct": 2.1896,
+   "close": 204.3,
+   "changePct": 2.2011,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -14423,8 +14559,12 @@
      200.95
     ],
     [
+     "2026-12-28",
+     199.9
+    ],
+    [
      "2026-12-29",
-     205.35
+     204.3
     ]
    ]
   },
@@ -14434,9 +14574,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 117.71,
-   "changePct": -1.941,
-   "closeDate": "2026-12-28",
+   "close": 116.83,
+   "changePct": -0.7476,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -14789,6 +14929,10 @@
     [
      "2026-12-28",
      117.71
+    ],
+    [
+     "2026-12-29",
+     116.83
     ]
    ]
   },
@@ -14798,9 +14942,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "記憶體/儲存",
-   "close": 87.7,
-   "changePct": 0.2744,
-   "closeDate": "2026-12-28",
+   "close": 86.11,
+   "changePct": -1.813,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -15102,6 +15246,10 @@
     [
      "2026-12-28",
      87.7
+    ],
+    [
+     "2026-12-29",
+     86.11
     ]
    ]
   },
@@ -15111,9 +15259,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 156.03,
-   "changePct": -0.4085,
-   "closeDate": "2026-12-28",
+   "close": 156.0,
+   "changePct": -0.0192,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -15394,6 +15542,10 @@
     [
      "2026-12-28",
      156.03
+    ],
+    [
+     "2026-12-29",
+     156.0
     ]
    ]
   },
@@ -15403,9 +15555,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 234.82,
-   "changePct": -6.394,
-   "closeDate": "2026-12-28",
+   "close": 243.72,
+   "changePct": 3.7901,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -15686,6 +15838,10 @@
     [
      "2026-12-28",
      234.82
+    ],
+    [
+     "2026-12-29",
+     243.72
     ]
    ]
   },
@@ -15695,9 +15851,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 365.38,
-   "changePct": -0.2076,
-   "closeDate": "2026-12-28",
+   "close": 369.115,
+   "changePct": 1.0222,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -15978,6 +16134,10 @@
     [
      "2026-12-28",
      365.38
+    ],
+    [
+     "2026-12-29",
+     369.115
     ]
    ]
   },
@@ -15987,9 +16147,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 253.96,
-   "changePct": 0.4549,
-   "closeDate": "2026-12-28",
+   "close": 257.305,
+   "changePct": 1.3171,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -16270,6 +16430,10 @@
     [
      "2026-12-28",
      253.96
+    ],
+    [
+     "2026-12-29",
+     257.305
     ]
    ]
   },
@@ -16279,9 +16443,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "電力/散熱",
-   "close": 187.58,
-   "changePct": 1.094,
-   "closeDate": "2026-12-28",
+   "close": 185.62,
+   "changePct": -1.0449,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -16569,6 +16733,10 @@
     [
      "2026-12-28",
      187.58
+    ],
+    [
+     "2026-12-29",
+     185.62
     ]
    ]
   },
@@ -16578,9 +16746,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 晶片",
-   "close": 161.91,
-   "changePct": 0.8094,
-   "closeDate": "2026-12-28",
+   "close": 159.585,
+   "changePct": -1.436,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -16868,6 +17036,10 @@
     [
      "2026-12-28",
      161.91
+    ],
+    [
+     "2026-12-29",
+     159.585
     ]
    ]
   },
@@ -16877,9 +17049,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 93.86,
-   "changePct": -1.3765,
-   "closeDate": "2026-12-28",
+   "close": 94.8,
+   "changePct": 1.0015,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -17167,6 +17339,10 @@
     [
      "2026-12-28",
      93.86
+    ],
+    [
+     "2026-12-29",
+     94.7999
     ]
    ]
   },
@@ -17176,9 +17352,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 晶片",
-   "close": 58.44,
-   "changePct": 2.4006,
-   "closeDate": "2026-12-28",
+   "close": 57.9,
+   "changePct": -0.924,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -17488,6 +17664,10 @@
     [
      "2026-12-28",
      58.44
+    ],
+    [
+     "2026-12-29",
+     57.9
     ]
    ]
   },
@@ -17497,8 +17677,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "其他",
-   "close": 915.0,
-   "changePct": 2.809,
+   "close": 910.0,
+   "changePct": 2.2472,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -17779,7 +17959,7 @@
     ],
     [
      "2026-12-29",
-     915.0
+     910.0
     ]
    ]
   },
@@ -17789,8 +17969,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "其他",
-   "close": 893.0,
-   "changePct": 1.7084,
+   "close": 916.0,
+   "changePct": 4.328,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -18071,7 +18251,7 @@
     ],
     [
      "2026-12-29",
-     893.0
+     916.0
     ]
    ]
   },
@@ -18081,9 +18261,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 175.07,
-   "changePct": -2.7335,
-   "closeDate": "2026-12-28",
+   "close": 175.97,
+   "changePct": 0.5141,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -18364,6 +18544,10 @@
     [
      "2026-12-28",
      175.07
+    ],
+    [
+     "2026-12-29",
+     175.97
     ]
    ]
   },
@@ -18373,8 +18557,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 26.8,
-   "changePct": 3.4749,
+   "close": 26.75,
+   "changePct": 3.2819,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -18662,7 +18846,7 @@
     ],
     [
      "2026-12-29",
-     26.8
+     26.75
     ]
    ]
   },
@@ -18672,8 +18856,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 149.0,
-   "changePct": 1.7065,
+   "close": 151.0,
+   "changePct": 3.0717,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -18968,7 +19152,7 @@
     ],
     [
      "2026-12-29",
-     149.0
+     151.0
     ]
    ]
   },
@@ -18978,9 +19162,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 451.88,
-   "changePct": 0.7199,
-   "closeDate": "2026-12-28",
+   "close": 447.38,
+   "changePct": -0.9958,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -19268,6 +19452,10 @@
     [
      "2026-12-28",
      451.88
+    ],
+    [
+     "2026-12-29",
+     447.38
     ]
    ]
   },
@@ -19277,9 +19465,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "電力/散熱",
-   "close": 147.99,
-   "changePct": -0.5042,
-   "closeDate": "2026-12-28",
+   "close": 148.475,
+   "changePct": 0.3277,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -19560,6 +19748,10 @@
     [
      "2026-12-28",
      147.99
+    ],
+    [
+     "2026-12-29",
+     148.475
     ]
    ]
   },
@@ -19569,8 +19761,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 41.75,
-   "changePct": 2.706,
+   "close": 41.5,
+   "changePct": 2.091,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -19851,7 +20043,7 @@
     ],
     [
      "2026-12-29",
-     41.75
+     41.5
     ]
    ]
   },
@@ -19861,9 +20053,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 27.52,
-   "changePct": -2.0641,
-   "closeDate": "2026-12-28",
+   "close": 27.372,
+   "changePct": -0.5378,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -20144,6 +20336,10 @@
     [
      "2026-12-28",
      27.52
+    ],
+    [
+     "2026-12-29",
+     27.3717
     ]
    ]
   },
@@ -20153,8 +20349,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "其他",
-   "close": 229.5,
-   "changePct": 9.8086,
+   "close": 224.5,
+   "changePct": 7.4163,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -20435,7 +20631,7 @@
     ],
     [
      "2026-12-29",
-     229.5
+     224.5
     ]
    ]
   },
@@ -20445,8 +20641,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "傳產/金融/消費",
-   "close": 52.4,
-   "changePct": 5.5388,
+   "close": 52.0,
+   "changePct": 4.7331,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -20727,7 +20923,7 @@
     ],
     [
      "2026-12-29",
-     52.4
+     52.0
     ]
    ]
   },
@@ -20737,9 +20933,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 141.34,
-   "changePct": -0.4157,
-   "closeDate": "2026-12-28",
+   "close": 141.24,
+   "changePct": -0.0707,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -21020,6 +21216,10 @@
     [
      "2026-12-28",
      141.34
+    ],
+    [
+     "2026-12-29",
+     141.24
     ]
    ]
   },
@@ -21029,9 +21229,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 142.61,
-   "changePct": 0.5996,
-   "closeDate": "2026-12-28",
+   "close": 141.065,
+   "changePct": -1.0834,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -21326,6 +21526,10 @@
     [
      "2026-12-28",
      142.61
+    ],
+    [
+     "2026-12-29",
+     141.065
     ]
    ]
   },
@@ -21335,9 +21539,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 682.01,
-   "changePct": -0.5077,
-   "closeDate": "2026-12-28",
+   "close": 683.6,
+   "changePct": 0.2331,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -21625,6 +21829,10 @@
     [
      "2026-12-28",
      682.01
+    ],
+    [
+     "2026-12-29",
+     683.6
     ]
    ]
   },
@@ -21634,9 +21842,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "半導體製造/設備",
-   "close": 348.03,
-   "changePct": -0.023,
-   "closeDate": "2026-12-28",
+   "close": 345.595,
+   "changePct": -0.6997,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -21939,6 +22147,10 @@
     [
      "2026-12-28",
      348.03
+    ],
+    [
+     "2026-12-29",
+     345.595
     ]
    ]
   },
@@ -21948,9 +22160,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 154.16,
-   "changePct": -1.8402,
-   "closeDate": "2026-12-28",
+   "close": 157.26,
+   "changePct": 2.0109,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -22098,6 +22310,10 @@
     [
      "2026-12-28",
      154.16
+    ],
+    [
+     "2026-12-29",
+     157.26
     ]
    ]
   },
@@ -22107,9 +22323,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 56.81,
-   "changePct": -0.6297,
-   "closeDate": "2026-12-28",
+   "close": 56.895,
+   "changePct": 0.1496,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -22390,6 +22606,10 @@
     [
      "2026-12-28",
      56.81
+    ],
+    [
+     "2026-12-29",
+     56.895
     ]
    ]
   },
@@ -22399,9 +22619,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 311.42,
-   "changePct": -0.0257,
-   "closeDate": "2026-12-28",
+   "close": 311.775,
+   "changePct": 0.114,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -22689,6 +22909,10 @@
     [
      "2026-12-28",
      311.42
+    ],
+    [
+     "2026-12-29",
+     311.775
     ]
    ]
   },
@@ -22698,9 +22922,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 晶片",
-   "close": 187.12,
-   "changePct": 1.2609,
-   "closeDate": "2026-12-28",
+   "close": 183.995,
+   "changePct": -1.67,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -22981,6 +23205,10 @@
     [
      "2026-12-28",
      187.12
+    ],
+    [
+     "2026-12-29",
+     183.995
     ]
    ]
   },
@@ -22990,9 +23218,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "半導體製造/設備",
-   "close": 26.96,
-   "changePct": 0.2603,
-   "closeDate": "2026-12-28",
+   "close": 26.305,
+   "changePct": -2.4295,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -23280,6 +23508,10 @@
     [
      "2026-12-28",
      26.96
+    ],
+    [
+     "2026-12-29",
+     26.305
     ]
    ]
   },
@@ -23289,9 +23521,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 伺服器/組裝",
-   "close": 357.63,
-   "changePct": -3.2674,
-   "closeDate": "2026-12-28",
+   "close": 359.12,
+   "changePct": 0.4166,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -23586,6 +23818,10 @@
     [
      "2026-12-28",
      357.63
+    ],
+    [
+     "2026-12-29",
+     359.12
     ]
    ]
   },
@@ -23595,9 +23831,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "電力/散熱",
-   "close": 586.31,
-   "changePct": -0.4195,
-   "closeDate": "2026-12-28",
+   "close": 585.245,
+   "changePct": -0.1816,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -23885,6 +24121,10 @@
     [
      "2026-12-28",
      586.31
+    ],
+    [
+     "2026-12-29",
+     585.245
     ]
    ]
   },
@@ -23894,8 +24134,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 256.0,
-   "changePct": 2.1956,
+   "close": 260.0,
+   "changePct": 3.7924,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -24204,7 +24444,7 @@
     ],
     [
      "2026-12-29",
-     256.0
+     260.0
     ]
    ]
   },
@@ -24214,9 +24454,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "AI 伺服器/組裝",
-   "close": 26.73,
-   "changePct": -3.4321,
-   "closeDate": "2026-12-28",
+   "close": 26.87,
+   "changePct": 0.5238,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -24518,6 +24758,10 @@
     [
      "2026-12-28",
      26.73
+    ],
+    [
+     "2026-12-29",
+     26.87
     ]
    ]
   },
@@ -24527,9 +24771,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 83.26,
-   "changePct": -2.3801,
-   "closeDate": "2026-12-28",
+   "close": 82.59,
+   "changePct": -0.8047,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -24810,6 +25054,10 @@
     [
      "2026-12-28",
      83.26
+    ],
+    [
+     "2026-12-29",
+     82.59
     ]
    ]
   },
@@ -24819,8 +25067,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 289.5,
-   "changePct": -2.0305,
+   "close": 292.0,
+   "changePct": -1.1844,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -25113,7 +25361,7 @@
     ],
     [
      "2026-12-29",
-     289.5
+     292.0
     ]
    ]
   },
@@ -25123,9 +25371,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 1053.08,
-   "changePct": 0.1207,
-   "closeDate": "2026-12-28",
+   "close": 1053.36,
+   "changePct": 0.0266,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -25411,6 +25659,10 @@
     [
      "2026-12-28",
      1053.08
+    ],
+    [
+     "2026-12-29",
+     1053.36
     ]
    ]
   },
@@ -25420,8 +25672,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 809.0,
-   "changePct": 3.8511,
+   "close": 808.0,
+   "changePct": 3.7227,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -25714,7 +25966,7 @@
     ],
     [
      "2026-12-29",
-     809.0
+     808.0
     ]
    ]
   },
@@ -25724,8 +25976,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 228.5,
-   "changePct": 2.4664,
+   "close": 229.0,
+   "changePct": 2.6906,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -26011,7 +26263,7 @@
     ],
     [
      "2026-12-29",
-     228.5
+     229.0
     ]
    ]
   },
@@ -26021,9 +26273,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 124.33,
-   "changePct": -0.3047,
-   "closeDate": "2026-12-28",
+   "close": 124.53,
+   "changePct": 0.1609,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -26302,6 +26554,10 @@
     [
      "2026-12-28",
      124.33
+    ],
+    [
+     "2026-12-29",
+     124.53
     ]
    ]
   },
@@ -26311,9 +26567,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 287.81,
-   "changePct": 0.2717,
-   "closeDate": "2026-12-28",
+   "close": 288.82,
+   "changePct": 0.3509,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -26592,6 +26848,10 @@
     [
      "2026-12-28",
      287.81
+    ],
+    [
+     "2026-12-29",
+     288.82
     ]
    ]
   },
@@ -26601,8 +26861,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 127.0,
-   "changePct": 2.008,
+   "close": 127.5,
+   "changePct": 2.4096,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -26881,7 +27141,7 @@
     ],
     [
      "2026-12-29",
-     127.0
+     127.5
     ]
    ]
   },
@@ -26891,8 +27151,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 69.9,
-   "changePct": 0.8658,
+   "close": 69.6,
+   "changePct": 0.4329,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -27164,7 +27424,7 @@
     ],
     [
      "2026-12-29",
-     69.9
+     69.6
     ]
    ]
   },
@@ -27174,8 +27434,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "半導體製造/設備",
-   "close": 85.2,
-   "changePct": 4.4118,
+   "close": 84.8,
+   "changePct": 3.9216,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -27454,7 +27714,7 @@
     ],
     [
      "2026-12-29",
-     85.2
+     84.8
     ]
    ]
   },
@@ -27464,8 +27724,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "電力/散熱",
-   "close": 668.0,
-   "changePct": 9.5082,
+   "close": 671.0,
+   "changePct": 10.0,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -27737,7 +27997,7 @@
     ],
     [
      "2026-12-29",
-     668.0
+     671.0
     ]
    ]
   },
@@ -28030,8 +28290,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "光通訊",
-   "close": 1370.0,
-   "changePct": 3.7879,
+   "close": 1390.0,
+   "changePct": 5.303,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -28303,7 +28563,7 @@
     ],
     [
      "2026-12-29",
-     1370.0
+     1390.0
     ]
    ]
   },
@@ -28596,8 +28856,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "傳產/金融/消費",
-   "close": 60.7,
-   "changePct": 1.3356,
+   "close": 61.0,
+   "changePct": 1.8364,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -28869,7 +29129,7 @@
     ],
     [
      "2026-12-29",
-     60.7
+     61.0
     ]
    ]
   },
@@ -28879,8 +29139,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "其他",
-   "close": 652.0,
-   "changePct": 8.126,
+   "close": 639.0,
+   "changePct": 5.9701,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -29152,7 +29412,7 @@
     ],
     [
      "2026-12-29",
-     652.0
+     639.0
     ]
    ]
   },
@@ -29162,9 +29422,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 57.79,
-   "changePct": 1.2971,
-   "closeDate": "2026-12-28",
+   "close": 59.488,
+   "changePct": 2.9382,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -29450,6 +29710,10 @@
     [
      "2026-12-28",
      57.79
+    ],
+    [
+     "2026-12-29",
+     59.4876
     ]
    ]
   },
@@ -29459,8 +29723,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "AI 伺服器/組裝",
-   "close": 1635.0,
-   "changePct": 3.1546,
+   "close": 1640.0,
+   "changePct": 3.47,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -29739,7 +30003,7 @@
     ],
     [
      "2026-12-29",
-     1635.0
+     1640.0
     ]
    ]
   },
@@ -29749,8 +30013,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "ETF/指數",
-   "close": 38884.36,
-   "changePct": 2.6776,
+   "close": 38774.44,
+   "changePct": 2.3874,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -30018,7 +30282,7 @@
     ],
     [
      "2026-12-29",
-     38884.3594
+     38774.4414
     ]
    ]
   },
@@ -30028,9 +30292,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 7418.97,
-   "changePct": -0.161,
-   "closeDate": "2026-12-28",
+   "close": 7410.21,
+   "changePct": -0.1181,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -30302,6 +30566,10 @@
     [
      "2026-12-28",
      7418.9702
+    ],
+    [
+     "2026-12-29",
+     7410.21
     ]
    ]
   },
@@ -30311,9 +30579,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 9825.074,
-   "changePct": 0.8398,
-   "closeDate": "2026-12-28",
+   "close": 9717.142,
+   "changePct": -1.0985,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -30584,7 +30852,11 @@
     ],
     [
      "2026-12-28",
-     9825.0742
+     9825.0703
+    ],
+    [
+     "2026-12-29",
+     9717.1416
     ]
    ]
   },
@@ -30594,9 +30866,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 25090.63,
-   "changePct": -0.3832,
-   "closeDate": "2026-12-28",
+   "close": 25055.408,
+   "changePct": -0.1404,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -30868,6 +31140,10 @@
     [
      "2026-12-28",
      25090.6309
+    ],
+    [
+     "2026-12-29",
+     25055.4082
     ]
    ]
   },
@@ -30877,9 +31153,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 50481.92,
-   "changePct": -0.1132,
-   "closeDate": "2026-12-28",
+   "close": 50525.57,
+   "changePct": 0.0865,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -31151,6 +31427,10 @@
     [
      "2026-12-28",
      50481.9219
+    ],
+    [
+     "2026-12-29",
+     50525.5703
     ]
    ]
   },
@@ -31160,9 +31440,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 217.72,
-   "changePct": -0.0597,
-   "closeDate": "2026-12-28",
+   "close": 217.43,
+   "changePct": -0.1332,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -31434,6 +31714,10 @@
     [
      "2026-12-28",
      217.72
+    ],
+    [
+     "2026-12-29",
+     217.4301
     ]
    ]
   },
@@ -31443,9 +31727,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 1346.24,
-   "changePct": -0.2645,
-   "closeDate": "2026-12-28",
+   "close": 1346.845,
+   "changePct": 0.0449,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -31717,6 +32001,10 @@
     [
      "2026-12-28",
      1346.24
+    ],
+    [
+     "2026-12-29",
+     1346.845
     ]
    ]
   },
@@ -31726,9 +32014,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 589.19,
-   "changePct": 0.2296,
-   "closeDate": "2026-12-28",
+   "close": 589.505,
+   "changePct": 0.0535,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -32000,6 +32288,10 @@
     [
      "2026-12-28",
      589.19
+    ],
+    [
+     "2026-12-29",
+     589.505
     ]
    ]
   },
@@ -32009,9 +32301,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 447.08,
-   "changePct": -0.0738,
-   "closeDate": "2026-12-28",
+   "close": 447.18,
+   "changePct": 0.0224,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -32283,6 +32575,10 @@
     [
      "2026-12-28",
      447.08
+    ],
+    [
+     "2026-12-29",
+     447.18
     ]
    ]
   },
@@ -32292,9 +32588,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 94.86,
-   "changePct": 0.8398,
-   "closeDate": "2026-12-28",
+   "close": 94.235,
+   "changePct": -0.6589,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -32566,6 +32862,10 @@
     [
      "2026-12-28",
      94.86
+    ],
+    [
+     "2026-12-29",
+     94.235
     ]
    ]
   },
@@ -32575,9 +32875,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "光通訊",
-   "close": 252.0,
-   "changePct": -2.0979,
-   "closeDate": "2026-12-28",
+   "close": 252.59,
+   "changePct": 0.2341,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -32849,6 +33149,10 @@
     [
      "2026-12-28",
      252.0
+    ],
+    [
+     "2026-12-29",
+     252.59
     ]
    ]
   },
@@ -32858,9 +33162,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "傳產/金融/消費",
-   "close": 93.67,
-   "changePct": -0.6575,
-   "closeDate": "2026-12-28",
+   "close": 93.48,
+   "changePct": -0.2028,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -33132,6 +33436,10 @@
     [
      "2026-12-28",
      93.67
+    ],
+    [
+     "2026-12-29",
+     93.48
     ]
    ]
   },
@@ -33141,9 +33449,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "光通訊",
-   "close": 633.54,
-   "changePct": 0.1914,
-   "closeDate": "2026-12-28",
+   "close": 627.38,
+   "changePct": -0.9723,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -33415,6 +33723,10 @@
     [
      "2026-12-28",
      633.54
+    ],
+    [
+     "2026-12-29",
+     627.38
     ]
    ]
   },
@@ -33424,9 +33736,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 150.49,
-   "changePct": -0.2849,
-   "closeDate": "2026-12-28",
+   "close": 150.45,
+   "changePct": -0.0266,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -33698,6 +34010,10 @@
     [
      "2026-12-28",
      150.49
+    ],
+    [
+     "2026-12-29",
+     150.45
     ]
    ]
   },
@@ -33707,8 +34023,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "半導體製造/設備",
-   "close": 3500.0,
-   "changePct": 9.8901,
+   "close": 3465.0,
+   "changePct": 8.7912,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -33980,7 +34296,7 @@
     ],
     [
      "2026-12-29",
-     3500.0
+     3465.0
     ]
    ]
   },
@@ -33990,9 +34306,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 207.25,
-   "changePct": -0.9795,
-   "closeDate": "2026-12-28",
+   "close": 205.2,
+   "changePct": -0.9891,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -34271,6 +34587,10 @@
     [
      "2026-12-28",
      207.25
+    ],
+    [
+     "2026-12-29",
+     205.2
     ]
    ]
   },
@@ -34846,8 +35166,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 84.4,
-   "changePct": 6.0302,
+   "close": 83.1,
+   "changePct": 4.397,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -35119,7 +35439,7 @@
     ],
     [
      "2026-12-29",
-     84.4
+     83.1
     ]
    ]
   },
@@ -35129,8 +35449,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 203.0,
-   "changePct": 4.3702,
+   "close": 208.5,
+   "changePct": 7.1979,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -35402,7 +35722,7 @@
     ],
     [
      "2026-12-29",
-     203.0
+     208.5
     ]
    ]
   },
@@ -35412,8 +35732,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "資安",
-   "close": 165.0,
-   "changePct": 3.7736,
+   "close": 165.5,
+   "changePct": 4.0881,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -35685,7 +36005,7 @@
     ],
     [
      "2026-12-29",
-     165.0
+     165.5
     ]
    ]
   },
@@ -35978,9 +36298,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 61.53,
-   "changePct": 0.2771,
-   "closeDate": "2026-12-28",
+   "close": 62.24,
+   "changePct": 1.1539,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -36252,6 +36572,10 @@
     [
      "2026-12-28",
      61.53
+    ],
+    [
+     "2026-12-29",
+     62.24
     ]
    ]
   },
@@ -36261,9 +36585,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 119.03,
-   "changePct": -0.1426,
-   "closeDate": "2026-12-28",
+   "close": 120.06,
+   "changePct": 0.8653,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -36535,6 +36859,10 @@
     [
      "2026-12-28",
      119.03
+    ],
+    [
+     "2026-12-29",
+     120.06
     ]
    ]
   },
@@ -36544,9 +36872,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "ETF/指數",
-   "close": 153.42,
-   "changePct": 0.2417,
-   "closeDate": "2026-12-28",
+   "close": 154.585,
+   "changePct": 0.7594,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -36818,6 +37146,10 @@
     [
      "2026-12-28",
      153.42
+    ],
+    [
+     "2026-12-29",
+     154.585
     ]
    ]
   },
@@ -36827,9 +37159,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "軟體/AI 應用",
-   "close": 281.79,
-   "changePct": -0.963,
-   "closeDate": "2026-12-28",
+   "close": 284.66,
+   "changePct": 1.0185,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -37101,6 +37433,10 @@
     [
      "2026-12-28",
      281.79
+    ],
+    [
+     "2026-12-29",
+     284.66
     ]
    ]
   },
@@ -37110,8 +37446,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "其他",
-   "close": 346.5,
-   "changePct": 5.9633,
+   "close": 341.0,
+   "changePct": 4.2813,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -37383,7 +37719,7 @@
     ],
     [
      "2026-12-29",
-     346.5
+     341.0
     ]
    ]
   },
@@ -37393,8 +37729,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "電力/散熱",
-   "close": 1110.0,
-   "changePct": 6.2201,
+   "close": 1100.0,
+   "changePct": 5.2632,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -37666,7 +38002,7 @@
     ],
     [
      "2026-12-29",
-     1110.0
+     1100.0
     ]
    ]
   },
@@ -37676,8 +38012,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "記憶體/儲存",
-   "close": 290.0,
-   "changePct": 7.4074,
+   "close": 287.5,
+   "changePct": 6.4815,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -37949,7 +38285,7 @@
     ],
     [
      "2026-12-29",
-     290.0
+     287.5
     ]
    ]
   },
@@ -38242,8 +38578,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "光通訊",
-   "close": 1695.0,
-   "changePct": 3.6697,
+   "close": 1710.0,
+   "changePct": 4.5872,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -38515,7 +38851,7 @@
     ],
     [
      "2026-12-29",
-     1695.0
+     1710.0
     ]
    ]
   },
@@ -38525,9 +38861,9 @@
    "market": "us",
    "currency": "USD",
    "sector": "其他",
-   "close": 63.6,
-   "changePct": -3.4901,
-   "closeDate": "2026-12-28",
+   "close": 64.05,
+   "changePct": 0.7075,
+   "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
    "score100": 0,
@@ -38799,6 +39135,10 @@
     [
      "2026-12-28",
      63.6
+    ],
+    [
+     "2026-12-29",
+     64.05
     ]
    ]
   },
@@ -38808,8 +39148,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "傳產/金融/消費",
-   "close": 285.0,
-   "changePct": -1.3841,
+   "close": 283.0,
+   "changePct": -2.0761,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -39081,7 +39421,7 @@
     ],
     [
      "2026-12-29",
-     285.0
+     283.0
     ]
    ]
   },
@@ -39091,8 +39431,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "傳產/金融/消費",
-   "close": 378.5,
-   "changePct": -0.1319,
+   "close": 376.0,
+   "changePct": -0.7916,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -39364,7 +39704,7 @@
     ],
     [
      "2026-12-29",
-     378.5
+     376.0
     ]
    ]
   },
@@ -39374,8 +39714,8 @@
    "market": "tw",
    "currency": "TWD",
    "sector": "其他",
-   "close": 157.0,
-   "changePct": 5.3691,
+   "close": 154.5,
+   "changePct": 3.6913,
    "closeDate": "2026-12-29",
    "consensus7": 0,
    "consensus14": 0,
@@ -39647,7 +39987,7 @@
     ],
     [
      "2026-12-29",
-     157.0
+     154.5
     ]
    ]
   }
@@ -39655,33 +39995,33 @@
  "quotes": [
   {
    "name": "加權",
-   "price": 38879.6,
-   "changePct": 2.665,
+   "price": 38774.44,
+   "changePct": 2.3874,
    "date": "2026-12-29"
   },
   {
    "name": "S&P 500",
-   "price": 7418.97,
-   "changePct": -0.161,
-   "date": "2026-12-28"
+   "price": 7411.18,
+   "changePct": -0.105,
+   "date": "2026-12-29"
   },
   {
    "name": "Nasdaq",
-   "price": 25090.63,
-   "changePct": -0.3832,
-   "date": "2026-12-28"
+   "price": 25058.758,
+   "changePct": -0.127,
+   "date": "2026-12-29"
   },
   {
    "name": "費半",
-   "price": 9825.074,
-   "changePct": 0.8398,
-   "date": "2026-12-28"
+   "price": 9721.892,
+   "changePct": -1.0502,
+   "date": "2026-12-29"
   },
   {
    "name": "道瓊",
-   "price": 50481.92,
-   "changePct": -0.1132,
-   "date": "2026-12-28"
+   "price": 50537.37,
+   "changePct": 0.1098,
+   "date": "2026-12-29"
   }
  ]
 }
