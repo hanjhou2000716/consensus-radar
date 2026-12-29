@@ -139,9 +139,12 @@ def daily_gate(data, now, event_name):
     today = now.date().isoformat()
     if str(data.get("meta", {}).get("updatedAt", ""))[:10] != today:
         return "data.json is not updated today; no daily digest"
-    latest = max((str(e.get("date", "")) for e in data.get("episodes", [])), default="")
-    if latest != today:
-        return "no episode dated today; no daily digest"
+    # 2026-12-29 user decision: Jenny missing today's episode must not block
+    # the digest (noted in the message instead); Yutinghao's same-day
+    # episode is the required anchor so an all-stale board never sends.
+    if not any(e.get("creator") == "yutinghao" and str(e.get("date", "")) == today
+               for e in data.get("episodes", [])):
+        return "no yutinghao episode dated today; no daily digest"
     if event_name == "workflow_run" and (now.hour, now.minute) < (10, 30):
         return "before 10:30 Asia/Taipei; waiting for the scheduled daily digest"
     return None

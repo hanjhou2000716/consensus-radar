@@ -235,6 +235,12 @@ def render_message(previous: dict[str, Any], current: dict[str, Any],
         has_new = any(e.get("creator") == key and episode_ids({"episodes": [e]}).issubset(new_ids)
                       for e in eps)
         prefix = f"（{latest[5:7]}/{latest[8:10]}）" if latest and not has_new and not daily else ""
+        # 2026-12-29 user decision: a daily creator (Yutinghao/Jenny) with no
+        # episode dated asOf is noted as not published today, reusing the
+        # latest episode; weekly creators keep their usual presentation.
+        as_of_raw = str(overview.get("asOf") or "")
+        if daily and key in ("yutinghao", "jenny") and latest and as_of_raw and latest != as_of_raw:
+            prefix = f"（今日未出集，沿用 {latest[5:7]}/{latest[8:10]}）"
         symbols = _creator_symbols(current, key, None if daily else latest)
         lines.append("")
         lines.append(f"{CREATOR_LABELS[key]}{prefix}：{html.escape(stance + '。' if stance else '')}{html.escape(brief)}")
