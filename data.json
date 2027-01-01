@@ -6,7 +6,7 @@
   "priceDate": "2026-12-31",
   "source": "公開逐字稿與摘要整理（股癌 Gooaye Notes、游庭皓逐字稿站、財女珍妮 TinBoker 摘要、老余的金融筆記 YouTube 公開章節），股價為公開市場收盤資料",
   "disclaimer": "本頁為公開資訊整理，非投資建議。",
-  "pricesUpdatedAt": "2026-12-31T22:23:20+08:00"
+  "pricesUpdatedAt": "2027-01-01T09:55:30+08:00"
  },
  "overview": {
   "asOf": "2026-12-31",
@@ -659,9 +659,9 @@
  ],
  "cards": [
   {
-   "changePct": -1.0779,
-   "close": 393.69,
-   "closeDate": "2026-12-30",
+   "changePct": -2.7966,
+   "close": 386.85,
+   "closeDate": "2026-12-31",
    "consensus14": 2.2,
    "consensus7": 1.89,
    "creatorCount": 3,
@@ -834,10 +834,6 @@
    "mentionCount": 19,
    "name": "博通 Broadcom",
    "priceHistory": [
-    [
-     "2026-09-30",
-     351.19
-    ],
     [
      "2026-10-01",
      343.64
@@ -1097,9 +1093,9 @@
    "symbol": "AVGO"
   },
   {
-   "changePct": -1.9836,
-   "close": 698.22,
-   "closeDate": "2026-12-30",
+   "changePct": -4.5371,
+   "close": 680.03,
+   "closeDate": "2026-12-31",
    "consensus14": -1.02,
    "consensus7": -0.91,
    "creatorCount": 2,
@@ -1243,10 +1239,6 @@
    "mentionCount": 16,
    "name": "美光",
    "priceHistory": [
-    [
-     "2026-09-30",
-     1065.11
-    ],
     [
      "2026-10-01",
      1097.39
@@ -1506,9 +1498,9 @@
    "symbol": "MU"
   },
   {
-   "changePct": 3.409,
-   "close": 272.1,
-   "closeDate": "2026-12-30",
+   "changePct": 2.4475,
+   "close": 269.57,
+   "closeDate": "2026-12-31",
    "consensus14": 0.96,
    "consensus7": 0.54,
    "creatorCount": 2,
@@ -1568,10 +1560,6 @@
    "mentionCount": 4,
    "name": "CrowdStrike",
    "priceHistory": [
-    [
-     "2026-09-30",
-     264.75
-    ],
     [
      "2026-10-01",
      266.09
@@ -1831,9 +1819,9 @@
    "symbol": "CRWD"
   },
   {
-   "changePct": 2.9958,
-   "close": 522.92,
-   "closeDate": "2026-12-30",
+   "changePct": 1.2724,
+   "close": 514.17,
+   "closeDate": "2026-12-31",
    "consensus14": 0.96,
    "consensus7": 0.54,
    "creatorCount": 2,
@@ -1893,10 +1881,6 @@
    "mentionCount": 4,
    "name": "Palo Alto Networks",
    "priceHistory": [
-    [
-     "2026-09-30",
-     397.31
-    ],
     [
      "2026-10-01",
      396.25
@@ -2156,9 +2140,9 @@
    "symbol": "PANW"
   },
   {
-   "changePct": -0.5558,
-   "close": 180.7,
-   "closeDate": "2026-12-30",
+   "changePct": -1.1282,
+   "close": 179.66,
+   "closeDate": "2026-12-31",
    "consensus14": 0.91,
    "consensus7": 0.91,
    "creatorCount": 1,
@@ -2189,10 +2173,6 @@
    "mentionCount": 1,
    "name": "醫療保健精選ETF",
    "priceHistory": [
-    [
-     "2026-09-30",
-     168.42
-    ],
     [
      "2026-10-01",
      166.2
@@ -2748,7 +2728,7 @@
    "symbol": "6862"
   },
   {
-   "changePct": -0.6557,
+   "changePct": 0.1101,
    "close": 90.9,
    "closeDate": "2026-12-31",
    "consensus14": 0.82,
@@ -3097,10 +3077,6 @@
     [
      "2026-12-30",
      91.5
-    ],
-    [
-     "2026-12-31",
-     90.9
     ]
    ],
    "sameDirectionCount": 1,
@@ -3109,9 +3085,9 @@
    "symbol": "0050"
   },
   {
-   "changePct": 3.2739,
-   "close": 214.82,
-   "closeDate": "2026-12-30",
+   "changePct": 2.721,
+   "close": 213.67,
+   "closeDate": "2026-12-31",
    "consensus14": 0.79,
    "consensus7": 0.54,
    "creatorCount": 2,
@@ -3164,10 +3140,6 @@
    "mentionCount": 3,
    "name": "Fortinet",
    "priceHistory": [
-    [
-     "2026-09-30",
-     178.76
-    ],
     [
      "2026-10-01",
      178.72
@@ -3427,9 +3399,9 @@
    "symbol": "FTNT"
   },
   {
-   "changePct": -0.7847,
-   "close": 271.84,
-   "closeDate": "2026-12-30",
+   "changePct": -1.449,
+   "close": 270.02,
+   "closeDate": "2026-12-31",
    "consensus14": 0.74,
    "consensus7": 0.45,
    "creatorCount": 2,
@@ -3524,10 +3496,6 @@
    "mentionCount": 9,
    "name": "亞馬遜",
    "priceHistory": [
-    [
-     "2026-09-30",
-     249.15
-    ],
     [
      "2026-10-01",
      248.23
@@ -3787,9 +3755,9 @@
    "symbol": "AMZN"
   },
   {
-   "changePct": -1.5348,
-   "close": 137.29,
-   "closeDate": "2026-12-30",
+   "changePct": -3.7223,
+   "close": 134.24,
+   "closeDate": "2026-12-31",
    "consensus14": -0.58,
    "consensus7": 0,
    "creatorCount": 1,
@@ -3834,10 +3802,6 @@
    "mentionCount": 3,
    "name": "KLA",
    "priceHistory": [
-    [
-     "2026-09-30",
-     194.93
-    ],
     [
      "2026-10-01",
      200.33
@@ -4097,9 +4061,9 @@
    "symbol": "KLAC"
   },
   {
-   "changePct": -2.9688,
-   "close": 175.84,
-   "closeDate": "2026-12-30",
+   "changePct": -4.9277,
+   "close": 172.29,
+   "closeDate": "2026-12-31",
    "consensus14": -0.58,
    "consensus7": 0,
    "creatorCount": 1,
@@ -4137,10 +4101,6 @@
    "mentionCount": 2,
    "name": "科林研發",
    "priceHistory": [
-    [
-     "2026-09-30",
-     328.51
-    ],
     [
      "2026-10-01",
      340.1
@@ -4400,9 +4360,9 @@
    "symbol": "LRCX"
   },
   {
-   "changePct": -2.3185,
-   "close": 291.13,
-   "closeDate": "2026-12-30",
+   "changePct": -3.9592,
+   "close": 286.24,
+   "closeDate": "2026-12-31",
    "consensus14": -0.58,
    "consensus7": 0,
    "creatorCount": 1,
@@ -4440,10 +4400,6 @@
    "mentionCount": 2,
    "name": "應用材料",
    "priceHistory": [
-    [
-     "2026-09-30",
-     511.38
-    ],
     [
      "2026-10-01",
      529.3
@@ -4703,9 +4659,9 @@
    "symbol": "AMAT"
   },
   {
-   "changePct": -1.04,
-   "close": 157.96,
-   "closeDate": "2026-12-30",
+   "changePct": -2.5561,
+   "close": 155.54,
+   "closeDate": "2026-12-31",
    "consensus14": 0.54,
    "consensus7": 0.54,
    "creatorCount": 2,
@@ -4758,10 +4714,6 @@
    "mentionCount": 3,
    "name": "邁威爾 Marvell",
    "priceHistory": [
-    [
-     "2026-09-30",
-     264.21
-    ],
     [
      "2026-10-01",
      268.08
@@ -5021,9 +4973,9 @@
    "symbol": "MRVL"
   },
   {
-   "changePct": -1.536,
-   "close": 137.82,
-   "closeDate": "2026-12-30",
+   "changePct": -3.0721,
+   "close": 135.67,
+   "closeDate": "2026-12-31",
    "consensus14": 0.54,
    "consensus7": 0.54,
    "creatorCount": 1,
@@ -5075,10 +5027,6 @@
    "mentionCount": 4,
    "name": "iShares Semiconductor ETF",
    "priceHistory": [
-    [
-     "2026-09-30",
-     189.5467
-    ],
     [
      "2026-10-01",
      192.11
@@ -5634,9 +5582,9 @@
    "symbol": "2353"
   },
   {
-   "changePct": 4.8976,
-   "close": 417.01,
-   "closeDate": "2026-12-30",
+   "changePct": 3.2374,
+   "close": 410.41,
+   "closeDate": "2026-12-31",
    "consensus14": 0.53,
    "consensus7": 0,
    "creatorCount": 2,
@@ -5696,10 +5644,6 @@
    "mentionCount": 4,
    "name": "Cloudflare",
    "priceHistory": [
-    [
-     "2026-09-30",
-     347.28
-    ],
     [
      "2026-10-01",
      351.0
@@ -5959,9 +5903,9 @@
    "symbol": "NET"
   },
   {
-   "changePct": -2.4622,
-   "close": 272.15,
-   "closeDate": "2026-12-30",
+   "changePct": -3.8814,
+   "close": 268.19,
+   "closeDate": "2026-12-31",
    "consensus14": 0.45,
    "consensus7": 0.91,
    "creatorCount": 2,
@@ -6007,10 +5951,6 @@
    "mentionCount": 2,
    "name": "益華電腦",
    "priceHistory": [
-    [
-     "2026-09-30",
-     330.19
-    ],
     [
      "2026-10-01",
      350.73
@@ -6270,9 +6210,9 @@
    "symbol": "CDNS"
   },
   {
-   "changePct": -1.9659,
-   "close": 411.41,
-   "closeDate": "2026-12-30",
+   "changePct": -3.429,
+   "close": 405.27,
+   "closeDate": "2026-12-31",
    "consensus14": 0.45,
    "consensus7": 0.91,
    "creatorCount": 2,
@@ -6318,10 +6258,6 @@
    "mentionCount": 2,
    "name": "新思科技",
    "priceHistory": [
-    [
-     "2026-09-30",
-     434.94
-    ],
     [
      "2026-10-01",
      490.54
@@ -6877,9 +6813,9 @@
    "symbol": "3413"
   },
   {
-   "changePct": 3.6362,
-   "close": 304.39,
-   "closeDate": "2026-12-30",
+   "changePct": 2.5229,
+   "close": 301.12,
+   "closeDate": "2026-12-31",
    "consensus14": 0.41,
    "consensus7": 0,
    "creatorCount": 2,
@@ -6932,10 +6868,6 @@
    "mentionCount": 3,
    "name": "Zscaler",
    "priceHistory": [
-    [
-     "2026-09-30",
-     199.42
-    ],
     [
      "2026-10-01",
      198.78
@@ -7195,9 +7127,9 @@
    "symbol": "ZS"
   },
   {
-   "changePct": 1.8007,
-   "close": 137.38,
-   "closeDate": "2026-12-30",
+   "changePct": -0.4742,
+   "close": 134.31,
+   "closeDate": "2026-12-31",
    "consensus14": 0.37,
    "consensus7": 0,
    "creatorCount": 2,
@@ -7250,10 +7182,6 @@
    "mentionCount": 3,
    "name": "思科",
    "priceHistory": [
-    [
-     "2026-09-30",
-     107.63
-    ],
     [
      "2026-10-01",
      108.76
@@ -7513,9 +7441,9 @@
    "symbol": "CSCO"
   },
   {
-   "changePct": 0.0715,
-   "close": 462.17,
-   "closeDate": "2026-12-30",
+   "changePct": -0.9809,
+   "close": 457.31,
+   "closeDate": "2026-12-31",
    "consensus14": 0.31,
    "consensus7": 0,
    "creatorCount": 3,
@@ -7646,10 +7574,6 @@
    "mentionCount": 13,
    "name": "微軟",
    "priceHistory": [
-    [
-     "2026-09-30",
-     512.9
-    ],
     [
      "2026-10-01",
      512.8
@@ -7909,9 +7833,9 @@
    "symbol": "MSFT"
   },
   {
-   "changePct": 2.1052,
-   "close": 212.92,
-   "closeDate": "2026-12-30",
+   "changePct": 0.9639,
+   "close": 210.54,
+   "closeDate": "2026-12-31",
    "consensus14": 0.3,
    "consensus7": 0,
    "creatorCount": 2,
@@ -7957,10 +7881,6 @@
    "mentionCount": 2,
    "name": "Palantir",
    "priceHistory": [
-    [
-     "2026-09-30",
-     187.05
-    ],
     [
      "2026-10-01",
      190.04
@@ -8220,9 +8140,9 @@
    "symbol": "PLTR"
   },
   {
-   "changePct": -1.6834,
-   "close": 42.05,
-   "closeDate": "2026-12-30",
+   "changePct": -1.473,
+   "close": 42.14,
+   "closeDate": "2026-12-31",
    "consensus14": -0.3,
    "consensus7": 0,
    "creatorCount": 1,
@@ -8253,10 +8173,6 @@
    "mentionCount": 1,
    "name": "MP Materials",
    "priceHistory": [
-    [
-     "2026-09-30",
-     47.29
-    ],
     [
      "2026-10-01",
      46.09
@@ -8516,9 +8432,9 @@
    "symbol": "MP"
   },
   {
-   "changePct": -13.1579,
-   "close": 3.63,
-   "closeDate": "2026-12-30",
+   "changePct": -10.6459,
+   "close": 3.735,
+   "closeDate": "2026-12-31",
    "consensus14": -0.3,
    "consensus7": 0,
    "creatorCount": 1,
@@ -8549,10 +8465,6 @@
    "mentionCount": 1,
    "name": "Critical Metals",
    "priceHistory": [
-    [
-     "2026-09-30",
-     7.26
-    ],
     [
      "2026-10-01",
      7.2
@@ -8812,9 +8724,9 @@
    "symbol": "CRML"
   },
   {
-   "changePct": 4.7629,
-   "close": 254.05,
-   "closeDate": "2026-12-30",
+   "changePct": 2.668,
+   "close": 248.97,
+   "closeDate": "2026-12-31",
    "consensus14": 0.3,
    "consensus7": 0,
    "creatorCount": 1,
@@ -8845,10 +8757,6 @@
    "mentionCount": 1,
    "name": "Okta",
    "priceHistory": [
-    [
-     "2026-09-30",
-     209.11
-    ],
     [
      "2026-10-01",
      212.63
@@ -9108,9 +9016,9 @@
    "symbol": "OKTA"
   },
   {
-   "changePct": 0.2429,
-   "close": 495.14,
-   "closeDate": "2026-12-30",
+   "changePct": -0.1417,
+   "close": 493.24,
+   "closeDate": "2026-12-31",
    "consensus14": 0.3,
    "consensus7": 0,
    "creatorCount": 1,
@@ -9141,10 +9049,6 @@
    "mentionCount": 1,
    "name": "AppLovin",
    "priceHistory": [
-    [
-     "2026-09-30",
-     290.43
-    ],
     [
      "2026-10-01",
      281.31
@@ -9404,9 +9308,9 @@
    "symbol": "APP"
   },
   {
-   "changePct": 0.8588,
-   "close": 387.54,
-   "closeDate": "2026-12-30",
+   "changePct": 1.4965,
+   "close": 389.99,
+   "closeDate": "2026-12-31",
    "consensus14": 0.22,
    "consensus7": 0,
    "creatorCount": 3,
@@ -9502,10 +9406,6 @@
    "mentionCount": 8,
    "name": "特斯拉",
    "priceHistory": [
-    [
-     "2026-09-30",
-     354.81
-    ],
     [
      "2026-10-01",
      354.11
@@ -9765,9 +9665,9 @@
    "symbol": "TSLA"
   },
   {
-   "changePct": 0.6337,
-   "close": 606.58,
-   "closeDate": "2026-12-30",
+   "changePct": -0.4695,
+   "close": 599.93,
+   "closeDate": "2026-12-31",
    "consensus14": -0.22,
    "consensus7": 0,
    "creatorCount": 2,
@@ -9820,10 +9720,6 @@
    "mentionCount": 3,
    "name": "希捷",
    "priceHistory": [
-    [
-     "2026-09-30",
-     922.34
-    ],
     [
      "2026-10-01",
      945.57
@@ -10083,9 +9979,9 @@
    "symbol": "STX"
   },
   {
-   "changePct": 0.5529,
-   "close": 352.82,
-   "closeDate": "2026-12-30",
+   "changePct": -1.3765,
+   "close": 346.05,
+   "closeDate": "2026-12-31",
    "consensus14": -0.22,
    "consensus7": 0,
    "creatorCount": 2,
@@ -10131,10 +10027,6 @@
    "mentionCount": 2,
    "name": "威騰電子",
    "priceHistory": [
-    [
-     "2026-09-30",
-     454.46
-    ],
     [
      "2026-10-01",
      462.56
@@ -10394,9 +10286,9 @@
    "symbol": "WDC"
   },
   {
-   "changePct": 3.2787,
-   "close": 195.93,
-   "closeDate": "2026-12-30",
+   "changePct": 1.5076,
+   "close": 192.57,
+   "closeDate": "2026-12-31",
    "consensus14": 0.22,
    "consensus7": 0,
    "creatorCount": 1,
@@ -10427,10 +10319,6 @@
    "mentionCount": 1,
    "name": "Check Point",
    "priceHistory": [
-    [
-     "2026-09-30",
-     128.35
-    ],
     [
      "2026-10-01",
      130.73
@@ -10690,9 +10578,9 @@
    "symbol": "CHKP"
   },
   {
-   "changePct": -1.2257,
-   "close": 282.05,
-   "closeDate": "2026-12-30",
+   "changePct": -1.5059,
+   "close": 281.25,
+   "closeDate": "2026-12-31",
    "consensus14": 0.12,
    "consensus7": 0,
    "creatorCount": 3,
@@ -10844,10 +10732,6 @@
    "mentionCount": 16,
    "name": "谷哥",
    "priceHistory": [
-    [
-     "2026-09-30",
-     344.08
-    ],
     [
      "2026-10-01",
      338.24
@@ -11107,9 +10991,9 @@
    "symbol": "GOOGL"
   },
   {
-   "changePct": -2.4552,
-   "close": 136.67,
-   "closeDate": "2026-12-30",
+   "changePct": -3.7542,
+   "close": 134.85,
+   "closeDate": "2026-12-31",
    "consensus14": -0.07,
    "consensus7": 0,
    "creatorCount": 3,
@@ -11395,10 +11279,6 @@
    "name": "輝達",
    "priceHistory": [
     [
-     "2026-09-30",
-     228.38
-    ],
-    [
      "2026-10-01",
      230.86
     ],
@@ -11657,9 +11537,9 @@
    "symbol": "NVDA"
   },
   {
-   "changePct": -0.9959,
-   "close": 339.98,
-   "closeDate": "2026-12-30",
+   "changePct": -1.7676,
+   "close": 337.33,
+   "closeDate": "2026-12-31",
    "consensus14": 0.07,
    "consensus7": 0,
    "creatorCount": 3,
@@ -11783,10 +11663,6 @@
    "mentionCount": 12,
    "name": "蘋果",
    "priceHistory": [
-    [
-     "2026-09-30",
-     333.02
-    ],
     [
      "2026-10-01",
      330.32
@@ -12046,9 +11922,9 @@
    "symbol": "AAPL"
   },
   {
-   "changePct": -0.5533,
-   "close": 1367.67,
-   "closeDate": "2026-12-30",
+   "changePct": -1.5262,
+   "close": 1354.29,
+   "closeDate": "2026-12-31",
    "consensus14": -0.07,
    "consensus7": 0,
    "creatorCount": 3,
@@ -12130,10 +12006,6 @@
    "mentionCount": 6,
    "name": "艾司摩爾",
    "priceHistory": [
-    [
-     "2026-09-30",
-     1811.67
-    ],
     [
      "2026-10-01",
      1808.49
@@ -12393,9 +12265,9 @@
    "symbol": "ASML"
   },
   {
-   "changePct": -0.8177,
-   "close": 473.05,
-   "closeDate": "2026-12-30",
+   "changePct": -2.2183,
+   "close": 466.37,
+   "closeDate": "2026-12-31",
    "consensus14": 0.07,
    "consensus7": 0,
    "creatorCount": 3,
@@ -12533,10 +12405,6 @@
    "mentionCount": 14,
    "name": "AMD",
    "priceHistory": [
-    [
-     "2026-09-30",
-     611.76
-    ],
     [
      "2026-10-01",
      615.73
@@ -12796,9 +12664,9 @@
    "symbol": "AMD"
   },
   {
-   "changePct": -4.6759,
-   "close": 53.82,
-   "closeDate": "2026-12-30",
+   "changePct": -8.661,
+   "close": 51.57,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -12850,10 +12718,6 @@
    "mentionCount": 4,
    "name": "CoreWeave",
    "priceHistory": [
-    [
-     "2026-09-30",
-     87.12
-    ],
     [
      "2026-10-01",
      88.57
@@ -13113,9 +12977,9 @@
    "symbol": "CRWV"
   },
   {
-   "changePct": -2.3377,
-   "close": 705.19,
-   "closeDate": "2026-12-30",
+   "changePct": -2.623,
+   "close": 703.13,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 2,
@@ -13210,10 +13074,6 @@
    "mentionCount": 9,
    "name": "Meta",
    "priceHistory": [
-    [
-     "2026-09-30",
-     725.18
-    ],
     [
      "2026-10-01",
      725.93
@@ -14545,9 +14405,9 @@
    "symbol": "2454"
   },
   {
-   "changePct": 0.3796,
-   "close": 285.59,
-   "closeDate": "2026-12-30",
+   "changePct": -1.8593,
+   "close": 279.22,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -14585,10 +14445,6 @@
    "mentionCount": 2,
    "name": "IBM",
    "priceHistory": [
-    [
-     "2026-09-30",
-     219.93
-    ],
     [
      "2026-10-01",
      225.62
@@ -14848,9 +14704,9 @@
    "symbol": "IBM"
   },
   {
-   "changePct": -0.9046,
-   "close": 729.61,
-   "closeDate": "2026-12-30",
+   "changePct": -1.7466,
+   "close": 723.41,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -14902,10 +14758,6 @@
    "mentionCount": 4,
    "name": "SPDR 標普500 ETF",
    "priceHistory": [
-    [
-     "2026-09-30",
-     762.63
-    ],
     [
      "2026-10-01",
      763.99
@@ -15165,9 +15017,9 @@
    "symbol": "SPY"
   },
   {
-   "changePct": -1.0513,
-   "close": 123.3,
-   "closeDate": "2026-12-30",
+   "changePct": -1.1235,
+   "close": 123.21,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -15212,10 +15064,6 @@
    "mentionCount": 3,
    "name": "沃爾瑪",
    "priceHistory": [
-    [
-     "2026-09-30",
-     103.92
-    ],
     [
      "2026-10-01",
      104.26
@@ -15475,9 +15323,9 @@
    "symbol": "WMT"
   },
   {
-   "changePct": -0.8249,
-   "close": 1339.25,
-   "closeDate": "2026-12-30",
+   "changePct": -1.7521,
+   "close": 1326.73,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -15515,10 +15363,6 @@
    "mentionCount": 2,
    "name": "禮來",
    "priceHistory": [
-    [
-     "2026-09-30",
-     1157.08
-    ],
     [
      "2026-10-01",
      1149.85
@@ -15778,9 +15622,9 @@
    "symbol": "LLY"
   },
   {
-   "changePct": -1.5964,
-   "close": 113.42,
-   "closeDate": "2026-12-30",
+   "changePct": -3.6613,
+   "close": 111.04,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -15874,10 +15718,6 @@
    "mentionCount": 10,
    "name": "甲骨文",
    "priceHistory": [
-    [
-     "2026-09-30",
-     137.3
-    ],
     [
      "2026-10-01",
      138.07
@@ -16137,9 +15977,9 @@
    "symbol": "ORCL"
   },
   {
-   "changePct": 0.2341,
-   "close": 231.25,
-   "closeDate": "2026-12-30",
+   "changePct": 1.4434,
+   "close": 234.04,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -16170,10 +16010,6 @@
    "mentionCount": 1,
    "name": "艾森哲",
    "priceHistory": [
-    [
-     "2026-09-30",
-     183.37
-    ],
     [
      "2026-10-01",
      212.3
@@ -16433,9 +16269,9 @@
    "symbol": "ACN"
   },
   {
-   "changePct": -1.5401,
-   "close": 196.91,
-   "closeDate": "2026-12-30",
+   "changePct": -4.2252,
+   "close": 191.54,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -16466,10 +16302,6 @@
    "mentionCount": 1,
    "name": "Impinj",
    "priceHistory": [
-    [
-     "2026-09-30",
-     179.29
-    ],
     [
      "2026-10-01",
      183.87
@@ -17025,9 +16857,9 @@
    "symbol": "8069"
   },
   {
-   "changePct": -0.4894,
-   "close": 288.72,
-   "closeDate": "2026-12-30",
+   "changePct": -0.548,
+   "close": 288.55,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -17072,10 +16904,6 @@
    "mentionCount": 3,
    "name": "麥當勞",
    "priceHistory": [
-    [
-     "2026-09-30",
-     230.94
-    ],
     [
      "2026-10-01",
      231.83
@@ -17631,9 +17459,9 @@
    "symbol": "5347"
   },
   {
-   "changePct": -2.3166,
-   "close": 2.53,
-   "closeDate": "2026-12-30",
+   "changePct": -2.1235,
+   "close": 2.535,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -17664,10 +17492,6 @@
    "mentionCount": 1,
    "name": "QuantumScape",
    "priceHistory": [
-    [
-     "2026-09-30",
-     4.645
-    ],
     [
      "2026-10-01",
      4.59
@@ -18519,9 +18343,9 @@
    "symbol": "8105"
   },
   {
-   "changePct": -0.7544,
-   "close": 669.63,
-   "closeDate": "2026-12-30",
+   "changePct": -1.8082,
+   "close": 662.52,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -18559,10 +18383,6 @@
    "mentionCount": 2,
    "name": "Invesco QQQ",
    "priceHistory": [
-    [
-     "2026-09-30",
-     739.77
-    ],
     [
      "2026-10-01",
      742.03
@@ -19414,9 +19234,9 @@
    "symbol": "8926"
   },
   {
-   "changePct": -2.2654,
-   "close": 151.0,
-   "closeDate": "2026-12-30",
+   "changePct": -1.3981,
+   "close": 152.34,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -19475,10 +19295,6 @@
    "mentionCount": 5,
    "name": "SpaceX",
    "priceHistory": [
-    [
-     "2026-09-30",
-     150.86
-    ],
     [
      "2026-10-01",
      148.07
@@ -19738,7 +19554,7 @@
    "symbol": "SPCX"
   },
   {
-   "changePct": -0.8499,
+   "changePct": -0.0734,
    "close": 204.15,
    "closeDate": "2026-12-31",
    "consensus14": 0,
@@ -20029,10 +19845,6 @@
     [
      "2026-12-30",
      205.9
-    ],
-    [
-     "2026-12-31",
-     204.15
     ]
    ],
    "sameDirectionCount": 0,
@@ -20041,9 +19853,9 @@
    "symbol": "006208"
   },
   {
-   "changePct": -1.1211,
-   "close": 85.55,
-   "closeDate": "2026-12-30",
+   "changePct": -3.1785,
+   "close": 83.77,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -20095,10 +19907,6 @@
    "mentionCount": 4,
    "name": "SanDisk",
    "priceHistory": [
-    [
-     "2026-09-30",
-     217.4863
-    ],
     [
      "2026-10-01",
      223.4612
@@ -20358,9 +20166,9 @@
    "symbol": "SNDK"
   },
   {
-   "changePct": -2.137,
-   "close": 152.95,
-   "closeDate": "2026-12-30",
+   "changePct": -2.4058,
+   "close": 152.53,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -20391,10 +20199,6 @@
    "mentionCount": 1,
    "name": "賽富時",
    "priceHistory": [
-    [
-     "2026-09-30",
-     229.57
-    ],
     [
      "2026-10-01",
      236.69
@@ -20654,9 +20458,9 @@
    "symbol": "CRM"
   },
   {
-   "changePct": 3.5378,
-   "close": 259.88,
-   "closeDate": "2026-12-30",
+   "changePct": 1.5976,
+   "close": 255.01,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -20687,10 +20491,6 @@
    "mentionCount": 1,
    "name": "莫德納",
    "priceHistory": [
-    [
-     "2026-09-30",
-     192.57
-    ],
     [
      "2026-10-01",
      188.94
@@ -20950,9 +20750,9 @@
    "symbol": "MRNA"
   },
   {
-   "changePct": -0.1168,
-   "close": 376.13,
-   "closeDate": "2026-12-30",
+   "changePct": 0.6772,
+   "close": 379.12,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -20983,10 +20783,6 @@
    "mentionCount": 1,
    "name": "馬拉松石油",
    "priceHistory": [
-    [
-     "2026-09-30",
-     395.42
-    ],
     [
      "2026-10-01",
      420.15
@@ -21246,9 +21042,9 @@
    "symbol": "MPC"
   },
   {
-   "changePct": -0.653,
-   "close": 260.14,
-   "closeDate": "2026-12-30",
+   "changePct": -0.5996,
+   "close": 260.28,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -21279,10 +21075,6 @@
    "mentionCount": 1,
    "name": "菲利普斯66",
    "priceHistory": [
-    [
-     "2026-09-30",
-     255.31
-    ],
     [
      "2026-10-01",
      264.23
@@ -21542,9 +21334,9 @@
    "symbol": "PSX"
   },
   {
-   "changePct": -1.5645,
-   "close": 180.58,
-   "closeDate": "2026-12-30",
+   "changePct": -3.9902,
+   "close": 176.13,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -21582,10 +21374,6 @@
    "mentionCount": 2,
    "name": "維諦 Vertiv",
    "priceHistory": [
-    [
-     "2026-09-30",
-     241.31
-    ],
     [
      "2026-10-01",
      246.12
@@ -21845,9 +21633,9 @@
    "symbol": "VRT"
   },
   {
-   "changePct": -3.1939,
-   "close": 88.2,
-   "closeDate": "2026-12-30",
+   "changePct": -5.6745,
+   "close": 85.94,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -21885,10 +21673,6 @@
    "mentionCount": 2,
    "name": "Nebius",
    "priceHistory": [
-    [
-     "2026-09-30",
-     235.88
-    ],
     [
      "2026-10-01",
      232.28
@@ -22148,9 +21932,9 @@
    "symbol": "NBIS"
   },
   {
-   "changePct": -1.6174,
-   "close": 56.57,
-   "closeDate": "2026-12-30",
+   "changePct": -3.4435,
+   "close": 55.52,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 2,
@@ -22210,10 +21994,6 @@
    "mentionCount": 4,
    "name": "英特爾",
    "priceHistory": [
-    [
-     "2026-09-30",
-     120.23
-    ],
     [
      "2026-10-01",
      120.0
@@ -23065,9 +22845,9 @@
    "symbol": "6526"
   },
   {
-   "changePct": -0.6882,
-   "close": 176.06,
-   "closeDate": "2026-12-30",
+   "changePct": -2.9163,
+   "close": 172.11,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -23098,10 +22878,6 @@
    "mentionCount": 1,
    "name": "Shopify",
    "priceHistory": [
-    [
-     "2026-09-30",
-     148.3
-    ],
     [
      "2026-10-01",
      149.09
@@ -23974,9 +23750,9 @@
    "symbol": "3231"
   },
   {
-   "changePct": -1.5517,
-   "close": 437.14,
-   "closeDate": "2026-12-30",
+   "changePct": -2.9255,
+   "close": 431.04,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -24014,10 +23790,6 @@
    "mentionCount": 2,
    "name": "VanEck Semiconductor ETF",
    "priceHistory": [
-    [
-     "2026-09-30",
-     609.0
-    ],
     [
      "2026-10-01",
      617.81
@@ -24277,9 +24049,9 @@
    "symbol": "SMH"
   },
   {
-   "changePct": -2.9494,
-   "close": 142.48,
-   "closeDate": "2026-12-30",
+   "changePct": -5.5378,
+   "close": 138.68,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -24310,10 +24082,6 @@
    "mentionCount": 1,
    "name": "Vistra",
    "priceHistory": [
-    [
-     "2026-09-30",
-     138.35
-    ],
     [
      "2026-10-01",
      139.75
@@ -24869,9 +24637,9 @@
    "symbol": "2356"
   },
   {
-   "changePct": 0.7008,
-   "close": 27.3,
-   "closeDate": "2026-12-30",
+   "changePct": 2.7665,
+   "close": 27.86,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -24902,10 +24670,6 @@
    "mentionCount": 1,
    "name": "iShares 比特幣 ETF",
    "priceHistory": [
-    [
-     "2026-09-30",
-     47.34
-    ],
     [
      "2026-10-01",
      47.96
@@ -25757,9 +25521,9 @@
    "symbol": "1802"
   },
   {
-   "changePct": -2.1643,
-   "close": 138.78,
-   "closeDate": "2026-12-30",
+   "changePct": -1.8259,
+   "close": 139.26,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -25790,10 +25554,6 @@
    "mentionCount": 1,
    "name": "百事可樂",
    "priceHistory": [
-    [
-     "2026-09-30",
-     126.72
-    ],
     [
      "2026-10-01",
      125.6
@@ -26053,9 +25813,9 @@
    "symbol": "PEP"
   },
   {
-   "changePct": -0.9749,
-   "close": 676.52,
-   "closeDate": "2026-12-30",
+   "changePct": -2.866,
+   "close": 663.6,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -26093,10 +25853,6 @@
    "mentionCount": 2,
    "name": "萬事達卡",
    "priceHistory": [
-    [
-     "2026-09-30",
-     551.47
-    ],
     [
      "2026-10-01",
      550.0
@@ -26356,9 +26112,9 @@
    "symbol": "MA"
   },
   {
-   "changePct": -0.3532,
-   "close": 341.38,
-   "closeDate": "2026-12-30",
+   "changePct": -1.0216,
+   "close": 339.09,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 2,
@@ -26411,10 +26167,6 @@
    "mentionCount": 3,
    "name": "台積電 ADR",
    "priceHistory": [
-    [
-     "2026-09-30",
-     456.19
-    ],
     [
      "2026-10-01",
      459.2
@@ -26674,9 +26426,9 @@
    "symbol": "TSM"
   },
   {
-   "changePct": 2.0154,
-   "close": 153.37,
-   "closeDate": "2026-12-30",
+   "changePct": -3.7515,
+   "close": 144.7,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 2,
@@ -26841,9 +26593,9 @@
    "symbol": "ANT"
   },
   {
-   "changePct": -1.1506,
-   "close": 55.84,
-   "closeDate": "2026-12-30",
+   "changePct": -3.5582,
+   "close": 54.48,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -26874,10 +26626,6 @@
    "mentionCount": 1,
    "name": "貝寶",
    "priceHistory": [
-    [
-     "2026-09-30",
-     52.53
-    ],
     [
      "2026-10-01",
      53.06
@@ -27137,9 +26885,9 @@
    "symbol": "PYPL"
   },
   {
-   "changePct": -0.9544,
-   "close": 308.22,
-   "closeDate": "2026-12-30",
+   "changePct": -1.8959,
+   "close": 305.29,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -27177,10 +26925,6 @@
    "mentionCount": 2,
    "name": "摩根大通",
    "priceHistory": [
-    [
-     "2026-09-30",
-     330.83
-    ],
     [
      "2026-10-01",
      333.18
@@ -27440,9 +27184,9 @@
    "symbol": "JPM"
   },
   {
-   "changePct": -2.4417,
-   "close": 175.4,
-   "closeDate": "2026-12-30",
+   "changePct": -4.5776,
+   "close": 171.56,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -27473,10 +27217,6 @@
    "mentionCount": 1,
    "name": "Arm Holdings",
    "priceHistory": [
-    [
-     "2026-09-30",
-     289.66
-    ],
     [
      "2026-10-01",
      292.34
@@ -27736,9 +27476,9 @@
    "symbol": "ARM"
   },
   {
-   "changePct": 6.3296,
-   "close": 27.55,
-   "closeDate": "2026-12-30",
+   "changePct": -0.4245,
+   "close": 25.8,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 1,
@@ -27776,10 +27516,6 @@
    "mentionCount": 2,
    "name": "Wolfspeed",
    "priceHistory": [
-    [
-     "2026-09-30",
-     28.13
-    ],
     [
      "2026-10-01",
      31.17
@@ -28039,9 +27775,9 @@
    "symbol": "WOLF"
   },
   {
-   "changePct": 0.6103,
-   "close": 359.36,
-   "closeDate": "2026-12-30",
+   "changePct": 0.1176,
+   "close": 357.6,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -28077,10 +27813,6 @@
    "mentionCount": 3,
    "name": "戴爾",
    "priceHistory": [
-    [
-     "2026-09-30",
-     537.95
-    ],
     [
      "2026-10-01",
      541.74
@@ -28340,9 +28072,9 @@
    "symbol": "DELL"
   },
   {
-   "changePct": -1.6918,
-   "close": 574.12,
-   "closeDate": "2026-12-30",
+   "changePct": -2.7842,
+   "close": 567.74,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -28371,10 +28103,6 @@
    "mentionCount": 2,
    "name": "卡特彼勒",
    "priceHistory": [
-    [
-     "2026-09-30",
-     810.79
-    ],
     [
      "2026-10-01",
      826.35
@@ -28949,9 +28677,9 @@
    "symbol": "2376"
   },
   {
-   "changePct": -1.0251,
-   "close": 26.07,
-   "closeDate": "2026-12-30",
+   "changePct": -2.6196,
+   "close": 25.65,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -28994,10 +28722,6 @@
    "mentionCount": 4,
    "name": "美超微",
    "priceHistory": [
-    [
-     "2026-09-30",
-     41.07
-    ],
     [
      "2026-10-01",
      41.92
@@ -29257,9 +28981,9 @@
    "symbol": "SMCI"
   },
   {
-   "changePct": -1.1166,
-   "close": 44.28,
-   "closeDate": "2026-12-30",
+   "changePct": -1.2506,
+   "close": 44.22,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -29281,10 +29005,6 @@
    "mentionCount": 1,
    "name": "意法半導體",
    "priceHistory": [
-    [
-     "2026-09-30",
-     53.36
-    ],
     [
      "2026-10-01",
      53.5
@@ -29544,9 +29264,9 @@
    "symbol": "STM"
   },
   {
-   "changePct": -0.1224,
-   "close": 81.58,
-   "closeDate": "2026-12-30",
+   "changePct": 0.6244,
+   "close": 82.19,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -29568,10 +29288,6 @@
    "mentionCount": 1,
    "name": "阿里巴巴",
    "priceHistory": [
-    [
-     "2026-09-30",
-     107.54
-    ],
     [
      "2026-10-01",
      107.45
@@ -30426,9 +30142,9 @@
    "symbol": "2382"
   },
   {
-   "changePct": -0.2839,
-   "close": 1053.83,
-   "closeDate": "2026-12-30",
+   "changePct": -0.5166,
+   "close": 1051.37,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -30464,10 +30180,6 @@
    "mentionCount": 3,
    "name": "好市多",
    "priceHistory": [
-    [
-     "2026-09-30",
-     910.34
-    ],
     [
      "2026-10-01",
      914.94
@@ -33919,7 +33631,7 @@
    "symbol": "6669"
   },
   {
-   "changePct": -0.6158,
+   "changePct": 0.1569,
    "close": 38835.27,
    "closeDate": "2026-12-31",
    "consensus14": 0,
@@ -34190,10 +33902,6 @@
     [
      "2026-12-30",
      39075.9102
-    ],
-    [
-     "2026-12-31",
-     38835.2695
     ]
    ],
    "sameDirectionCount": 0,
@@ -34202,9 +33910,9 @@
    "symbol": "^TWII"
   },
   {
-   "changePct": -0.838,
-   "close": 7331.44,
-   "closeDate": "2026-12-30",
+   "changePct": -0.8979,
+   "close": 7265.61,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -34226,10 +33934,6 @@
    "mentionCount": 1,
    "name": "標普500",
    "priceHistory": [
-    [
-     "2026-09-30",
-     7651.54
-    ],
     [
      "2026-10-01",
      7666.4502
@@ -34481,6 +34185,10 @@
     [
      "2026-12-30",
      7331.4399
+    ],
+    [
+     "2026-12-31",
+     7265.6099
     ]
    ],
    "sameDirectionCount": 0,
@@ -34489,9 +34197,9 @@
    "symbol": "^GSPC"
   },
   {
-   "changePct": -1.4889,
-   "close": 9491.351,
-   "closeDate": "2026-12-30",
+   "changePct": -1.5954,
+   "close": 9339.921,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -34513,10 +34221,6 @@
    "mentionCount": 1,
    "name": "費城半導體指數",
    "priceHistory": [
-    [
-     "2026-09-30",
-     12628.6201
-    ],
     [
      "2026-10-01",
      12829.0
@@ -34768,6 +34472,10 @@
     [
      "2026-12-30",
      9491.3496
+    ],
+    [
+     "2026-12-31",
+     9339.9209
     ]
    ],
    "sameDirectionCount": 0,
@@ -34776,9 +34484,9 @@
    "symbol": "^SOX"
   },
   {
-   "changePct": -0.8282,
-   "close": 24729.818,
-   "closeDate": "2026-12-30",
+   "changePct": -0.957,
+   "close": 24493.168,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -34800,10 +34508,6 @@
    "mentionCount": 1,
    "name": "那斯達克指數",
    "priceHistory": [
-    [
-     "2026-09-30",
-     26861.0605
-    ],
     [
      "2026-10-01",
      26871.5996
@@ -35055,6 +34759,10 @@
     [
      "2026-12-30",
      24729.8203
+    ],
+    [
+     "2026-12-31",
+     24493.168
     ]
    ],
    "sameDirectionCount": 0,
@@ -35063,9 +34771,9 @@
    "symbol": "^IXIC"
   },
   {
-   "changePct": -0.9779,
-   "close": 49962.51,
-   "closeDate": "2026-12-30",
+   "changePct": -0.8841,
+   "close": 49520.78,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -35087,10 +34795,6 @@
    "mentionCount": 1,
    "name": "道瓊指數",
    "priceHistory": [
-    [
-     "2026-09-30",
-     50906.0508
-    ],
     [
      "2026-10-01",
      50926.5586
@@ -35342,6 +35046,10 @@
     [
      "2026-12-30",
      49962.5117
+    ],
+    [
+     "2026-12-31",
+     49520.7812
     ]
    ],
    "sameDirectionCount": 0,
@@ -35350,9 +35058,9 @@
    "symbol": "^DJI"
   },
   {
-   "changePct": -0.9201,
-   "close": 215.38,
-   "closeDate": "2026-12-30",
+   "changePct": -1.8677,
+   "close": 213.32,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -35374,10 +35082,6 @@
    "mentionCount": 1,
    "name": "Invesco 標普500等權重 ETF",
    "priceHistory": [
-    [
-     "2026-09-30",
-     208.02
-    ],
     [
      "2026-10-01",
      209.0
@@ -35637,9 +35341,9 @@
    "symbol": "RSP"
   },
   {
-   "changePct": 0.0812,
-   "close": 591.36,
-   "closeDate": "2026-12-30",
+   "changePct": -0.655,
+   "close": 587.01,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -35661,10 +35365,6 @@
    "mentionCount": 1,
    "name": "波克夏",
    "priceHistory": [
-    [
-     "2026-09-30",
-     497.95
-    ],
     [
      "2026-10-01",
      500.5
@@ -35924,9 +35624,9 @@
    "symbol": "BRK.B"
   },
   {
-   "changePct": -0.8458,
-   "close": 443.11,
-   "closeDate": "2026-12-30",
+   "changePct": -2.8307,
+   "close": 434.24,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -35948,10 +35648,6 @@
    "mentionCount": 1,
    "name": "Visa",
    "priceHistory": [
-    [
-     "2026-09-30",
-     359.33
-    ],
     [
      "2026-10-01",
      359.85
@@ -36211,9 +35907,9 @@
    "symbol": "V"
   },
   {
-   "changePct": -0.623,
-   "close": 94.11,
-   "closeDate": "2026-12-30",
+   "changePct": -1.5417,
+   "close": 93.24,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -36235,10 +35931,6 @@
    "mentionCount": 1,
    "name": "可口可樂",
    "priceHistory": [
-    [
-     "2026-09-30",
-     86.08
-    ],
     [
      "2026-10-01",
      86.1
@@ -36498,9 +36190,9 @@
    "symbol": "KO"
   },
   {
-   "changePct": -1.4827,
-   "close": 244.52,
-   "closeDate": "2026-12-30",
+   "changePct": -3.5214,
+   "close": 239.46,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -36522,10 +36214,6 @@
    "mentionCount": 1,
    "name": "Coherent",
    "priceHistory": [
-    [
-     "2026-09-30",
-     287.81
-    ],
     [
      "2026-10-01",
      319.19
@@ -36785,9 +36473,9 @@
    "symbol": "COHR"
   },
   {
-   "changePct": -0.7893,
-   "close": 94.27,
-   "closeDate": "2026-12-30",
+   "changePct": -2.7784,
+   "close": 92.38,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -36809,10 +36497,6 @@
    "mentionCount": 1,
    "name": "Cheesecake Factory",
    "priceHistory": [
-    [
-     "2026-09-30",
-     105.24
-    ],
     [
      "2026-10-01",
      107.95
@@ -37072,9 +36756,9 @@
    "symbol": "CAKE"
   },
   {
-   "changePct": -1.04,
-   "close": 620.41,
-   "closeDate": "2026-12-30",
+   "changePct": -3.4278,
+   "close": 605.44,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -37096,10 +36780,6 @@
    "mentionCount": 1,
    "name": "Lumentum",
    "priceHistory": [
-    [
-     "2026-09-30",
-     971.26
-    ],
     [
      "2026-10-01",
      1045.78
@@ -37359,9 +37039,9 @@
    "symbol": "LITE"
   },
   {
-   "changePct": -0.7197,
-   "close": 148.98,
-   "closeDate": "2026-12-30",
+   "changePct": -1.2528,
+   "close": 148.18,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -37383,10 +37063,6 @@
    "mentionCount": 1,
    "name": "Vanguard 全球股票 ETF",
    "priceHistory": [
-    [
-     "2026-09-30",
-     157.85
-    ],
     [
      "2026-10-01",
      157.8
@@ -37933,9 +37609,9 @@
    "symbol": "2383"
   },
   {
-   "changePct": -1.5707,
-   "close": 201.79,
-   "closeDate": "2026-12-30",
+   "changePct": -1.3707,
+   "close": 202.2,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -37964,10 +37640,6 @@
    "mentionCount": 2,
    "name": "Adobe",
    "priceHistory": [
-    [
-     "2026-09-30",
-     239.94
-    ],
     [
      "2026-10-01",
      241.28
@@ -39949,9 +39621,9 @@
    "symbol": "3564"
   },
   {
-   "changePct": 4.6545,
-   "close": 65.88,
-   "closeDate": "2026-12-30",
+   "changePct": 3.5266,
+   "close": 65.17,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -39973,10 +39645,6 @@
    "mentionCount": 1,
    "name": "Global X Cybersecurity ETF",
    "priceHistory": [
-    [
-     "2026-09-30",
-     46.18
-    ],
     [
      "2026-10-01",
      46.48
@@ -40236,9 +39904,9 @@
    "symbol": "BUG"
   },
   {
-   "changePct": 3.0338,
-   "close": 124.3,
-   "closeDate": "2026-12-30",
+   "changePct": 1.7656,
+   "close": 122.77,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -40260,10 +39928,6 @@
    "mentionCount": 1,
    "name": "First Trust Nasdaq Cybersecurity ETF",
    "priceHistory": [
-    [
-     "2026-09-30",
-     103.09
-    ],
     [
      "2026-10-01",
      103.78
@@ -40523,9 +40187,9 @@
    "symbol": "CIBR"
   },
   {
-   "changePct": 3.6992,
-   "close": 162.03,
-   "closeDate": "2026-12-30",
+   "changePct": 2.432,
+   "close": 160.05,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -40547,10 +40211,6 @@
    "mentionCount": 1,
    "name": "Amplify Cybersecurity ETF",
    "priceHistory": [
-    [
-     "2026-09-30",
-     121.24
-    ],
     [
      "2026-10-01",
      121.77
@@ -42245,9 +41905,9 @@
    "symbol": "2345"
   },
   {
-   "changePct": -0.3035,
-   "close": 62.42,
-   "closeDate": "2026-12-30",
+   "changePct": 2.3798,
+   "close": 64.1,
+   "closeDate": "2026-12-31",
    "consensus14": 0,
    "consensus7": 0,
    "creatorCount": 0,
@@ -42269,10 +41929,6 @@
    "mentionCount": 1,
    "name": "Strategy (MicroStrategy)",
    "priceHistory": [
-    [
-     "2026-09-30",
-     153.09
-    ],
     [
      "2026-10-01",
      160.5
@@ -43397,32 +43053,32 @@
   {
    "name": "加權",
    "price": 38835.27,
-   "changePct": -0.6158,
+   "changePct": 0.1569,
    "date": "2026-12-31"
   },
   {
    "name": "S&P 500",
-   "price": 7331.44,
-   "changePct": -0.838,
-   "date": "2026-12-30"
+   "price": 7265.61,
+   "changePct": -0.8979,
+   "date": "2026-12-31"
   },
   {
    "name": "Nasdaq",
-   "price": 24729.818,
-   "changePct": -0.8282,
-   "date": "2026-12-30"
+   "price": 24493.168,
+   "changePct": -0.957,
+   "date": "2026-12-31"
   },
   {
    "name": "費半",
-   "price": 9491.351,
-   "changePct": -1.4889,
-   "date": "2026-12-30"
+   "price": 9339.921,
+   "changePct": -1.5954,
+   "date": "2026-12-31"
   },
   {
    "name": "道瓊",
-   "price": 49962.51,
-   "changePct": -0.9779,
-   "date": "2026-12-30"
+   "price": 49520.78,
+   "changePct": -0.8841,
+   "date": "2026-12-31"
   }
  ]
 }
